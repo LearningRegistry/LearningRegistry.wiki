@@ -116,70 +116,70 @@ The following terms are used in this document as defined.
 
 Additional terms may be provided in a future draft or version of the specification.
 
-**access (v)**
+**access (v)**  
 to obtain resource data from a network node by an agent that is external to a resource distribution network.
 
-**broker (n)**
+**broker (n)**  
 a server process that provides transformative or data amplification processing of resource data.
 
-**community (n)**
+**community (n)**  
 see *network* *community*.
 
-**common node (n)**
+**common node (n)**  
 a network node in a resource distribution network that may provide any service to process resource data and that may connect to any other node in the same resource distribution network for the distribution of resource data within the resource distribution network.
 
-**distribute (v)**
+**distribute (v)**  
 to copy or synchronize resource data from one network node to another.
 
-**gateway node (n)**
+**gateway node (n)**  
 a network node in a resource distribution network that provides an interconnection to a network node in a different resource distribution network (either in the same network community or in a different network community) for the distribution of resource data across the network boundary.
 
-**harvest (v)**
+**harvest (v)**  
 to access a network node and obtain sets of resource data; the accessing agent is the harvestor; the network node is the harvestee. Harvest is typically based on timestamps used to identify new resource data held at the harvestee.
 
-**identifier (n)**
+**identifier (n)**  
 the name (i.e., a label \[e.g., a string\] in an authoritative context) associated with a thing (anything that can be given an identifier).
 
-**learning resource (n)**
+**learning resource (n)**  
 any (digital) resource that is designed for, or has been used, in an educational context.
 
-**metadata (n)**
+**metadata (n)**  
 formally authored and curated information describing a learning resource. Also denoted *first* *party* metadata.
 
-**network (n)**
+**network (n)**  
 see *resource* *distribution* *network.* A network need not correspond to a physical or logical network of computing devices.
 
-**network community (n)**
+**network community (n)**  
 a group of interconnected resource distribution networks.
 
-**network node (n)**
+**network node (n)**  
 a service end point in a resource distribution network that may provide services to process resource data and that may connect to any other nodes to distribute resource data. A network node need not correspond to a physical or logical computing device.
 
-**node (n)**
+**node (n)**  
 see *network* *node*.
 
-**paradata (n)**
+**paradata (n)**  
 information describing the contextual use of a learning resource. It includes informally authored information and data obtained directly through monitoring the use of a learning resource, its metadata or its paradata. Also denoted *second* *party* metadata.
 
-**publish (v)**
+**publish (v)**  
 to submit resource data to a network node from a source external to the node's resource distribution network.
 
-**pull (v)**
+**pull (v)**  
 to distribute resource data from A to B, initiated by B.
 
-**push (v)**
+**push (v)**  
 to distribute resource data from A to B, initiated by A.
 
-**resource (n)**
+**resource (n)**  
 see *learning* *resource*.
 
-**resource data (n)**
+**resource data (n)**  
 any data that describes a learning resource, including, but not limited to metadata and paradata.
 
-**resource distribution network (n)**
+**resource distribution network (n)**  
 a group of interconnected network nodes that operate under an agreed set of policies.
 
-**service (n)**
+**service (n)**  
 a process applied to resource data or system descriptive and operational data operating on a network node.
 
 ## 1.8. References

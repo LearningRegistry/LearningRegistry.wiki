@@ -1,5 +1,4 @@
-Management, Administrative and Discovery Services: Learning Registry Technical Specification V MS:0.50.1
-========================================================================================================
+# 11. Management, Administrative and Discovery Services: Learning Registry Technical Specification V MS:0.50.1
 
 See the [Change Log](#change-log) for links to prior stable versions.
 
@@ -9,132 +8,133 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the
-[Learning \<../Technical\_Spec/index\>]{role="doc"}
-[Registry \<../Technical\_Spec/index\>]{role="doc"}
-[Technical \<../Technical\_Spec/index\>]{role="doc"}
-[Specification \<../Technical\_Spec/index\>]{role="doc"}. It may contain
-links to other parts of the Specification. These links may link to the
-most recent version of a part, not to the version of the part that
-corresponds to this version of this part. Go to the appropriate version
-of the Specification that links to this version of this part, and follow
-the links there to the referenced part to find the version of the part
-that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the
-[Learning \<../Technical\_Spec/index\>]{role="doc"}
-[Registry \<../Technical\_Spec/index\>]{role="doc"}
-[Technical \<../Technical\_Spec/index\>]{role="doc"}
-[Specification \<../Technical\_Spec/index\>]{role="doc"}. It describes
-the basic Learning Registry services used to manage, administer and
-perform discovery in a distribution network.
+This document is part of the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md). It describes the basic Learning Registry services used to manage, administer and perform discovery in a distribution network.
 
-This document is not standalone. The reader should be familiar with
-other parts of the specification, including, but not limited to:
+This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General \<../General\_Matter/index\>]{role="doc"}
-    [Matter \<../General\_Matter/index\>]{role="doc"}, including
-    Licenses, Notation, Versioning, Glossary, References
--   [Resource \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-    [Distribution \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-    [Network \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-    [Model \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
--   [Resource \<../Resource\_Data\_Data\_Model/index\>]{role="doc"}
-    [Data \<../Resource\_Data\_Data\_Model/index\>]{role="doc"}
-    [Data \<../Resource\_Data\_Data\_Model/index\>]{role="doc"}
-    [Models \<../Resource\_Data\_Data\_Model/index\>]{role="doc"}
--   [Identity \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-    [Trust \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-    [Authentication \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-    [Security \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"}
--   [Data \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [Model \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [and \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [API \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [Attributes \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [and \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-    [Behaviors \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
--   [Other \<../Services\_and\_APIs/index\>]{role="doc"}
-    [Services \<../Services\_and\_APIs/index\>]{role="doc"} including
-    [Distribution \<../Distribution\_Services/index\>]{role="doc"},
-    [Publish \<../Publish\_Services/index\>]{role="doc"},
-    [Access \<../Access\_Services/index\>]{role="doc"},
-    [Broker \<../Broker\_Services/index\>]{role="doc"}
--   [Learning \<../Operations/index\>]{role="doc"}
-    [Registry \<../Operations/index\>]{role="doc"}
-    [Operations \<../Operations/index\>]{role="doc"}
+-   [General](General-Matter.md) [Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource](Resource-Distribution-Network-Model.md) [Distribution](Resource-Distribution-Network-Model.md) [Network](Resource-Distribution-Network-Model.md) [Model](Resource-Distribution-Network-Model.md)
+-   [Resource](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Models](Resource-Data-Data-Model.md)
+-   [Identity](Identity-Trust-Auth-and-Security.md), [Trust](Identity-Trust-Auth-and-Security.md), [Authentication](Identity-Trust-Auth-and-Security.md), [Security](Identity-Trust-Auth-and-Security.md)
+-   [Data](Data-Model-and-API-Attributes-and-Behaviors.md) [Model](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [API](Data-Model-and-API-Attributes-and-Behaviors.md) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
+-   [Other](Services-and-APIs.md) [Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Access](Access-Services.md), [Broker](Broker-Services.md)
+-   [Learning](Operations.md) [Registry](Operations.md) [Operations](Operations.md)
 
-In particular, the reader needs to be aware that specific criteria for
-services and APIs are presented in the
-[Data \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[Model \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[and \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[API \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[Attributes \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[and \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-[Behaviors \<../Data\_Model\_and\_API\_Attributes\_and\_Behaviors/index\>]{role="doc"}
-part, the
-[Resource \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-[Distribution \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-[Network \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-[Model \<../Resource\_Distribution\_Network\_Model/index\>]{role="doc"}
-part describes the network model and the
-[Identity \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-[Trust \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-[Authentication \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"},
-[Security \<../Identity\_Trust\_Auth\_and\_Security/index\>]{role="doc"}
-part describes security requirements.
+In particular, the reader needs to be aware that specific criteria for services and APIs are presented in the [Data](Data-Model-and-API-Attributes-and-Behaviors.md) [Model](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [API](Data-Model-and-API-Attributes-and-Behaviors.md) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part, the [Resource](Resource-Distribution-Network-Model.md) [Distribution](Resource-Distribution-Network-Model.md) [Network](Resource-Distribution-Network-Model.md) [Model](Resource-Distribution-Network-Model.md) part describes the network model and the [Identity](Identity-Trust-Auth-and-Security.md), [Trust](Identity-Trust-Auth-and-Security.md), [Authentication](Identity-Trust-Auth-and-Security.md), [Security](Identity-Trust-Auth-and-Security.md) part describes security requirements.
 
-Administrative Services {#Administrative Services}
------------------------
+## 11.1 Administrative Services
 
-Administrative services are used to trigger network node administrative
-operations, to determine node status or to retrieve descriptive
-information about a network node. They are used to support monitoring
-and discovery. Future drafts or versions of this specification MAY
-define additional administrative services. Future drafts or versions of
-this specification MAY define additional service query arguments that
-will customize the returned data.
+Administrative services are used to trigger network node administrative operations, to determine node status or to retrieve descriptive information about a network node. They are used to support monitoring and discovery. Future drafts or versions of this specification MAY define additional administrative services. Future drafts or versions of this specification MAY define additional service query arguments that will customize the returned data.
 
-*NB*: Provisioning administrative services is optional. They SHOULD NOT
-be relied on for resource distribution network operations.
+*NB*: Provisioning administrative services is optional. They SHOULD NOT be relied on for resource distribution network operations.
 
-*Open Question*: Do we need to have separate services to return node
-filters (now part of the general node description) or node connectivity
-(currently not retrievable).
+*Open Question*: Do we need to have separate services to return node filters (now part of the general node description) or node connectivity (currently not retrievable).
 
-All administrative services SHALL support HTTP content negotiation. All
-administrative services SHALL support return of CONTENT-TYPE:
-text/plain. All administrative services SHOULD support return of
-text/html, text/xml, application/rdf+xml.
+All administrative services SHALL support HTTP content negotiation. All administrative services SHALL support return of CONTENT-TYPE: text/plain. All administrative services SHOULD support return of text/html, text/xml, application/rdf+xml.
 
-### Network Node Status Service {#Network Node Status Service}
+### 11.1.1. Network Node Status Service
 
-The network node status service is used to return information and
-operational data about a network node. The service SHALL return all of
-the key-value pairs listed that have a valid value. The service MAY
-return additional key-value pairs that indicate status.
+The network node status service is used to return information and operational data about a network node. The service SHALL return all of the key-value pairs listed that have a valid value. The service MAY return additional key-value pairs that indicate status.
 
-A network node SHALL maintain all of the data necessary to return the
-required key-value pairs.
+A network node SHALL maintain all of the data necessary to return the required key-value pairs.
 
-#### API
+#### 11.1.1.1. API
 
-#### Network Node Status
+**GET /status**
 
-> // Return the operational status of a network node
->
-> DEFINE VIEW on
->
-> > *network node description* document containing the required fields
-> >
-> > -   *network node operational* data containing the required fields
->
-> QUERY
->
-> TRANSFORM results to specified CONTENT-TYPE
+**Arguments:**
 
-#### Service Description
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Request Object:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Results Object:**
+
+```javascript
+{
+    "timestamp": "string",
+                            // time of report, time/date encoding
+
+    "active": boolean;
+                            // is the network node active
+
+    "node_id": "string",
+                            // ID of the network node
+
+    "node_name": "string",
+                            // name of the network node
+
+    "doc_count": integer,
+                            // number of unique:changes:` `resource data documents
+
+                            // held by the node
+
+                            //  only count distributable documents
+
+    "total_doc_count": integer,
+                            // number of unique resource data documents
+
+                            // held by the node
+
+                            // including non distributable documents
+
+    "install_time": "string",
+                            // time/date of node install
+
+    "start_time": "string",
+                            // server restart time/date
+
+                            // last reboot
+
+    "last_in_sync": "string",
+                            // time of last inbound sync
+
+                            // omit if node has not sync’ed
+
+    "in_sync_node": "string",
+                            // id of the node from the last inbound sync
+
+                            // omit if node has not sync’ed
+
+    "last_out_sync": "string",
+                            // time of last outbound sync
+
+                            // omit if node has not sync’ed
+
+    "out_sync_node": "string",
+                            // id of the node for the last outbound sync
+
+                            // omit if node has not sync’ed
+
+    "earliestDatestamp": "string"
+                            // oldest timestamp for harvest
+
+                            // time/date encoding
+
+}
+```
+
+#### 11.1.1.2. Network Node Status
+
+```
+    // Return the operational status of a network node
+
+    DEFINE VIEW on
+
+        *network node description* document containing the required fields
+
+        -   *network node operational* data containing the required fields
+
+    QUERY
+
+    TRANSFORM results to specified CONTENT-TYPE
+```
+
+#### 11.1.1.3. Service Description
 
 ```javascript
     {
@@ -161,49 +161,187 @@ required key-value pairs.
     }
 ```
 
-When the service is deployed at a node, appropriate values for the
-placeholders (service\_id, service\_endpoint, service\_auth) SHALL be
-provided. The descriptive values (service\_name, service\_description)
-MAY be changed from what is specified herein.
+When the service is deployed at a node, appropriate values for the placeholders (service_id, service_endpoint, service_auth) SHALL be provided. The descriptive values (service_name, service_description) MAY be changed from what is specified herein.
 
-### Network Node Description Service {#Network Node Description Service}
+### 11.1.2. Network Node Description Service
 
-The network node description service is used to return descriptive
-information about a network node, the resource distribution network that
-it is a part of and the network community that it is a part of. The
-service SHALL return all of the key-value pairs listed that have a valid
-value. An implementation MAY omit the return of any key-value pair that
-is an optional key-value pair in a
-[Network Data Model \<Network Data Models\>]{role="ref"} for which a
-value is missing or NULL. The service MAY return additional
-informational values.
+The network node description service is used to return descriptive information about a network node, the resource distribution network that it is a part of and the network community that it is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional informational values.
 
-#### API
+#### 11.1.2.1. API
 
-#### Network Node Description
+**GET /description**
 
-> // Return the description of a network node
->
-> DEFINE VIEW on
->
-> > *network node description* document containing the required output
-> > fields
-> >
-> > -   *resource distribution network description* document containing
-> >     the required output fields
-> > -   *resource distribution network policy* document containing the
-> >     required output fields
-> > -   *network community description* document containing the required
-> >     output fields
-> > -   *network node filter description* document containing the
-> >     required output fields
->
-> QUERY
->
-> TRANSFORM results to specified CONTENT-TYPE
+**Arguments:**
 
-#### Service Description
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
 
+**Request Object:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Results Object:**
+
+```javascript
+{
+    "timestamp": "string",
+                            // time of report, time/date encoding
+
+    "active": boolean;
+                            // is the network node active
+
+    "node_id": "string",
+                            // ID of the network node
+
+    "node_name": "string",
+                            // name of the network node
+
+    "node_description": "string",
+                            // description of the node
+
+    "node_admin_identity": "string",
+                            // identity of node admin
+
+    "node_key": "string",
+                            // node public key
+
+    "network_id": "string",
+                            // id of the network
+
+    "network_name": "string",
+                            // name of the network
+
+    "network_description": "string",
+                            // description of the network
+
+    "network_admin_identity": "string",
+                            // identity of network admin
+
+    "network_key": "string",
+                            // network public key
+
+    "community_id": "string",
+                            // id of the community
+
+    "community_name": "string",
+                            // name of the community
+
+    "community_description: "string",
+                            // description of the community
+
+    "community_admin_identity": "string",
+                            // identity of community admin
+
+    "community_key": "string",
+                            // community public key
+
+    "policy_id": "string",
+                            // id of the policy description
+
+    "policy_version": "string",
+                            // version identifier for the policy
+
+    "gateway_node": boolean,
+                            // node is a gateway node
+
+    "open_connect_source": boolean,
+                            // node is willing to be a source
+
+    "open_connect_dest": boolean,
+                            // node is willing to be a destination
+
+    "social_community": boolean,
+                            // is community is a social community
+
+    "node_policy":
+                            // node-specific policies, optional
+
+    {
+        "sync_frequency": integer,
+                            // target time between synchronizations
+
+        "deleted_data_policy": "string",
+                            // policy value
+
+        "TTL": integer,
+                            // minimum time to live for resource data
+
+        "accepted_version": ["string"],
+                            // list of resource data description document
+
+                            // versions that the node can process
+
+        "accepted_TOS": ["string"],
+                            // list of ToS that the node will accept
+
+        "accepts_anon": boolean,
+                            // node takes anonymous submissions
+
+        "accepts_unsigned": boolean,
+                            // node takes unsigned submissions
+
+        "validates_signature": boolean,
+                            // node will validate signatures
+
+        "check_trust": boolean,
+                            // node will evaluate trust of submitter
+
+        "max_doc_size": integer
+                            // max document size that a node stores
+
+    }
+
+    "filter":
+                            // filter data
+
+    {
+        "filter_name": "string",
+                            // name of the filter
+
+        "custom": boolean,
+                            // custom filter
+
+        "include_exclude": boolean,
+                            // accept or reject list
+
+        "filters":[
+                            // array of filter rules
+
+        {
+            "filter_key": "string",
+                            // REGEX that matches names
+
+            "filter_value": "string"
+                            // REGEX that matches values
+
+        }]
+
+    }
+
+}
+```
+
+#### 11.1.2.2. Network Node Description
+
+```
+    // Return the description of a network node
+
+    DEFINE VIEW on
+
+        *network node description* document containing the required output fields
+
+        -   *resource distribution network description* document containing the required output fields
+        -   *resource distribution network policy* document containing the required output fields
+        -   *network community description* document containing the required output fields
+        -   *network node filter description* document containing the required output fields
+
+    QUERY
+
+    TRANSFORM results to specified CONTENT-TYPE
+```
+
+#### 11.1.2.3. Service Description
+
+```javascript
     {
 
         "doc_type": "service_description",
@@ -241,47 +379,111 @@ informational values.
             }
 
     }
+```
 
-When the service is deployed at a node, appropriate values for the
-placeholders (service\_id, service\_endpoint, service\_auth) SHALL be
-provided. The descriptive values (service\_name, service\_description)
-MAY be changed from what is specified herein.
+When the service is deployed at a node, appropriate values for the placeholders (service_id, service_endpoint, service_auth) SHALL be provided. The descriptive values (service_name, service_description) MAY be changed from what is specified herein.
 
-### Network Node Services Service {#Network Node Services Service}
+### 11.1.3. Network Node Services Service
 
-The network node services service is used to return the list of services
-available at a network node. For each service at a node, the service
-SHALL return all of the key-value pairs listed that have a valid value.
-An implementation MAY omit the return of any key-value pair that is an
-optional key-value pair in a
-[Network Data Model \<Network Data Models\>]{role="ref"} for which a
-value is missing or NULL. The service MAY return additional key-value
-pairs for a service.
+The network node services service is used to return the list of services available at a network node. For each service at a node, the service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional key-value pairs for a service.
 
-The service SHOULD group and sort the results in some logical form,
-e.g., by ACTIVE, by TYPE.
+The service SHOULD group and sort the results in some logical form, e.g., by ACTIVE, by TYPE.
 
-#### API
+#### 11.1.3.1. API
 
-#### Network Node Services
+**POST /services**
 
-> // Return the description of network node services
->
-> DEFINE VIEW on
->
-> > *network node description* document containing the required output
-> > fields
-> >
-> > -   ALL *network node service description* documents containing the
-> >     required output fields
-> >
-> > GROUPED and ORDERED on service attributes.
->
-> QUERY
->
-> TRANSFORM results to specified CONTENT-TYPE
+**Arguments:**
 
-#### Service Description
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Request Object:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Results Object:**
+
+```javascript
+{
+    "timestamp": "string",
+                            // time of report, time/date encoding
+
+    "active": boolean;
+                            // is the network node active
+
+    "node_id": "string",
+                            // ID of the network node
+
+    "node_name": "string",
+                            // name of the network node
+
+    "services":[
+                            // array of service description objects
+
+    {
+        "active": boolean;
+                            // is the service active
+
+        "service_id": "string",
+                            // id of the service
+
+        "service_type": "string",
+                            // fixed vocabulary
+
+        "service_name": "string",
+                            // name of the service
+
+        "service_description": "string",
+                            // description of the service
+
+        "service_version": "string",
+                            // version number of the service description
+
+        "service_endpoint": "string",
+                            // URL of service
+
+        "service_auth":
+                            // service authentication and authorization descriptions
+
+        {
+            "service_authz": ["string"],
+                            // authz values for the service
+
+            "service_key": boolean,
+                            // does service use an access key
+
+            "service_https": boolean
+                            // does service require https
+
+        },
+
+        "service_data": {}
+                            // service-specific name-value pairs
+
+    }]
+
+}
+```
+
+#### 11.1.3.2. Network Node Services
+
+```
+    // Return the description of network node services
+
+    DEFINE VIEW on
+
+        *network node description* document containing the required output fields
+
+        -   ALL *network node service description* documents containing the required output fields
+
+        GROUPED and ORDERED on service attributes.
+
+    QUERY
+
+    TRANSFORM results to specified CONTENT-TYPE
+```
+
+#### 11.1.3.3. Service Description
 
 ```javascript
     {
@@ -308,45 +510,81 @@ e.g., by ACTIVE, by TYPE.
     }
 ```
 
-When the service is deployed at a node, appropriate values for the
-placeholders (service\_id, service\_endpoint, service\_auth) SHALL be
-provided. The descriptive values (service\_name, service\_description)
-MAY be changed from what is specified herein.
+When the service is deployed at a node, appropriate values for the placeholders (service_id, service_endpoint, service_auth) SHALL be provided. The descriptive values (service_name, service_description) MAY be changed from what is specified herein.
 
-### Resource Distribution Network Policy Service {#Resource Distribution Network Policy Service}
+### 11.1.4. Resource Distribution Network Policy Service
 
-The resource distribution network policies service is used to return
-information about the policies that apply to the resource distribution
-network that the network node is a part of. The service SHALL return all
-of the key-value pairs listed that have a valid value. An implementation
-MAY omit the return of any key-value pair that is an optional key-value
-pair in a [Network Data Model \<Network Data Models\>]{role="ref"} for
-which a value is missing or NULL. The service MAY return additional
-policy key-value pairs. The service MAY be called at any node in the
-resource distribution network; all network nodes store an identical copy
-of the policy data.
+The resource distribution network policies service is used to return information about the policies that apply to the resource distribution network that the network node is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional policy key-value pairs. The service MAY be called at any node in the resource distribution network; all network nodes store an identical copy of the policy data.
 
-#### API
+#### 11.1.4.1. API
 
-#### Resource Distribution Network Policy
+**GET /policy**
 
-> // Return the description of network policies
->
-> DEFINE VIEW on
->
-> > *network node description* document containing the required output
-> > fields
-> >
-> > -   *resource distribution network description* document containing
-> >     the required output fields
-> > -   *resource distribution network policy* document containing the
-> >     required output fields
->
-> QUERY
->
-> TRANSFORM results to specified CONTENT-TYPE
+**Arguments:**
 
-#### Service Description
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Request Object:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;None
+
+**Results Object:**
+
+```javascript
+{
+
+    "timestamp": "string",
+                            // time of report, time/date encoding
+
+    "active": boolean;
+                            // is the network node active
+
+    "node_id": "string",
+                            // ID of the network node
+
+    "node_name": "string",
+                            // name of the network node
+
+    "network_id": "string",
+                            // id of the network
+
+    "network_name": "string",
+                            // name of the network
+
+    "network_description": "string",
+                            // description of the network
+
+    "policy_id": "string",
+                            // id of the policy description
+
+    "policy_version": "string",
+                            // version identifier for the policy
+
+    "TTL": integer
+                            // minimum time to live for resource data
+
+}
+```
+
+#### 11.1.4.2. Resource Distribution Network Policy
+
+```
+    // Return the description of network policies
+
+    DEFINE VIEW on
+
+        *network node description* document containing the required output fields
+
+        -   *resource distribution network description* document containing the required output fields
+        
+        -   *resource distribution network policy* document containing the required output fields
+
+    QUERY
+
+    TRANSFORM results to specified CONTENT-TYPE
+```
+
+#### 11.1.4.3. Service Description
 
 ```javascript
     {
@@ -373,38 +611,22 @@ of the policy data.
     }
 ```
 
-When the service is deployed at a node, appropriate values for the
-placeholders (service\_id, service\_endpoint, service\_auth) SHALL be
-provided. The descriptive values (service\_name, service\_description)
-MAY be changed from what is specified herein.
+When the service is deployed at a node, appropriate values for the placeholders (service_id, service_endpoint, service_auth) SHALL be provided. The descriptive values (service_name, service_description) MAY be changed from what is specified herein.
 
-### Change Log
+### 11.1.5. Change Log
 
 *NB*: The change log only lists major updates to the specification.
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning \<../Technical\_Spec/index\>]{role="doc"}
-[Registry \<../Technical\_Spec/index\>]{role="doc"}
-[Technical \<../Technical\_Spec/index\>]{role="doc"}
-[Specification \<../Technical\_Spec/index\>]{role="doc"} for prior
-change history not listed below.
+*NB*: See the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md) for prior change history not listed below.
 
-  ------------- ---------- ------------ ---------------------------------------------------------------------------------------------------------
-  **Version**   **Date**   **Author**   **Change**
+| **Version** | **Date** | **Author** | **Change** |
+|:-----------:|:--------:|:----------:|:----------:|
+|             | 20110921 | DR         | This document extracted from the monolithic V 0.24.0 document. [Archived copy (V 0.24.0)](https://docs.google.com/document/d/1Yi9QEBztGRzLrFNmFiphfIa5EF9pbV5B6i9Tk4XQEXs/edit?hl=en_US) |
+| 0.49.0      | 20110927 | DR         | Editorial updates to create stand alone version.Archived copy location TBD. (V MS:0.49.0) |
+| 0.50.0      | TBD      | DR         | Renumber all document models and service documents. Added node policy to control storage of attachments (default is stored). Archived copy location TBD. (V MS:0.50.0) |
+| Future      | TBD      |            |  Archived copy location TBD. (V MS:x.xx.x) |
+| 0.50.1      | 20130312 | JK         | This document extracted from original Google Doc and converted to RestructuredText. [Archived copy (V MS:0.49.0)](https://docs.google.com/document/d/1lATgircOBUOmsoFwia8su2o--TZ88AG4GOmn5NQ6jAc/edit) |
 
-                20110921   DR           This document extracted from the monolithic V 0.24.0 document. [Archived copy (V
-                                        0.24.0)](https://docs.google.com/document/d/1Yi9QEBztGRzLrFNmFiphfIa5EF9pbV5B6i9Tk4XQEXs/edit?hl=en_US)
-
-  0.49.0        20110927   DR           Editorial updates to create stand alone version.Archived copy location TBD. (V MS:0.49.0)
-
-  0.50.0        TBD        DR           Renumber all document models and service documents. Added node policy to control storage of attachments
-                                        (default is stored). Archived copy location TBD. (V MS:0.50.0)
-
-  Future        TBD                     Archived copy location TBD. (V MS:x.xx.x)
-
-  0.50.1        20130312   JK           This document extracted from original Google Doc and converted to RestructuredText. [Archived copy (V
-                                        MS:0.49.0)](https://docs.google.com/document/d/1lATgircOBUOmsoFwia8su2o--TZ88AG4GOmn5NQ6jAc/edit)
-  ------------- ---------- ------------ ---------------------------------------------------------------------------------------------------------
-
-### Working Notes and Placeholder Text
+### 11.1.6. Working Notes and Placeholder Text

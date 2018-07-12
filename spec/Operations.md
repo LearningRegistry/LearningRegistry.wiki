@@ -730,8 +730,7 @@ Multiple resource distribution networks and network communities MAY be establish
 
 For example, connecting an open community in an open IP space to a more restricted community might involve establishing a gateway node in the open community in a public IP space, providing a gateway node in for the restricted community in a DMZ, opening limited network ports between the DMZ and the other nodes in restricted community that operate within a closed IP space (possibly using an additional gateway), and locking down the connections between the open community and the DMZ gateway node. The illustration shows an example of such a gateway structure.
 
-[[https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/node_network_design.png|alt=Node Network Design]]
-
+![Node Network Design](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/node_network_design.png)
 
 ## 12.6. Resource Data Publication, Distribution and Access
 

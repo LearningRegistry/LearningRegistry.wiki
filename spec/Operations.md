@@ -1,6 +1,6 @@
 # 12. Learning Registry Operations: Learning Registry Technical Specification V OP:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#128-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -64,7 +64,7 @@ The network model MAY be instantiated in a set of procedures. The procedures ass
 
 *NB*: The procedures only establish the network structure and descriptive documents. They do not populate the network with resource data. In particular, adding a new node to a network does not load resource data into the node's resource data description document database.
 
-*NB*: The procedure does not state what services need to be provisioned at a node. Any organization can provision their own nodes, determine what services to offer (under what access constraints) and add the node to the network and community. To participate in resource distribution, each source and target resource data distribution node SHALL provision the appropriate source or destination process of the [Resource Data Distribution Service](Distribution-Services.md#resource-data-distribution-service).
+*NB*: The procedure does not state what services need to be provisioned at a node. Any organization can provision their own nodes, determine what services to offer (under what access constraints) and add the node to the network and community. To participate in resource distribution, each source and target resource data distribution node SHALL provision the appropriate source or destination process of the [Resource Data Distribution Service](Distribution-Services.md#71-resource-data-distribution-service).
 
 The procedures include VALIDATE steps which are explicit semantic rules that need to be enforced, generally involving values in different documents. The procedures also include REJECT steps. These are general rules designed to check if a document is well formed, that all mandatory fields are present, that values are from constrained vocabularies, that immutable values are not changed on update, etc. The procedure exits without changing the state of any database if validation fails (i.e., the procedure is a transaction).
 
@@ -358,7 +358,7 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
 
 An established network or community MAY be maintained by updating descriptions of network nodes, their services, their connectivity, descriptions of resource distribution networks and of network communities. By definition, elements of the network model SHALL NOT be deleted; they are transitioned from active to not active. *NB:* The data models contain forward links to other models. Deleting a document would require network-level garbage collection to determine when all links to a document have been deleted.
 
-If updating the description of a network node, its services or connectivity, the description of a the distribution network or the network community causes the descriptions to violate the requirements for the [Network Description](Resource-Distribution-Network-Model.md#network-description), the node SHALL NOT be considered to be a part of the corresponding distribution network and network community and SHALL NOT participate in any network or resource operations.
+If updating the description of a network node, its services or connectivity, the description of a the distribution network or the network community causes the descriptions to violate the requirements for the [Network Description](Resource-Distribution-Network-Model.md#214-network-description), the node SHALL NOT be considered to be a part of the corresponding distribution network and network community and SHALL NOT participate in any network or resource operations.
 
 ### 12.4.1. Change Network Node Description
 
@@ -750,15 +750,15 @@ In distribution, destination nodes SHALL filter all incoming resource data. Only
 
 Distribution SHALL add or update any node-specific data.
 
-Resource distribution network nodes distribute their data to other nodes. If a network node provides the resource data distribution service, it SHALL periodically launch the [Resource Data Distribution Service](Distribution-Services.md#resource-data-distribution-service) service to distribute resource data from the node to its connected nodes. Any node that wants to establish a connection with another node, i.e., wants to be the target of distribution, SHALL support the necessary services that allow the source node to distribute data to it.
+Resource distribution network nodes distribute their data to other nodes. If a network node provides the resource data distribution service, it SHALL periodically launch the [Resource Data Distribution Service](Distribution-Services.md#71-resource-data-distribution-service) service to distribute resource data from the node to its connected nodes. Any node that wants to establish a connection with another node, i.e., wants to be the target of distribution, SHALL support the necessary services that allow the source node to distribute data to it.
 
-Resource data is available for access by external agents through the access services at network nodes. Access MAY be provided via any of the supplied [Resource Data Access Services](Access-Services.md#resource-data-access-services), value-added services or via tools and applications that are built using these services. Other mechanisms to access resource data (e.g., direct access to the underlying data stores) SHALL NOT be supported.
+Resource data is available for access by external agents through the access services at network nodes. Access MAY be provided via any of the supplied [Resource Data Access Services](Access-Services.md#91-resource-data-access-services), value-added services or via tools and applications that are built using these services. Other mechanisms to access resource data (e.g., direct access to the underlying data stores) SHALL NOT be supported.
 
 Access SHALL satisfy trust and identity conditions. When available via distribution, the same resource data may be accessed from one or more nodes in one or more resource distribution networks, subject to their policies and the trust and identity conditions.
 
 There is no requirement to block access to resource data that is tagged as non distributatble.
 
-Resource distribution network nodes MAY provide [Broker Services](Broker-Services.md#broker-services). Operation of a broker service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
+Resource distribution network nodes MAY provide [Broker Services](Broker-Services.md#101-broker-services). Operation of a broker service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
 
 Service provisioning (publish, access, distribution, broker) SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
 
@@ -780,15 +780,15 @@ Access to information about the deletion of resource data is governed by a node-
 
 *Open Issue*: Using pure replication, when one node deletes a document, the delete will propagate. This MAY invalidate the required information about the tracking and persistence of deletions. What is the model for deletion versus TTL and access to deletion status for harvest?
 
-## 12.7. [Network Administration](#network-administration)
+## 12.7. Network Administration
 
-Resource distribution network nodes MAY provide [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#administrative-services). Operation of an administrative service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
+Resource distribution network nodes MAY provide [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#111-administrative-services). Operation of an administrative service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
 
 Provisioning of administrative services SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
 
 *Open Question*: Do we need a mechanism to control access to network data models beyond authentication controls?
 
-## 12.8. [Change Log](#change-log)
+## 12.8. Change Log
 
 *NB*: The change log only lists major updates to the specification.
 

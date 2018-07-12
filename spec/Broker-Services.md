@@ -24,11 +24,11 @@ This document is not standalone. The reader should be familiar with other parts 
 
 In particular, the reader needs to be aware that specific criteria for the services and APIs are presented in the [Data](Data-Model-and-API-Attributes-and-Behaviors.md) [Model](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [API](Data-Model-and-API-Attributes-and-Behaviors.md) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part, the [Resource](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Models](Resource-Data-Data-Model.md) part describes the data that broker services process, and the [Identity](Identity-Trust-Auth-and-Security.md), [Trust](Identity-Trust-Auth-and-Security.md), [Authentication](Identity-Trust-Auth-and-Security.md), [Security](Identity-Trust-Auth-and-Security.md) part describes security requirements.
 
-## 10.1. [Broker Services](#broker-services)
+## 10.1. Broker Services
 
 Broker services operate at a network node to process, transform, augment, amplify or otherwise manipulate the resource data held at a node. No broker services are currently defined. Broker services may be defined in future drafts or versions of the specification.
 
-## 10.2. [Change Log](#change-log)
+## 10.2. Change Log
 
 *NB*: The change log only lists major updates to the specification.
 

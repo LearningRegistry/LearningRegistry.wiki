@@ -110,9 +110,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
         PUBLISH the *network node services description* document to the node by the node owner to the node's *node document* database
 
         REJECT if the *network node service description* document is not valid
+```
 
 ### 12.3.2. Establish a Resource Distribution Network
 
+```
     // Create a base, one-node network with a network description
 
     PREREQUISITE: one active node // denoted the base node
@@ -148,9 +150,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
         REJECT if the *resource distribution network policy* document is not valid
 
         REJECT if a *resource distribution network policy* document exists
+```
 
 ### 12.3.3. Establish a Network Community
 
+```
     // Create a base, one-network community with a network description
 
     PREREQUISITE: one active node // denoted the base node
@@ -178,9 +182,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
         REJECT if the *network community description* document is not valid
 
         REJECT if a *network community description* document exists
+```
 
 ### 12.3.4. Add a Network Node to a Resource Distribution Network
 
+```
     // Add a node to an existing network
 
     // NB: Nothing in this process loads resource data into the node
@@ -206,9 +212,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
         // propagates network description and policy to only the new node
 
         // may proceed asynchronously
+```
 
 ### 12.3.5. Adding Connections within a Resource Distribution Network
 
+```
     // Add connectivity between two existing nodes in a network
 
     // A source node connects to a destination node
@@ -246,9 +254,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
     REJECT if the *network node connectivity description* document is not VALID
 
     REJECT if the same source -> destination active connection exists
+```
 
 ### 12.3.6. Connect Networks within a Community
 
+```
     // Add a gateway connection between two networks
 
     // NB: Nothing in this process distributes resource data across the gateway
@@ -288,9 +298,11 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
     REJECT if the *network node connectivity description* document is not VALID
 
     REJECT if the same source -> destination active connection exists
+```
 
 ### 12.3.7. Connect Communities
 
+```
     // Add a gateway connection between two communities
 
     // NB: Nothing in this process distributes resource data across the gateway
@@ -340,6 +352,7 @@ The procedures include VALIDATE steps which are explicit semantic rules that nee
     REJECT if the *network node connectivity description* document is not VALID
 
     REJECT if the same source -> destination active connection exists
+```
 
 ## 12.4. Maintaining Networks and Communities
 
@@ -349,6 +362,7 @@ If updating the description of a network node, its services or connectivity, the
 
 ### 12.4.1. Change Network Node Description
 
+```
     // update the description of any node
 
     PUBLISH the updated *network node description* document to the node
@@ -362,9 +376,11 @@ If updating the description of a network node, its services or connectivity, the
         REJECT if the *network node description* document is not an update
 
         // node may have only one network node description
+```
 
 ### 12.4.2. Delete a Network Node
 
+```
     // remove a node from a network
 
     // but the node remains, inaccessible
@@ -402,9 +418,11 @@ If updating the description of a network node, its services or connectivity, the
     FOR EACH *network node connectivity description* document
 
         PERFORM the Delete Node Network Connection process
+```
 
 ### 12.4.3. Change Node Service Description
 
+```
     // update the description of a service at any node
 
     PUBLISH the updated *network node services description* document to the node
@@ -416,9 +434,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node service description* document is not valid
 
     REJECT if the *network node service description* document is not an update
+```
 
 ### 12.4.4. Add Node Service
 
+```
     // add a service to any node
 
     PUBLISH the new *network node services description* document to the node
@@ -430,9 +450,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node service description* document is not valid
 
     REJECT if the *network node service description* document is not an addition
+```
 
 ### 12.4.5. Delete Node Service
 
+```
     // delete a service from any node
 
     PUBLISH the updated *network node services description* document to the node
@@ -446,9 +468,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node service description* document is not valid
 
     REJECT if the *network node service description* document is not an update
+```
 
 ### 12.4.6. Change Node Network Connectivity
 
+```
     // change the connectivity description of a connection from a node
 
     // unless there are mutable extension data elements, the process is a NO-OP
@@ -464,9 +488,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node connectivity description* document is not valid
 
     REJECT if the *network node connectivity description* document is not an update
+```
 
 ### 12.4.7. Delete Node Network Connectivity
 
+```
     // remove the connection from a node to another node
 
     // applies to intra-network or inter-network or inter-community
@@ -482,9 +508,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node connectivity description* document is not valid
 
     REJECT if the *network node connectivity description* document is not an update
+```
 
 ### 12.4.8. Change Node Filters
 
+```
     // change the filters at a node
 
     PUBLISH the updated *network node filter description* document
@@ -496,9 +524,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node filter description* document is not valid
 
     REJECT if the *network node filter description* document is not an update
+```
 
 ### 12.4.9. Delete Node Filters
 
+```
     // delete ALL filters at a node
 
     PUBLISH the updated *network node filter description* document
@@ -512,9 +542,11 @@ If updating the description of a network node, its services or connectivity, the
     REJECT if the *network node filter description* document is not valid
 
     REJECT if the *network node filter description* document is not an update
+```
 
 ### 12.4.10. Change Resource Distribution Network Description
 
+```
     // change the resource distribution network description
 
     // applied at some node
@@ -536,9 +568,11 @@ If updating the description of a network node, its services or connectivity, the
         // propagates resource distribution network description to all nodes in the network
 
         // may proceed asynchronously
+```
 
 ### 12.4.11. Delete Resource Distribution Network Description
 
+```
     // delete the resource distribution network description
 
     // applied at some node
@@ -562,9 +596,11 @@ If updating the description of a network node, its services or connectivity, the
         // propagates resource distribution network description to all nodes in the network
 
         // may proceed asynchronously
+```
 
 ### 12.4.12. Change Resource Distribution Network Policy
 
+```
     // change the resource distribution network policy
 
     // applied at some node
@@ -586,9 +622,11 @@ If updating the description of a network node, its services or connectivity, the
         // propagates resource distribution network policy to all nodes in the network
 
         // may proceed asynchronously
+```
 
 ### 12.4.13. Delete Resource Distribution Network Policy
 
+```
     // delete the resource distribution network policy
 
     // applied at some node
@@ -612,9 +650,11 @@ If updating the description of a network node, its services or connectivity, the
         // propagates resource distribution network policy to all nodes in the network
 
         // may proceed asynchronously
+```
 
 ### 12.4.14. Change Network Community Description
 
+```
     // change the network community description
 
     // applied at some node in some network in the community
@@ -640,9 +680,11 @@ If updating the description of a network node, its services or connectivity, the
         // propagates community description to all nodes in the community
 
         // may proceed asynchronously
+```
 
 ### 12.4.15. Delete Network Community Description
 
+```
     // delete the network community description
 
     // applied at some node in some network in the community
@@ -670,6 +712,7 @@ If updating the description of a network node, its services or connectivity, the
         // propagates community description to all nodes in the communities
 
         // may proceed asynchronously
+```
 
 ### 12.4.16. Network Discovery
 
@@ -687,7 +730,8 @@ Multiple resource distribution networks and network communities MAY be establish
 
 For example, connecting an open community in an open IP space to a more restricted community might involve establishing a gateway node in the open community in a public IP space, providing a gateway node in for the restricted community in a DMZ, opening limited network ports between the DMZ and the other nodes in restricted community that operate within a closed IP space (possibly using an additional gateway), and locking down the connections between the open community and the DMZ gateway node. The illustration shows an example of such a gateway structure.
 
-![picture_0](http://docs.learningregistry.org/en/latest/_images/picture_0.png)
+[[https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/node_network_design.png|alt=Node Network Design]]
+
 
 ## 12.6. Resource Data Publication, Distribution and Access
 
@@ -736,7 +780,7 @@ Access to information about the deletion of resource data is governed by a node-
 *Open Question*: Should the data persistence policies be network, not node, specific.
 
 *Open Issue*: Using pure replication, when one node deletes a document, the delete will propagate. This MAY invalidate the required information about the tracking and persistence of deletions. What is the model for deletion versus TTL and access to deletion status for harvest?
-    
+
 ## 12.7. Network Administration
 
 Resource distribution network nodes MAY provide [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#administrative-services). Operation of an administrative service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.

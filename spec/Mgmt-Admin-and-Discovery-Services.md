@@ -70,16 +70,12 @@ A network node SHALL maintain all of the data necessary to return the required k
 
     "doc_count": integer,
                             // number of unique:changes:` `resource data documents
-
                             // held by the node
-
                             //  only count distributable documents
 
     "total_doc_count": integer,
                             // number of unique resource data documents
-
                             // held by the node
-
                             // including non distributable documents
 
     "install_time": "string",
@@ -87,32 +83,26 @@ A network node SHALL maintain all of the data necessary to return the required k
 
     "start_time": "string",
                             // server restart time/date
-
                             // last reboot
 
     "last_in_sync": "string",
                             // time of last inbound sync
-
                             // omit if node has not sync’ed
 
     "in_sync_node": "string",
                             // id of the node from the last inbound sync
-
                             // omit if node has not sync’ed
 
     "last_out_sync": "string",
                             // time of last outbound sync
-
                             // omit if node has not sync’ed
 
     "out_sync_node": "string",
                             // id of the node for the last outbound sync
-
                             // omit if node has not sync’ed
 
     "earliestDatestamp": "string"
                             // oldest timestamp for harvest
-
                             // time/date encoding
 
 }
@@ -576,7 +566,7 @@ The resource distribution network policies service is used to return information
         *network node description* document containing the required output fields
 
         -   *resource distribution network description* document containing the required output fields
-        
+
         -   *resource distribution network policy* document containing the required output fields
 
     QUERY

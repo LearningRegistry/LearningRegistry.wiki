@@ -98,39 +98,28 @@ The internal storage of a resource data description document MAY include additio
 ```javascript
     "request_ID": ID,
                                     // resource data description document ID or
-    
                                     // resource ID
-    
                                     // optional
-    
                                     // ignored if ids_only is TRUE
-    
                                     // if missing return documents for ALL IDs
-    
+
     "by_doc_ID": boolean,
                                     // request is for a single document
-    
                                     // optional, default FALSE
-    
                                     // request_ID is a doc_ID
-    
+
     "by_resource_ID": boolean
                                     // request is for a collation of all documents
-    
                                     // for the specified resource
-    
                                     // optional, default TRUE
-    
                                     // request_ID is a resource_locator
-    
+
     "ids_only": boolean,
                                     // request is just for IDs, not documents
-    
                                     // optional, default FALSE
-    
+
     "resumption_token": "string",
                                     // flow control resumption token
-    
                                     // optional; provided as a result on prior calls
 ```
 
@@ -147,48 +136,37 @@ None
 ```javascript
     {
                                 // list of resource data descriptions to obtain
-    
+
          "by_doc_ID": boolean,
                                 // request is for specific document for each ID
-    
                                 // request_ID is a doc_ID
-    
                                 // optional, default FALSE,
-    
-    
-    
+
+
+
         "by_resource_ID": boolean,
                                 // request is for a collation of documents
-    
                                 // for each ID
-    
                                 // optional, default TRUE
-    
                                 // request_ID is a resource_locator
-    
+
         "ids_only": boolean,
                                 // request is just for IDs, not documents
-    
                                 // optional, default FALSE
-    
+
         "resumption_token": "string",
                                 // ▲ flow control resumption token
-    
+
                                 // optional; provided as a result on prior calls
-    
+
         "request_IDs": [request_ID]
                                 // array of
-    
                                 // resource ID or
-    
                                 // resource data description document ID
-    
                                 // optional
-    
                                 // ignored if ids_only is TRUE
-    
                                 // if missing return documents for ALL IDs
-    
+
     }
 ```
 
@@ -197,30 +175,26 @@ None
 ```javascript
     {
         "documents": [                              // list of resource data description documents
-    
+
             {
-    
+
                 "doc_ID": ID,
                                                     // document ID
-    
+
                 "document": [                       // resource data description documents
-    
+
                     {resource_data_description}     // array
-    
+
                 ]                                   // present only if ID is valid, otherwise NULL
-    
+
             }
-    
+
         ],
-    
+
         "resumption_token":  "string"               // ▲ flow control resumption token
-    
                                                     // present only if flow control is supported
-    
                                                     // present only if these results are paginated
-    
                                                     // NULL if this is the last set of paginated results
-    
     }
 ```
 
@@ -283,7 +257,7 @@ None
                 THEN SKIP if entry is prior to resumption point
 
             IF results object exceeds flow control or results size limits
-            
+
                 THEN EXIT LOOP
 
         Put the request_ID in the results object
@@ -297,7 +271,6 @@ None
                 THEN PUT the *resource* *data* *description* document in the results object
 
                     // all stored key-value pairs or only those defined in the spec
-
                     // as defined in the service description
 
                 ELSE PUT NULL in the results object
@@ -353,7 +326,6 @@ None
                     PUT the *resource data description* document in the results object
 
                         // all stored key-value pairs or only those defined in the spec
-
                         // as defined in the service description
 
             ELSE PUT NULL in the results object
@@ -425,37 +397,27 @@ None
         "id_limit": integer,
 
         :   // specify the maximum number of IDs
-
             // the service will return when requesting ALL
-
             // 0 means ALL is not a valid request
-
             // optional, return ALL if missing
 
         "doc_limit": integer,
 
         :   // specify the maximum number of documents
-
             // the service will return when requesting ALL
-
             // 0 means ALL is not a valid request
-
             // optional, return ALL if missing
 
         "spec_kv_only": boolean,
 
         :   // T to return only spec-defined key-value pairs
-
             // F to return all stored key-value pairs
-
             // optional, default F
 
         "flow_control": boolean
 
         :   // ▲ T if the implementation supports flow control
-
             // F if flow control is not supported
-
             // optional, default F, no flow control
 
     }
@@ -527,25 +489,18 @@ The Get Record verb returns the resource data description documents for the spec
 ```javascript
 "request_ID": ID,
                         // resource data description document ID or
-
                         // resource ID
-
                         // required
 
 "by_doc_ID": boolean,
                         // request is for a single document
-
                         // optional, default FALSE
-
                         // request_ID is a doc_ID
 
 "by_resource_ID": boolean
                         // request is for a collation of all documents
-
                         // for the specified resource
-
                         // optional, default TRUE
-
                         // request_ID is a resource_locator
 ```
 
@@ -563,25 +518,18 @@ The Get Record verb returns the resource data description documents for the spec
 {
     "request_ID": ID,
                             // resource data description document ID or
-
                             // resource ID
-
                             // required
 
     "by_doc_ID":        boolean,
                             // request is for a single document
-
                             // optional, default FALSE
-
                             // request_ID is a doc_ID
 
     "by_resource_ID",    boolean
                             // request is for a collation of all documents
-
                             // for the specified resource
-
                             // optional, default TRUE
-
                             // request_ID is a resource_locator
 
 }
@@ -593,14 +541,14 @@ The Get Record verb returns the resource data description documents for the spec
     {
         "OK": boolean,
                                 // T if successful
-    
+
         "error": "string",
                                 // text describing error
                                 // present only if NOT OK
-    
+
         "responseDate": "string",
                                 // time of report, time/date encoding
-    
+
         "request":
                                 // the API request
 
@@ -608,22 +556,17 @@ The Get Record verb returns the resource data description documents for the spec
             "verb": "getrecord",
                                                 // the literal "getrecord"
 
-
             "identifier": ID,
                                                 // request ID
-
 
             "by_doc_ID": boolean,
                                                 // request is for a single document
 
-
             "by_resource_ID": boolean,
                                                 // request is for a collation of documents
 
-
             "HTTP_request": "string"
                                                 // the HTTP request as a string
-
 
         },
 
@@ -777,16 +720,12 @@ The List Records verb returns the resource data description documents for docume
 ```javascript
 "from": "string",
                             // start of harvest time/date range
-
                             // optional, time/date
-
                             // earliest resource data timestamp if not present
 
 "until": "string"
                             // end of harvest time/date range
-
                             // optional, time/date
-
                             // latest resource data timestamp if not present
 ```
 
@@ -805,16 +744,12 @@ The List Records verb returns the resource data description documents for docume
 
     "from": "string",
                             // start of harvest time/date range
-
                             // optional, time/date
-
                             // earliest resource data timestamp if not present
 
     "until": "string"
                             // end of harvest time/date range
-
                             // optional, time/date
-
                             // latest resource data timestamp if not present
 }
 ```
@@ -1163,7 +1098,6 @@ A network node SHALL maintain all of the data necessary to return the required k
         earliestDatestamp := timestamp
 
             // the oldest guaranteed publish/update or delete timestamp
-
             // time/date encoding with service-specified granularity
 
         deletedRecord := deleted_data_policy from the node_policy from the
@@ -1393,22 +1327,15 @@ metadataPrefix = <string>
 
 by_doc_ID = boolean
                         // request is for a single document
-
                         // optional, default FALSE
-
                         // identifier is a doc_ID
-
                         // OAI-PMH extension
 
 by_resource_ID     = boolean,
                         // request is for a collation of all documents
-
                         // for the specified resource
-
                         // optional, default TRUE
-
                         // identifier is a resource_locator
-
                         // OAI-PMH extension
 ```
 
@@ -1426,7 +1353,6 @@ Contains:
 
 <request />
                         // required XML element
-
                         // includes extensions
 
 <error />
@@ -1725,7 +1651,7 @@ Contains:
         Complete XML
 
         EXIT
-        
+
     IF from not specified THEN from := earliest timestamp
 
     IF until not specified THEN until := latest timestamp
@@ -1809,7 +1735,7 @@ Contains:
     IF <ListRecords> is empty
 
     THEN
-    
+
         DELETE <ListRecords> element
 
         <error code="noRecordsMatch" />
@@ -1851,21 +1777,16 @@ verb = ListIdentifiers
 
 from = <date>
                             // start of harvest time/date range
-
                             // optional, time/date
-
                             // earliest resource data timestamp if not present
 
 until = <date>
                             // end of harvest time/date range
-
                             // optional, time/date
-
                             // latest resource data timestamp if not present
 
 metadataPrefix = <string>
                             // requested metadata dissemination format
-
                             // required
 ```
 
@@ -2043,9 +1964,9 @@ Contains:
     Build XML results document
 
     EMIT OAI-PMH namespace declarations
-    
+
     EMIT the required elements
-    
+
         <responseDate>time of report<responseDate>
 
         <request
@@ -2131,23 +2052,17 @@ verb = ListMetadataFormats
 
 identifier = <string>
                             // resource data description document ID
-
                             // optional
 
 by_doc_ID = boolean
                             // request is for a single document
-
                             // optional, default FALSE
-
                             // OAI-PMH extension
 
 by_resource_ID = boolean,
                             // request is for a collation of all documents
-
                             // for the specified resource
-
                             // optional, default TRUE
-
                             // OAI-PMH extension
 ```
 

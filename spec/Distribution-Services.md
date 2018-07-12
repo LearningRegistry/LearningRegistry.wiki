@@ -104,11 +104,11 @@ None
             THEN ABORT
 
                 // only one active gateway is allowed, faulty network description
-                
+
         FOR EACH node connectivity document
 
             GET the *network* *node* *description* document for the destination node
-            
+
                 (via the destination_node_url) to obtain
 
                 destination.network_id
@@ -222,27 +222,27 @@ None
     {                                   // results summary and errors
 
         "OK":        boolean,           // T if successful
-    
+
         "error":        "string",       // text describing error
-    
+
         "target_node_info":             // target distribution node data
-    
+
         {
-    
+
             "active":        boolean,       // is the destination network node active
-    
+
             "node_id":        "string",     // ID of the destination network node
-    
+
             "network_id":        "string",  // id of the network of the destination
-    
+
             "community_id":    "string",    // id of the community of the destination
-    
+
             "gateway_node":    boolean,     // destination node is a gateway node
-    
+
             "social_community":    boolean  // is community a social community
-    
+
         }
-    
+
     }
 ```
 
@@ -287,7 +287,8 @@ None
                                                 // authz values for the service
             "service_key": < T / F > ,
                                                 // does service use an access key
-            "service_https": < T / F > // does service require https
+            "service_https": < T / F >
+                                                // does service require https
         }
     }
 ```

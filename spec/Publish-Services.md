@@ -86,12 +86,12 @@ None
         "documents": [
                                 // array of
                                 // resource data description documents
-    
+
             {resource_data_description}
                                 // resource data to be published
-    
+
         ]
-    
+
     }
 ```
 
@@ -102,29 +102,29 @@ None
 
         "OK": boolean,
                                 // T if successful
-    
+
         "error": "string",
                                 // text describing global error
                                 // present only if NOT OK
-    
+
         "document_results": [
                                 // array of per document results
-    
+
             {
-    
+
                 "doc_ID": "string",
                                 // ID of the document
-    
+
                 "OK": boolean
                                 // T if document was published
-    
+
                 "error": "string"
                                 // text describing error or filter failure
                                 // present only if NOT OK
             }
-    
+
         ]
-    
+
     }
 ```
 
@@ -462,22 +462,22 @@ HTTP Headers
 Well formed XML instance document that conforms to the SWORD 1.3 specification.
 
 ```xml
-    <?xml version="1.0" encoding="utf-8"?>
-    <service xmlns="http://www.w3.org/2007/app" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:sword="http://purl.org/net/sword/">
-      <sword:version>1.3</sword:version>
-      <sword:verbose>true</sword:verbose>
-      <sword:noOp>true</sword:noOp>
-      <workspace>
-        <atom:title>...</atom:title>
-        <collection href="...">
-          <atom:title>...</atom:title>
-          <accept>application/json</accept>
-          <sword:mediation>true</sword:mediation>
-          <dcterms:abstract>...</dcterms:abstract>
-          <sword:collectionPolicy>...</sword:collectionPolicy>
-        </collection>
-      </workspace>
-    </service>
+<?xml version="1.0" encoding="utf-8"?>
+<service xmlns="http://www.w3.org/2007/app" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:sword="http://purl.org/net/sword/">
+  <sword:version>1.3</sword:version>
+  <sword:verbose>true</sword:verbose>
+  <sword:noOp>true</sword:noOp>
+  <workspace>
+    <atom:title>...</atom:title>
+    <collection href="...">
+      <atom:title>...</atom:title>
+      <accept>application/json</accept>
+      <sword:mediation>true</sword:mediation>
+      <dcterms:abstract>...</dcterms:abstract>
+      <sword:collectionPolicy>...</sword:collectionPolicy>
+    </collection>
+  </workspace>
+</service>
 ```
 
 ##### 8.1.2.1.2. SWORD: swordservice
@@ -511,10 +511,10 @@ IF the \[on-behalf-of-user\] is permitted to publish to the node
 ```xml
 <collection href="URL of the network node">
     <atom:title>node_name or node_id from the *network node description data model*</atom:title>
-        <accept>application/json</accept>
-        <sword:mediation>true</sword:mediation>
-        <dcterms:abstract>node_description from the *network node description data model*</dcterms:abstract>
-        <sword:collectionPolicy>Policy URL</sword:collectionPolicy>
+    <accept>application/json</accept>
+    <sword:mediation>true</sword:mediation>
+    <dcterms:abstract>node_description from the *network node description data model*</dcterms:abstract>
+    <sword:collectionPolicy>Policy URL</sword:collectionPolicy>
 </collection>
 ```
 
@@ -613,14 +613,10 @@ None
 ```javascript
     {
         "request_IDs":      // list of resource data descriptions to delete
-    
-    
+
         [                   // array of resource data description document ID
-    
             doc_ID          // required
-    
         ]
-    
     }
 ```
 
@@ -629,26 +625,24 @@ None
 ```javascript
     {
         "OK": boolean,              // T if successful
-    
+
         "error": "string",          // text describing global error
-    
                                     // present only if NOT OK
-    
+
         "document_results": [       // array of per document results
-    
-    
+
+
             {
                 "doc_ID": "string", // ID of the document
-    
+
                 "OK": boolean,      // T if document was deleted
-    
+
                 "error": "string"   // text describing deletion error
-    
                                     // present only if NOT OK
             }
-    
+
         ]
-    
+
     }
 ```
 
@@ -737,7 +731,7 @@ None
         "service_version": "0.10.0",
         "service_endpoint": "<node-service-endpoint-URL>",
         "service_auth":                                                 // service authentication and authorization descriptions
-        
+
         {
                 "service_authz": ["<authvalue>"],
                                                                         // authz values for the service
@@ -765,7 +759,7 @@ None
                 "msg_size_limit": integer
                                                                         // specify the maximum message size
         }
-    
+
     }
 ```
 

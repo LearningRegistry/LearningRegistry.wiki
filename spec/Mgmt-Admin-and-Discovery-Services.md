@@ -1,6 +1,6 @@
 # 11. Management, Administrative and Discovery Services: Learning Registry Technical Specification V MS:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#1115-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -155,7 +155,7 @@ When the service is deployed at a node, appropriate values for the placeholders 
 
 ### 11.1.2. Network Node Description Service
 
-The network node description service is used to return descriptive information about a network node, the resource distribution network that it is a part of and the network community that it is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional informational values.
+The network node description service is used to return descriptive information about a network node, the resource distribution network that it is a part of and the network community that it is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#213-network-data-models) for which a value is missing or NULL. The service MAY return additional informational values.
 
 #### 11.1.2.1. API
 
@@ -215,7 +215,7 @@ The network node description service is used to return descriptive information a
     "community_name": "string",
                             // name of the community
 
-    "community_description: "string",
+    "community_description": "string",
                             // description of the community
 
     "community_admin_identity": "string",
@@ -375,7 +375,7 @@ When the service is deployed at a node, appropriate values for the placeholders 
 
 ### 11.1.3. Network Node Services Service
 
-The network node services service is used to return the list of services available at a network node. For each service at a node, the service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional key-value pairs for a service.
+The network node services service is used to return the list of services available at a network node. For each service at a node, the service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#213-network-data-models) for which a value is missing or NULL. The service MAY return additional key-value pairs for a service.
 
 The service SHOULD group and sort the results in some logical form, e.g., by ACTIVE, by TYPE.
 
@@ -504,7 +504,7 @@ When the service is deployed at a node, appropriate values for the placeholders 
 
 ### 11.1.4. Resource Distribution Network Policy Service
 
-The resource distribution network policies service is used to return information about the policies that apply to the resource distribution network that the network node is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#network-data-models) for which a value is missing or NULL. The service MAY return additional policy key-value pairs. The service MAY be called at any node in the resource distribution network; all network nodes store an identical copy of the policy data.
+The resource distribution network policies service is used to return information about the policies that apply to the resource distribution network that the network node is a part of. The service SHALL return all of the key-value pairs listed that have a valid value. An implementation MAY omit the return of any key-value pair that is an optional key-value pair in a [Network Data Model](Resource-Distribution-Network-Model.md#213-network-data-models) for which a value is missing or NULL. The service MAY return additional policy key-value pairs. The service MAY be called at any node in the resource distribution network; all network nodes store an identical copy of the policy data.
 
 #### 11.1.4.1. API
 

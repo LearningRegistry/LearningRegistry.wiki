@@ -1,6 +1,6 @@
 # 2. Resource Distribution Network Model: Learning Registry Technical Specification V NM:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#22-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -33,15 +33,15 @@ The network model is defined in terms of nodes, their services, the assembly of 
 
 A **node** is a server process with network connectivity to either other nodes or to edge services. Nodes process **resource** **data** (e.g., network messages about resources, metadata, paradata, etc.).
 
-A node SHALL be described using the [network](#network-node-description-data-model) [node](#network-node-description-data-model) [data](#network-node-description-data-model) [model](#network-node-description-data-model). Only the owner of a node description MAY change the description. Certain attributes of the node description are immutable. *NB*: These are security constraints.
+A node SHALL be described using the [network](#2131-network-node-description-data-model) [node](#2131-network-node-description-data-model) [data](#2131-network-node-description-data-model) [model](#2131-network-node-description-data-model). Only the owner of a node description MAY change the description. Certain attributes of the node description are immutable. *NB*: These are security constraints.
 
 A node MAY provide five (5) different classes of services ([Services and APIs and Resource Data Data Models](Resource-Data-Data-Model.md)) are described in their respective parts of the specification:
 
--   **Publish** **Services**: [Resource Data Publish Services](Publish-Services.md#resource-data-publish-services) are used by external agents to push (publish) resource data from the external agent into the distribution network. The data model for publication data is specified below. A node that provides publish services MAY support different publishing APIs, but all SHALL use the publication data model.
--   **Access** **Services**: [Resource Data Access Services](Access-Services.md#resource-data-access-services) are used by external agents to discover, access and obtain (pull) resource data from the distribution network. A node that provides access services MAY support different access APIs.
--   **Distribution** **Services**: The [Resource Data Distribution Service](Distribution-Services.md#resource-data-distribution-service) is used to transfer, replicate and synchronize resource data from node X to node Y. X is the source node for distribution, Y is the destination node. To support security requirements, distribution is directed from X to Y; independent paired services [X→Y + Y→X] are used for bi-directional synchronization.
--   **Broker** **Services**: [Broker Services](Broker-Services.md#broker-services) operate at a node to augment, transform or process resource data held at that node to produce new or updated resource data for access or distribution. A node that provides broker services MAY support different broker processes.
--   **Administrative** **Services**: [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#administrative-services) are used to query a node to obtain its status or to trigger node administrative actions.
+-   **Publish** **Services**: [Resource Data Publish Services](Publish-Services.md#81-resource-data-publish-services) are used by external agents to push (publish) resource data from the external agent into the distribution network. The data model for publication data is specified below. A node that provides publish services MAY support different publishing APIs, but all SHALL use the publication data model.
+-   **Access** **Services**: [Resource Data Access Services](Access-Services.md#91-resource-data-access-services) are used by external agents to discover, access and obtain (pull) resource data from the distribution network. A node that provides access services MAY support different access APIs.
+-   **Distribution** **Services**: The [Resource Data Distribution Service](Distribution-Services.md#71-resource-data-distribution-service) is used to transfer, replicate and synchronize resource data from node X to node Y. X is the source node for distribution, Y is the destination node. To support security requirements, distribution is directed from X to Y; independent paired services [X→Y + Y→X] are used for bi-directional synchronization.
+-   **Broker** **Services**: [Broker Services](Broker-Services.md#101-broker-services) operate at a node to augment, transform or process resource data held at that node to produce new or updated resource data for access or distribution. A node that provides broker services MAY support different broker processes.
+-   **Administrative** **Services**: [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#111-administrative-services) are used to query a node to obtain its status or to trigger node administrative actions.
 
 *NB*: There are no requirements to provision any service at a node. Provisioning requirements MAY be established by the policies of a particular network or community. This specification permits non operational or non accessible networks.
 
@@ -66,7 +66,7 @@ A gateway node X that participates in some network N1 SHALL connect to a gateway
 
 A **network** **community** is a collection of interconnected resource distribution networks. A community MAY contain one or more resource distribution networks. A resource network SHALL be a member of only one community. Gateway nodes provide the connectivity between resources networks within a network community and MAY provide connectivity between networks in different communities. *NB*: A gateway node that provides an intra-community network gateway is undifferentiated from one that provides an inter-community network gateway.
 
-A network community SHALL be described using the [Network Community Description Data Model](Resource-Distribution-Network-Model.md#network-community-description-data-model). Only the owner of a network community description MAY change the description. Certain attributes of the network community description are immutable. *NB*: These are security constraints.
+A network community SHALL be described using the [Network Community Description Data Model](Resource-Distribution-Network-Model.md#2137-network-community-description-data-model). Only the owner of a network community description MAY change the description. Certain attributes of the network community description are immutable. *NB*: These are security constraints.
 
 Two types of network communities are defined:
 
@@ -110,7 +110,7 @@ All data models have a named attribute that is a "version" element (doc_version)
 
 All data models have a named attribute that indicates if the document instance is in use (active). Network data model document instances are never deleted; they transition from active to not active.
 
-Additional constraints on attributes values are detailed in [Data Model Attributes](Data-Model-and-API-Attributes-and-Behaviors.md#data-model-attributes).
+Additional constraints on attributes values are detailed in [Data Model Attributes](Data-Model-and-API-Attributes-and-Behaviors.md#511-data-model-attributes).
 
 #### 2.1.3.1 Network Node Description Data Model
 
@@ -371,7 +371,7 @@ The data model describing a node connectivity document; one document per connect
 
 *NB*: By policy, there SHALL be only one document with an active value of T and gateway_connection value of T per node.
 
-*NB*: The source URL is not strictly needed. It is present to enable [building a network map](Operations.md#network-discovery).
+*NB*: The source URL is not strictly needed. It is present to enable [building a network map](Operations.md#12416-network-discovery).
 
 *Working* *Assumption*: It is assumed that a vocabulary to describe additional types of connections is not needed.
 
@@ -607,13 +607,13 @@ The data model describing a network community document. Once the data model has 
 
 A valid, consistent network SHALL be described through a set of documents stored at each node in the network.
 
--   Each node SHALL store one instance of the [network node description document](Resource-Distribution-Network-Model.md#network-node-description-data-model). A document SHALL be unique per node.
--   Each node SHALL store one instance of the [network node services document](Resource-Distribution-Network-Model.md#network-node-service-description-data-model) for each service that it provides. A document SHALL be unique per node.
--   Each node SHALL store one instance of the [network node connectivity document](Resource-Distribution-Network-Model.md#network-node-connectivity-description-data-model) for each connection to the node. A document SHALL be unique per node.
--   Each node MAY store one instance of the [network node filter document](Resource-Distribution-Network-Model.md#network-node-filter-description-data-model). A document SHALL be unique per node.
--   Each node SHALL store one instance of the [resource distribution network description document](Resource-Distribution-Network-Model.md#resource-distribution-network-description-data-model). This document SHALL describe the network that the node is a part of. The contents of this document SHALL be identical for all nodes in the network.
--   Each node SHALL store one instance of the [resource distribution network policy document](Resource-Distribution-Network-Model.md#resource-distribution-network-policy-data-model). This document SHALL describe the policies of the network that the node is a part of. The contents of this document SHALL be identical for all nodes in the network.
--   The node SHALL store one instance of the [network community description document\<Network Community Description Data Model\>](Resource-Distribution-Network-Model.md#network-community-description-data-model). This document SHALL describe the community that the network is a part of. The contents of this document SHALL be identical for all nodes in the community.
+-   Each node SHALL store one instance of the [network node description document](Resource-Distribution-Network-Model.md#2131-network-node-description-data-model). A document SHALL be unique per node.
+-   Each node SHALL store one instance of the [network node services document](Resource-Distribution-Network-Model.md#2132-network-node-service-description-data-model) for each service that it provides. A document SHALL be unique per node.
+-   Each node SHALL store one instance of the [network node connectivity document](Resource-Distribution-Network-Model.md#2133-network-node-connectivity-description-data-model) for each connection to the node. A document SHALL be unique per node.
+-   Each node MAY store one instance of the [network node filter document](Resource-Distribution-Network-Model.md#2134-network-node-filter-description-data-model). A document SHALL be unique per node.
+-   Each node SHALL store one instance of the [resource distribution network description document](Resource-Distribution-Network-Model.md#2135-resource-distribution-network-description-data-model). This document SHALL describe the network that the node is a part of. The contents of this document SHALL be identical for all nodes in the network.
+-   Each node SHALL store one instance of the [resource distribution network policy document](Resource-Distribution-Network-Model.md#2136-resource-distribution-network-policy-data-model). This document SHALL describe the policies of the network that the node is a part of. The contents of this document SHALL be identical for all nodes in the network.
+-   The node SHALL store one instance of the [network community description document](Resource-Distribution-Network-Model.md#2137-network-community-description-data-model). This document SHALL describe the community that the network is a part of. The contents of this document SHALL be identical for all nodes in the community.
 
 Additional types of node and network description documents MAY be defined, but SHALL be defined as either (1) unique per node, (2) identical for nodes in a network or (3) identical for all nodes in a community. Other organizational classifications SHALL NOT be used.
 

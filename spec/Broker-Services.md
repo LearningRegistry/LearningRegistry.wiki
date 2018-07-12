@@ -1,6 +1,6 @@
 # 10. Broker Services: Learning Registry Technical Specification V BS:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#102-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 

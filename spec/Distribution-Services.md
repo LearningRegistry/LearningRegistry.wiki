@@ -1,6 +1,6 @@
 # 7. Distribution Services: Learning Registry Technical Specification V DS:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#72-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -26,7 +26,7 @@ In particular, the reader needs to be aware that specific criteria for services 
 
 ## 7.1. Resource Data Distribution Service
 
-The resource data distribution service is used to distribute (synchronize or replicate) the resource data from one node to its connected nodes (unidirectional). The resource data distribution service SHALL [apply filters](Data-Model-and-API-Attributes-and-Behaviors.md#resource-data-filtering), if present at the destination node, to restrict the resource data that is distributed. The resource data distribution service SHALL [apply validation](Data-Model-and-API-Attributes-and-Behaviors.md#resource-data-validation-and-publication) to restrict the resource data that is stored at the destination node. A destination node MAY reject any resource data description document based on the node's [policies](Data-Model-and-API-Attributes-and-Behaviors.md#resource-data-tos-signatures-and-trust-policy-enforcement): from an unverified or untrusted submitter, that is not signed or where the signature cannot be verified, that does not contain an accepted ToS, etc. The destination node MAY reject any document that is larger than the node can store. The destination node SHALL reject any document with a "do_not_distribute" key-value pair; this verification SHALL be performed before any other verification and SHALL short circuit all other verification.
+The resource data distribution service is used to distribute (synchronize or replicate) the resource data from one node to its connected nodes (unidirectional). The resource data distribution service SHALL [apply filters](Data-Model-and-API-Attributes-and-Behaviors.md#5126-resource-data-filtering), if present at the destination node, to restrict the resource data that is distributed. The resource data distribution service SHALL [apply validation](Data-Model-and-API-Attributes-and-Behaviors.md#51231-resource-data-validation-and-publication) to restrict the resource data that is stored at the destination node. A destination node MAY reject any resource data description document based on the node's [policies](Data-Model-and-API-Attributes-and-Behaviors.md#5124-resource-data-tos-signatures-and-trust-policy-enforcement): from an unverified or untrusted submitter, that is not signed or where the signature cannot be verified, that does not contain an accepted ToS, etc. The destination node MAY reject any document that is larger than the node can store. The destination node SHALL reject any document with a "do_not_distribute" key-value pair; this verification SHALL be performed before any other verification and SHALL short circuit all other verification.
 
 *NB*: There is no defined mechanism to define the acceptable ToS for a node.
 

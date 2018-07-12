@@ -1,6 +1,6 @@
 # 9. Access Services: Learning Registry Technical Specification V AS:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#9137-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -85,11 +85,11 @@ The internal storage of a resource data description document MAY include additio
 
 #### 9.1.1.1. API
 
-**GET /obtain?request_id=\<ID\>**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_doc_ID=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_resource_ID=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&ids_only=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&resumption_token=\<token\>
+**GET /obtain?request_id=\<ID\>**  
+        &by_doc_ID=\<T|F\>  
+        &by_resource_ID=\<T|F\>  
+        &ids_only=\<T|F\>  
+        &resumption_token=\<token\>  
 
 **POST /obtain**
 
@@ -478,9 +478,9 @@ The Get Record verb returns the resource data description documents for the spec
 
 ##### 9.1.2.1.1. API
 
-**GET /harvest/getrecord?request_id=\<id\>**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_doc_ID=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_resource_ID=\<T|F\>
+**GET /harvest/getrecord?request_id=\<id\>**  
+        &by_doc_ID=\<T|F\>  
+        &by_resource_ID=\<T|F\>  
 
 **POST /harvest/getrecord**
 
@@ -1224,7 +1224,7 @@ The List Sets verb returns the list of sets used to organize resource data descr
 
 When the service is deployed at a node, appropriate values for the placeholders (service_id, service_endpoint, service_auth) SHALL be provided. Appropriate values for the service_data elements SHALL be provided. The descriptive values (service_name, service_description) MAY be changed from what is specified herein.
 
-### 9.1.3. OAI-PMH Harvest Service {#OAI-PMH Harvest Service}
+### 9.1.3. OAI-PMH Harvest Service
 
 The OAI-PMH harvest services can be used by an external agent to connect to a node to harvest (pull) the resource data (e.g., the metadata or paradata) contained in the resource data description documents stored at the node. The service defines how to harvest a variety of metadata formats (DC, LOM), paradata formats, etc., along with full resource data description documents stored at the node. Unless specified, the service SHALL support OAI-PMH V2.0. Harvest is done by resource data description document ID or by resource ID, i.e., by resource locator. Set-based harvesting is not currently supported. Flow control is not currently supported.
 
@@ -1294,21 +1294,21 @@ If the requested metadata dissemination is not available for the requested ID, t
 
 ##### 9.1.3.1.1. API
 
-**GET /OAI-PMH?verb=GetRecord**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&identifier=\<ID\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&metadataPrefix=\<resourcedataformat\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_doc_ID=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_resource_ID=\<T|F\>
+**GET /OAI-PMH?verb=GetRecord**  
+        &identifier=\<ID\>  
+        &metadataPrefix=\<resourcedataformat\>  
+        &by_doc_ID=\<T|F\>  
+        &by_resource_ID=\<T|F\>  
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=GetRecord
-&identifier=\<ID\>
-&metadataPrefix=\<resourcedataformat\>
-&by_doc_ID=\<T|F\>
-&by_resource_ID=\<T|F\>
+verb=GetRecord  
+&identifier=\<ID\>  
+&metadataPrefix=\<resourcedataformat\>  
+&by_doc_ID=\<T|F\>  
+&by_resource_ID=\<T|F\>  
 
 **Request Key-Value Pairs (as per OAI-PMH Specification, with Learning Registry extensions)**
 
@@ -1544,19 +1544,19 @@ The List Records verb SHALL support the return of resource_data independent of w
 
 ##### 9.1.3.2.1. API
 
-**GET /OAI-PMH?verb=ListRecords**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&from=\<date\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&until=\<date\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&metadataPrefix=\<resourcedataformat\>
+**GET /OAI-PMH?verb=ListRecords**  
+        &from=\<date\>  
+        &until=\<date\>  
+        &metadataPrefix=\<resourcedataformat\>  
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListRecords
-&from=\<date\>
-&until=\<date\>
-&metadataPrefix=\<resourcedataformat\>
+verb=ListRecords  
+&from=\<date\>  
+&until=\<date\>  
+&metadataPrefix=\<resourcedataformat\>  
 
 **Request Key-Value Pairs (as per OAI-PMH Specification, with Learning Registry extensions)**
 
@@ -1755,19 +1755,19 @@ The API is functionally equivalent to the List Records API, only header informat
 
 ##### 9.1.3.3.1. API
 
-**GET /OAI-PMH?verb=ListIdentifiers**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&from=\<date\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&until=\<date\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&metadataPrefix=\<resourcedataformat\>
+**GET /OAI-PMH?verb=ListIdentifiers**  
+        &from=\<date\>  
+        &until=\<date\>  
+        &metadataPrefix=\<resourcedataformat\>  
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListIdentifiers
-&from=\<date\>
-&until=\<date\>
-&metadataPrefix=\<resourcedataformat\>
+verb=ListIdentifiers  
+&from=\<date\>  
+&until=\<date\>  
+&metadataPrefix=\<resourcedataformat\>  
 
 **Request Key-Value Pairs (as per OAI-PMH Specification)**
 
@@ -2030,19 +2030,19 @@ The service SHALL include the Learning Registry JSON resource data description d
 
 ##### 9.1.3.5.1. API
 
-**GET /OAI-PMH?verb=ListMetadataFormats**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&identifier=\<id\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_doc_ID=\<T|F\>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&by_resource_ID=\<T|F\>
+**GET /OAI-PMH?verb=ListMetadataFormats**  
+        &identifier=\<id\>  
+        &by_doc_ID=\<T|F\>  
+        &by_resource_ID=\<T|F\>  
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListMetadataFormats
-&identifier=\<id\>
-&by_doc_ID=\<T|F\>
-&by_resource_ID=\<T|F\>
+verb=ListMetadataFormats  
+&identifier=\<id\>  
+&by_doc_ID=\<T|F\>  
+&by_resource_ID=\<T|F\>  
 
 **Request Key-Value Pairs (as per OAI-PMH Specification,with Learning Registry extensions)**
 

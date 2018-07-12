@@ -1,6 +1,6 @@
 # 8. Publish Services: Learning Registry Technical Specification V PS:0.50.1
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#814-change-log) for links to prior stable versions.
 
 Major changes and additions from the prior version (0.24.0) are marked with ▲.
 
@@ -26,7 +26,7 @@ In particular, the reader needs to be aware that specific criteria for services 
 
 ## 8.1. Resource Data Publish Services
 
-Publish services are used to push resource data into the network. They are used by external publishing edge nodes. All resource data publishing services SHALL [apply filters](Data-Model-and-API-Attributes-and-Behaviors.md#resource-data-filtering) if present to restrict the resource data that is published to the node. All resource data publishing services SHALL [apply validation](Data-Model-and-API-Attributes-and-Behaviors.md#resource-data-validation-and-publication) to restrict the resource data that is published to the node. The validation process MAY also provide local updates to the resource document prior to it being published. Any resource data publishing service MAY reject any resource data for any reason:
+Publish services are used to push resource data into the network. They are used by external publishing edge nodes. All resource data publishing services SHALL [apply filters](Data-Model-and-API-Attributes-and-Behaviors.md#5126-resource-data-filtering) if present to restrict the resource data that is published to the node. All resource data publishing services SHALL [apply validation](Data-Model-and-API-Attributes-and-Behaviors.md#5123-resource-data-validation-and-publication) to restrict the resource data that is published to the node. The validation process MAY also provide local updates to the resource document prior to it being published. Any resource data publishing service MAY reject any resource data for any reason:
 
 -   From an untrusted submitter
 -   From an anonymous submitter
@@ -597,7 +597,7 @@ The service MAY implement different deletion policies:
 
 *NB*: A mechanism to delete all resource data description documents associated with a single resource identifier (resource locator) is not provided since these resource data description documents may have different owners.
 
-*NB*: The deletion process SHALL be consistent with the [Resource](Operations.md#resource-data-persistence) [Data](Operations.md#resource-data-persistence) [Persistence](Operations.md#resource-data-persistence) policy.
+*NB*: The deletion process SHALL be consistent with the [Resource](Operations.md#1261-resource-data-persistence) [Data](Operations.md#1261-resource-data-persistence) [Persistence](Operations.md#1261-resource-data-persistence) policy.
 
 #### 8.1.3.1. API
 

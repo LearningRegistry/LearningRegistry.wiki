@@ -1,6 +1,6 @@
 # 1. General Matter: Learning Registry Technical Specification - V GM:0.51.0
 
-See the [Change Log](#change-log) for links to prior stable versions.
+See the [Change Log](#19-change-log) for links to prior stable versions.
 
 Shading indicates major changes and additions from the prior version (0.50.1). Also indicated with ▲.
 
@@ -24,11 +24,7 @@ There is no central control, central registries or central repositories in the c
 
 ## 1.2. Specification License
 
-The Learning Registry Technical Specification is being developed under
-the Open Web Foundation Contributor License Agreement 1.0 - Patent and
-Copyright (CLA 1.0).. The intent is that the final specification will be
-released under the Open Web Foundation Final Specification Agreement
-(OWFa 1.0). Later versions may apply.
+The Learning Registry Technical Specification is being developed under the Open Web Foundation Contributor License Agreement 1.0 - Patent and Copyright (CLA 1.0).. The intent is that the final specification will be released under the Open Web Foundation Final Specification Agreement (OWFa 1.0). Later versions may apply.
 
 > Your use of this Specification may be subject to other third party rights. THIS SPECIFICATION IS PROVIDED "AS IS." The contributors expressly disclaim any warranties (express, implied, or otherwise), including implied warranties of merchantability, non-infringement, fitness for a particular purpose, or title, related to the Specification. The entire risk as to implementing or otherwise using the Specification is assumed by the Specification implementer and user. IN NO EVENT WILL ANY PARTY BE LIABLE TO ANY OTHER PARTY FOR LOST PROFITS OR ANY FORM OF INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER FROM ANY CAUSES OF ACTION OF ANY KIND WITH RESPECT TO THIS SPECIFICATION OR ITS GOVERNING AGREEMENT, WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, AND WHETHER OR NOT THE OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
@@ -36,7 +32,7 @@ released under the Open Web Foundation Final Specification Agreement
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in the Learning Registry Technical Specification are to be interpreted as described in [RFC 2119](http://tools.ietf.org/html/rfc2119).
 
-The vocabulary of terms used in describing the Learning Registry and in the Learning Registry Technical Specification are listed in the [Glossary](#glossary). Specific terms are set in **bold** when introduced in context.
+The vocabulary of terms used in describing the Learning Registry and in the Learning Registry Technical Specification are listed in the [Glossary](#17-glossary). Specific terms are set in **bold** when introduced in context.
 
 Data models are described in a JSON-like notation. It follows JSON syntax, but instead of providing the value for a name, the data model defines the JavaScript data type of the named element. A description of the element, further restrictions on the value space (e.g., if a string is a URL) and if the element is optional or required is described in a comment. This model is used for convenience in early prototyping. A future version of the specification may describe the data models and their implementation binding independently.
 

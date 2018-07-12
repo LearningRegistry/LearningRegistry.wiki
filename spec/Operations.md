@@ -780,7 +780,7 @@ Access to information about the deletion of resource data is governed by a node-
 
 *Open Issue*: Using pure replication, when one node deletes a document, the delete will propagate. This MAY invalidate the required information about the tracking and persistence of deletions. What is the model for deletion versus TTL and access to deletion status for harvest?
 
-## 12.7. Network Administration
+## 12.7. [Network Administration](#network-administration)
 
 Resource distribution network nodes MAY provide [Administrative Services](Mgmt-Admin-and-Discovery-Services.md#administrative-services). Operation of an administrative service SHALL be determined by the governance and policy rules of a resource distribution network or network node, not via this specification.
 
@@ -788,7 +788,7 @@ Provisioning of administrative services SHALL be determined by the governance an
 
 *Open Question*: Do we need a mechanism to control access to network data models beyond authentication controls?
 
-## 12.8. Change Log
+## 12.8. [Change Log](#change-log)
 
 *NB*: The change log only lists major updates to the specification.
 

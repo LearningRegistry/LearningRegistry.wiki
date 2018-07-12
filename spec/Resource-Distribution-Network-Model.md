@@ -85,7 +85,7 @@ Other network topology restrictions MAY be established by the policies of a part
 
 The diagram illustrates the network model. In the diagram there are three resource distribution networks (A, B, C) and two network communities (X and Y). Resource distribution network A connects to network B; both are part of the same community. Resource distribution network A also connects to network C and network C connects to network B. Resource distribution network C is in a different network community from A and B. If either network community X or Y was a closed community, the inter-network connection would not be permitted.
 
-[[https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/node_network_model.png|alt=Node Network Model]]
+![Node Network Model](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/node_network_model.png)
 
 ### 2.1.3. Network Data Models
 
@@ -621,7 +621,7 @@ The illustration shows the mapping of documents to nodes and the distribution an
 
 *NB*: Filters are not shown.
 
-[[https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/resource_distribution.png|alt=Resource Distribution]]
+![Resource Distribution](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/images/resource_distribution.png)
 
 ## 2.2. Change Log
 

@@ -10,11 +10,11 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * [Guide for Consuming Learning Registry Records](examples-API/Consuming-Learning-Registry-Records.md) - How to harvest and parse Learning Registry records with code examples.
 
-* [Slice API](http://docs.learningregistry.org/en/latest/slicing/index.html#api) - The Slice API enables users to retrieve a subset of records.
+* [Slice API](examples-API/Slicing.md#api) - The Slice API enables users to retrieve a subset of records.
 
 * [Examples](examples-API/Examples.md) - A page for sharing examples (metadata, paradata, queries).
 
-* [Learning Registry in 20 Minutes or Less](http://docs.learningregistry.org/en/latest/start/20min.html) - A full walk through of creating, uploading, downloading, verifying, updating, and replacing envelopes.
+* [Learning Registry in 20 Minutes or Less](start/20-Minute-Guide.md) - A full walk through of creating, uploading, downloading, verifying, updating, and replacing envelopes.
 
 * [Known Public Keys](https://docs.google.com/spreadsheet/ccc?key=0AvuZnuv2HuPWdEhmNTREcGhRc0NaRUpybnlaN2M5cWc#gid=0) - A list of known Public Keys of publishers in the LR.
 
@@ -32,9 +32,9 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 ## Installing and Setting Up an LR Node
 
-The code hosted here on GitHub is used to run a Learning Registry node implementing the [Learning Registry Technical Specification v0.50.1] (http://docs.learningregistry.org/en/latest/spec/Technical_Spec/index.html).  Listed below are resources to help install and setup a Learning Registry node on different operating systems.
+The code hosted here on GitHub is used to run a Learning Registry node implementing the [Learning Registry Technical Specification v0.51.0] (specs/Technical-Spec.md).  Listed below are resources to help install and setup a Learning Registry node on different operating systems.
 
-* [Linux Installation](http://docs.learningregistry.org/en/latest/install/ubuntu.html) - Instructions for setting up a node on Ubuntu 12.04 LTS.
+* [Linux Installation](install/Linux-Installation-Guide.md) - Instructions for setting up a node on Ubuntu 12.04 LTS.
 
 * [AMI Installation](https://docs.google.com/a/adlnet.gov/document/d/1XxEyv1y6Nv2ELTPAoS7l3UHwjuwg7Q981xGbQ-5v6yQ/edit?hl=en_US) - Instructions for setting up a node using an existing Amazon Machine Instance.
 

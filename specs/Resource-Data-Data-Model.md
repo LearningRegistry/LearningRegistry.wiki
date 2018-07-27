@@ -224,7 +224,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
             {
                 "$ref": "file:lr/schema/v_0_51/deleted_resource_data.json"
             }
-    
+
         ]
     }
 ```
@@ -236,7 +236,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
         "$schema": "http://tools.ietf.org/html/draft-zyp-json-schema-03",
         "title": "resource_data",
         "description": "Resource Data version 0.51 for inline payload",
-    
+
         "extends":{
             "$ref": "file:lr/schema/abstract_inline_resource_data.json"
         },
@@ -279,20 +279,20 @@ Following is Resource Data Description Data Model described using [JSON Schema V
                     "type": "string"
                 },
                 "description": "A list of doc_ID that refer to RD3 that this RD3 should replace"
-    
+
             },
             "doc_version": {
                 "type": "string",
                 "enum": ["0.51.0"],
                 "required": true
             }
-    
+
         },
         "patternProperties": {
             "X_.*" : {}
         },
         "additionalProperties": false
-    
+
     }
 ```
 
@@ -320,7 +320,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
             "payload_schema": {
                 "required": true
             }
-    
+
         }
     }
 ```
@@ -395,7 +395,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
         "$schema": "http://tools.ietf.org/html/draft-zyp-json-schema-03",
         "title": "resource_data",
         "description": "Resource Data version 0.51 for linked payload",
-    
+
         "extends": {
             "$ref": "file:lr/schema/abstract_linked_resource_data.json"
         },
@@ -435,14 +435,14 @@ Following is Resource Data Description Data Model described using [JSON Schema V
                     "type": "string"
                 },
                 "description": "A list of doc_ID that refer to RD3 that this RD3 should replace"
-    
+
             },
             "doc_version": {
                 "type": "string",
                 "enum": ["0.51.0"],
                 "required": true
             }
-    
+
         },
         "patternProperties": {
             "X_.*" : {}
@@ -475,7 +475,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
             "payload_schema": {
                 "required": true
             }
-    
+
         }
     }
 ```
@@ -514,7 +514,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
                 "required": true,
                 "properties": {
                     "submitter_type": {
-    
+
                         "type": "string",
                         "enum": ["anonymous", "user", "agent"],
                         "required": true
@@ -648,7 +648,7 @@ Following is Resource Data Description Data Model described using [JSON Schema V
                 "items": {
                     "type": "string"
                 }
-    
+
             },
             "resource_TTL": {
                 "description": "TTL from resource owner for the resource itself, in days",
@@ -847,7 +847,7 @@ The data model for a tombstone SHALL adhere to the following [JSON Schema](http:
                         },
                         "description": "A list of URLs that the public_key used for verifying the first RD3 that signaled tombstone may be retrieved"
                     }
-    
+
                 }
             },
             "create_timestamp": {
@@ -870,7 +870,7 @@ The data model for a tombstone SHALL adhere to the following [JSON Schema](http:
                 "required": true,
                 "description": "Flag to indicate that this instance MUST not be distributed to other nodes."
             }
-    
+
         }
     }
 ```
@@ -894,6 +894,6 @@ The data model for a tombstone SHALL adhere to the following [JSON Schema](http:
 | 0.50.0      | TBD      | DR         | Renumber all document models and service documents. Added node policy to control storage of attachments (default is stored). Add page size as service doc setting with flow control.Archived copy location TBD. (V RM:0.50.0) |
 | Future      | TBD      |            | Assertion (relation/sameas) and trust documents.Archived copy location TBD. (V RM:x.xx.x) |
 | 0.50.1      | 20130226 | JK         | Convert to RestructuredText formatting. Adding model changes Replacement Documents and Tombstones per [Amendment (V 0.3)](https://docs.google.com/document/d/1JpwEQ4J6ruQUe502K4XzLnWqvC5L67vjasTTFKQo9e8/edit). [Archived Copy (V RM:0.49.0)](https://docs.google.com/document/d/1zD0PUvQB0g-JpdbcioDL7WZByGtP79jbf0OoyQLISDM/edit) Added missing field update_timestamp which got removed from some previous version inadvertently. node_timestamp removed from deprecation. |
-| 0.51.0      | 20140219 | jH         | Changed resource_data field type to string per recent changes to signing process. Schema includes updated to 0.51.0 as well. [Archive copy (V RM:0.50.0)](http://docs.learningregistry.org/en/0.50.1/spec/Resource_Data_Data_Model/index.html) |
+| 0.51.0      | 20140219 | jH         | Changed resource_data field type to string per recent changes to signing process. Schema includes updated to 0.51.0 as well. |
 
 ## 3.3. Working Notes and Placeholder Text

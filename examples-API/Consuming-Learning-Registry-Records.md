@@ -1,10 +1,10 @@
-The Learning Registry provides [RESTful services](http://docs.learningregistry.org/en/latest/spec/Services_and_APIs/index.html#services-and-apis) to access metadata and paradata about educational resources.  The guidance below is intended to help you write software that will use the Learning Registry’s services to consume metadata and paradata.  The guidance is broken down into two steps.  The first step is harvesting records from the Learning Registry.  The second step is parsing the harvested records.  Each step provides python code examples.  The full python code is available from:
+The Learning Registry provides [RESTful services](../specs/Services-and-APIs.md#services-and-apis) to access metadata and paradata about educational resources.  The guidance below is intended to help you write software that will use the Learning Registry’s services to consume metadata and paradata.  The guidance is broken down into two steps.  The first step is harvesting records from the Learning Registry.  The second step is parsing the harvested records.  Each step provides python code examples.  The full python code is available from:
 
 > https://gist.github.com/wegrata/6295401
 
 ## 1.  Harvesting Records
 
-The [harvest service](http://docs.learningregistry.org/en/latest/spec/Access_Services/index.html#basic-harvest-service) is the recommended service to use when getting started (other services that can be used are [obtain](http://docs.learningregistry.org/en/latest/spec/Access_Services/index.html#basic-obtain-service) and [slice](http://docs.learningregistry.org/en/latest/slicing/index.html)).  The harvest [listrecords](http://docs.learningregistry.org/en/latest/spec/Access_Services/index.html#list-records) verb returns (in batches of 100 documents) records within an optional specific time/date range.  Both GET and POST methods are supported.  The GET method is shown below.
+The [harvest service](../specs/Access-Services.md#basic-harvest-service) is the recommended service to use when getting started (other services that can be used are [obtain](../specs/Access-Services.md#basic-obtain-service) and [slice](Slicing.md)).  The harvest [listrecords](../specs/Access-Services.md#list-records) verb returns (in batches of 100 documents) records within an optional specific time/date range.  Both GET and POST methods are supported.  The GET method is shown below.
 
 ```
 GET <node url>/harvest/listrecords[?from=<date>&until=<date>&resumption_token=<token>]
@@ -14,7 +14,7 @@ Example: https://node01.public.learningregistry.net/harvest/listrecords
 
 > NOTE: If clicking the example in a browser, an extension like jsonview is recommended.
 
-Results are returned as an array of JSON.  The main elements of the [result object](http://docs.learningregistry.org/en/latest/spec/Access_Services/index.html#id5) are:
+Results are returned as an array of JSON.  The main elements of the [result object](../specs/Access-Services.md#id5) are:
 * “OK”: boolean // T if successful
 * “error”: “string” // only present if NOT OK describing error
 * “responseDate”: “string” // timestamp
@@ -64,7 +64,7 @@ def harvest(start_url):
 
 ## 2. Parsing Records
 
-Each record in the Learning Registry is based on the [resource data description data model](http://docs.learningregistry.org/en/latest/spec/Resource_Data_Data_Model/index.html#resource-data-description-data-model).  The primary elements in the data model are:
+Each record in the Learning Registry is based on the [resource data description data model](Resource-Data-Data-Model.md).  The primary elements in the data model are:
 * “resource_data”: “string” or JSON object // describes the resource itself (metadata or paradata).
 * “resource_locator”: “string”             // URL of the resource
 

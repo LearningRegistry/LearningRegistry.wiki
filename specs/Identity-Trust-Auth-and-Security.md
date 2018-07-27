@@ -150,6 +150,6 @@ All services SHOULD maintain a secure log of all service actions. Details of log
 | 0.50.0      | TBD      | DR         | Renumber all document models and service documents.Archived copy location TBD. (V IT:0.50.0) |
 | Future      | TBD      |            | Archived copy location TBD. (V IT:x.xx.x) |
 | 0.50.1      | 20130312 | JK         | Converted specification source to RestructuredText. [Archived copy (V IT:0.49.0)](https://docs.google.com/document/d/1vK66RY4S6AVtMJXB7jSqwl30J6NVBj6Gs8UWBcP-IPY/edit) node_timestamp removed from deprecation. |
-| 0.51.0      | 20140219 | jH         | Changed signing process to ignore all data [Archived copy (V IT:0.50.1)](http://docs.learningregistry.org/en/0.50.1/spec/Identity_Trust_Auth_and_Security/index.html) |
+| 0.51.0      | 20140219 | jH         | Changed signing process to ignore all data |
 
 ## 4.6. Working Notes and Placeholder Text

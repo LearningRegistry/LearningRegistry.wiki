@@ -60,8 +60,9 @@ Some Learning Registry nodes will have Flow Control enabled for Slice. This mean
 
 ## API
 
-** GET /slice **
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Query Parameters:**
+** GET \/slice ** 
+
+**Query Parameters:**
 
 -   **from** – (date) date of publication to learning registry in the form: YYYY-MM-DD, optional 
 -   **until** – (date) date of publication to learning registry in the form: YYYY-MM-DD, optional 
@@ -70,14 +71,14 @@ Some Learning Registry nodes will have Flow Control enabled for Slice. This mean
 -   **ids_only** – (boolean) whether to return only a list of IDs or a list of full documents, optional, default is false 
 -   **resumption_token** – (string) a token received from a previous query that instructs the node to return the next page of results for that query, optional 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example Usage**
+**Example Usage**
 
 ```
 http://<nodeUrl>/slice?start_date=<date>&any_tags=<tag1>,<tag2>,<tag3>...
 http://<nodeUrl/slice?start_date=<date>&identity=<identity>
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Response Object:**
+**Response Object:**
 
 ```javascript
 {

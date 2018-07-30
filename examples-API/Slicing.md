@@ -58,9 +58,9 @@ The user may also specify a Boolean argument 'ids_only'. If true, only doc IDs a
 
 Some Learning Registry nodes will have Flow Control enabled for Slice. This means that the node administrator can specify a cap on the number of results returned for a given query. In such cases, when results are returned, they will include a "resumption_token" field. The value of this field is a token that can be used as an argument to re-slice the node, in which case, in which case the next page of results is returned. (To set Flow Control parameters, node administrators should run /config/services/Slice.py and they will be led through a series of prompts to specify the values.)
 
-## API
+## API 
 
-** GET \/slice ** 
+**GET /slice** 
 
 **Query Parameters:**
 

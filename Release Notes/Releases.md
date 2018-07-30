@@ -1,3 +1,5 @@
+## 2016 March - LR v0.52.0
+
 ## 2014 February - LR v0.51.0
 
 ## 2013 January - LR v0.49.0

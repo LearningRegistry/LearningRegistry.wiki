@@ -146,8 +146,10 @@ OR, if *ids_only* is true:
 
 `http://<nodeUrl>/slice?any_tags=french,spanish,german&resumption_token=eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJrZXlzIjogWyJtYXRoZW1hdGljcyJdLCAib2Zmc2V0IjogMTAwfQ.Zj05MgBHDJFrivmHjawnrV3EiFej_jllHOIEdiMnOoo`
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - The next page of results for the above query, where the token specified came as part of the result object for a previous query
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - The next page of results for the above query, where the token specified came as part of the result object for a 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;previous query
 
 `http://<nodeUrl>/slice?from=2011-05-27&until=2011-06-14&any_tags=arithmetic`
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - IDs of docs containing the keyword 'arithmetic' and were received by the Learning Registry between May 27th and June 14th 2011.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - IDs of docs containing the keyword 'arithmetic' and were received by the Learning Registry between May 27th 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and June 14th 2011.

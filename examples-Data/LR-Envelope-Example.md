@@ -1,6 +1,6 @@
-Visit the [Resource Data Description Model (envelope) section](https://docs.google.com/document/d/1fRbDpM0BKvNc4WzDzX0pNUpfPtFAsKpKGnOyRhRok-8/edit?hl=en_US&pli=1#heading=h.kdtam7-568cce) of the [Learning Registry Technical Specification v0.23.0](https://docs.google.com/document/d/1fRbDpM0BKvNc4WzDzX0pNUpfPtFAsKpKGnOyRhRok-8/edit?hl=en_US) to get a sense for the LR envelope requirements.
+Visit the [Resource Data Description Model (envelope) section](../specs/Resource-Data-Data-Model.md#311-resource-data-description-data-model) of the [Learning Registry Technical Specification](../specs/specs.md) to get a sense for the LR envelope requirements.
 
-Here is a link to a resource data description document (envelope) in the Learning Registry where the metadata uses the NSDL_DC format located inline: 
+Here is a link to a resource data description document (envelope) in the Learning Registry where the metadata uses the NSDL_DC format located inline:
 
 > http://sandbox.learningregistry.org/obtain?request_id=77d1e7a401da4dd7b00806d37ac7d81a&by_doc_ID=T
 

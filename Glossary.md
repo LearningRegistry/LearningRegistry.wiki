@@ -1,5 +1,5 @@
-* **Assertion** - A statement being declared (see Assertion [Examples](Examples))
-* **Envelope** - The resource data description document (see [Envelope Example](LR%20Envelope%20Example))
+* **Assertion** - A statement being declared (see Assertion [Examples](examples-Data/Assertion-same-as-example-using-LR-Paradata-Specification-1.0.md))
+* **Envelope** - The resource data description document (see [Envelope Example](examples-Data/LR-Envelope-Example.md))
 * **Identity** - Information about the source of the resource data (e.g., submitter, curator, owner, or signer).
 * **Learning Resource** - Any (digital) resource that is designed for, or has been used, in an educational context.
 * **Metadata** - Formally authored and curated information describing a learning resource.  Also denoted first party metadata.
@@ -10,4 +10,4 @@
 * **Resource Data Type** - A label describing the type of resource the resource data describes.  It is defined as an open (best practices) vocabulary ["metadata", "paradata", "resource", "assertion", ...]
 * **Sign** - Adding an OpenPGP (RFC 4880) digital signature to a submitted document (metadata, paradata, etc.) to validate the authenticity of the submitter’s identity and the integrity of the document.
 
-This glossary is based in part on a [glossary](https://docs.google.com/a/adlnet.gov/document/d/191BTary350To_4JokBUFZLFRMOEfGYrl_EHE6QZxUr8/edit?hl=en_US) found in the General Matter of the Learning Registry Specification.
+This glossary is based in part on a [glossary](specs/General-Matter.md#17-glossary) found in the General Matter of the Learning Registry Specification.

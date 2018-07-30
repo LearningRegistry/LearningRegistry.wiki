@@ -126,28 +126,28 @@ OR, if *ids_only* is true:
 
 `http://<nodeUrl>/slice?any_tags=Arithmetic`
 
-Returns - documents containing "Arithmetic" as a key word 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - documents containing "Arithmetic" as a key word 
 
 `http://<nodeUrl>/slice?any_tags=paradata&identity=CTE%20Online&full_docs=true`
 
-Returns - paradata documents submitted/owned/curated/signed by CTE Online, including full docs instead of just IDs 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - paradata documents submitted/owned/curated/signed by CTE Online, including full docs instead of just IDs 
 
 `http://<nodeUrl>/slice?from=2011-06-10`
 
-Returns - all Resource Data Descriptions submitted on June 10th, 2011 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - all Resource Data Descriptions submitted on June 10th, 2011 
 
 `http://<nodeUrl>/slice?any_tags=paradata&identity=CTE%20Online&from=2011-06-10&full_docs=true`
 
-Returns - full docs of paradata submitted by CTE Online on June 10th, 2011 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - full docs of paradata submitted by CTE Online on June 10th, 2011 
 
 `http://<nodeUrl>/slice?any_tags=french,spanish,german`
 
-Returns - IDs of docs containing either 'french', 'spanish', or 'german' keywords. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - IDs of docs containing either 'french', 'spanish', or 'german' keywords. 
 
 `http://<nodeUrl>/slice?any_tags=french,spanish,german&resumption_token=eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJrZXlzIjogWyJtYXRoZW1hdGljcyJdLCAib2Zmc2V0IjogMTAwfQ.Zj05MgBHDJFrivmHjawnrV3EiFej_jllHOIEdiMnOoo`
 
-Returns - The next page of results for the above query, where the token specified came as part of the result object for a previous query
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - The next page of results for the above query, where the token specified came as part of the result object for a previous query
 
 `http://<nodeUrl>/slice?from=2011-05-27&until=2011-06-14&any_tags=arithmetic`
 
-Returns - IDs of docs containing the keyword 'arithmetic' and were received by the Learning Registry between May 27th and June 14th 2011.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - IDs of docs containing the keyword 'arithmetic' and were received by the Learning Registry between May 27th and June 14th 2011.

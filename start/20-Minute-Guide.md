@@ -159,120 +159,57 @@ Note: The commands below have been separated into multiple lines of text for rea
 
 | Mac/Linux |
 |:----------|
-|   cat test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br> --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br> --passphrase "your secret passphrase" ↲ <br><br> test.signed.json |
+|   cat test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br> --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br> --passphrase "your secret passphrase" ↲ <br><br> >test.signed.json |
 
 
 | Windows |
 |:--------|
-| Note that the word `type` below is a windows command that you must include. <br> ``` type test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br>      --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br>  --passphrase "your secret passphrase" ↲ <br><br>    --gnupghome "path\_to\_GPG\_keyring\_from\_above" ↲ <br><br> > test.signed.json |
-> You should now have a new text file \"test.signed.json\" which will be
-> just like the \"test.json\" file except that it will have your
-> signature block in it.
+| Note that the word `type` below is a windows command that you must include. <br><br>  type test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br>      --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br>  --passphrase "your secret passphrase" ↲ <br><br>    --gnupghome "path\_to\_GPG\_keyring\_from\_above" ↲ <br><br> > test.signed.json |
+
+You should now have a new text file "test.signed.json" which will be just like the "test.json" file except that it will have your signature block in it.
 
 ### Obtain Publishing Credentials
 
-10. Publishing to any node, including sandbox, requires obtaining an
-    authorized account on the node that is the target of the publish. To
-    obtain an authorized account on a node, go to /auth on the node
-    (e.g., for sandbox, go to
-    [<http://sandbox.learningregistry.org/auth>](http://sandbox.learningregistry.org/auth)).
+10\. Publishing to any node, including sandbox, requires obtaining an authorized account on the node that is the target of the publish. To obtain an authorized account on a node, go to /auth on the node (e.g., for sandbox, go to [<http://sandbox.learningregistry.org/auth>](http://sandbox.learningregistry.org/auth)).
 
-> The web application for managing publish authorizations uses Mozilla
-> Persona for email validation, so you will need to create a Persona
-> account if you don\'t have one. You will receive an email with a link
-> to confirm your email address and then you should be able to login and
-> set a Basic Auth publishing password.
->
-> ::: {.note}
-> ::: {.admonition-title}
-> Note
-> :::
->
-> The Basic Auth password is NOT your Persona password. The new
-> authorization mechanism also supports switching from Basic Auth to
-> OAuth. A publishing authorization account is required for each node
-> that you publish to.
-> :::
+The web application for managing publish authorizations uses Mozilla Persona for email validation, so you will need to create a Persona account if you don't have one. You will receive an email with a link to confirm your email address and then you should be able to login and set a Basic Auth publishing password.
+
+
+| Note |
+|:-----|
+| The Basic Auth password is NOT your Persona password. The new authorization mechanism also supports switching from Basic Auth to OAuth. A publishing authorization account is required for each node that you publish to. |
 
 ### Sign and Upload Document
 
-11. The test.json document may be directly published to Learning
-    Registry public sandbox servers for testing. You can publish to any
-    Learning Registry compatible node using the same technique.
+11\. The test.json document may be directly published to Learning Registry public sandbox servers for testing. You can publish to any Learning Registry compatible node using the same technique.
 
-> To sign and publish a document run the following command, depending on
-> your platform, from within the folder where your test.json document is
-> saved.
->
-> Note: The commands below have been separated into multiple lines of
-> text for readability purposes.
->
-> ::: {.admonition}
-> Mac/Linux
->
->     cat test.json \| python -m LRSignature.cmd sign ↲
->
->     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲
->
->     --key-location "http://myserver.com/GPG/public-key.txt" ↲
->
->     --passphrase "your secret passphrase" ↲
->
->     --publish-url "http://sandbox.learningregistry.org/publish" ↲
->
->     --publish-username “your publish account username” ↲
->
->     --publish-password “your publish account password”
-> :::
->
-> ::: {.admonition}
-> Windows
->
-> Note that the word `type` below is a windows command that you must
-> included:
->
->     type test.json \| python -m LRSignature.cmd sign ↲
->
->     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲
->
->     --key-location "http://myserver.com/GPG/public-key.txt" ↲
->
->     --passphrase "your secret passphrase" ↲
->
->     --publish-url "http://sandbox.learningregistry.org/publish" ↲
->
->     --publish-username “your publish account username” ↲
->
->     --publish-password “your publish account password” ↲
->
->     --gnupghome "path\_to\_GPG\_keyring\_from\_above"
-> :::
->
-> In both instances you should see the following results though the
-> doc\_ID value will differ:
->
->     [{"document_results": [{"OK": true, "doc_ID": "761e70f774634030914fa45617fc8815"}], "OK": true}]
+To sign and publish a document run the following command, depending on your platform, from within the folder where your test.json document is saved.
 
-Download Document
------------------
+Note: The commands below have been separated into multiple lines of text for readability purposes.
 
-12. If you want to get a copy back right away, you can get the document
-    using cURL, any http library, or a a web browser. Once the nodes
-    replicate with each other, ask any node in the network for it.
+| Mac/Linux |
+|:----------|
+|   cat test.json \| python -m LRSignature.cmd sign ↲ <br><br>  --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br>     --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br>  --passphrase "your secret passphrase" ↲ <br><br>    --publish-url "http://sandbox.learningregistry.org/publish" ↲ <br><br>  --publish-username “your publish account username” ↲ <br><br>   --publish-password “your publish account password” |
 
-> If downloading with a browser be sure to include the query string at
-> the end of the URL. In this case, a Boolean value of true indicates
-> that you wish to reference a document directly by it\'s doc\_ID
-> created in the previous upload example.
->
-> ::: {.note}
-> ::: {.admonition-title}
-> Note
-> :::
->
-> The commands below have been separated into multiple lines of text for
-> readability purposes.
-> :::
+| Windows |
+|:--------|
+| Note that the word `type` below is a windows command that you must included: <br><br>     type test.json \| python -m LRSignature.cmd sign ↲ <br><br>     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br>     --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br>  --passphrase "your secret passphrase" ↲ <br><br>    --publish-url "http://sandbox.learningregistry.org/publish" ↲ <br><br>  --publish-username “your publish account username” ↲ <br><br>   --publish-password “your publish account password” ↲ <br><br>   --gnupghome "path_to_GPG_keyring_from_above" |
+
+In both instances you should see the following results though the doc_ID value will differ:
+
+```javascript
+    [{"document_results": [{"OK": true, "doc_ID": "761e70f774634030914fa45617fc8815"}], "OK": true}]
+```
+
+## Download Document
+
+12\. If you want to get a copy back right away, you can get the document using cURL, any http library, or a a web browser. Once the nodes replicate with each other, ask any node in the network for it.
+
+If downloading with a browser be sure to include the query string at the end of the URL. In this case, a Boolean value of true indicates that you wish to reference a document directly by it's doc_ID created in the previous upload example.
+
+| Note |
+|:-----|
+| The commands below have been separated into multiple lines of text for readability purposes. |
 
 **Web Browser**
 
@@ -284,361 +221,266 @@ In the case of our example, this URL would be:
 
 **cURL**
 
-To directly save the document run the following command from within the
-folder where your test.signed.json document is saved. The downloaded
-document will be named test.download.json.
+To directly save the document run the following command from within the folder where your test.signed.json document is saved. The downloaded document will be named test.download.json.
 
     curl -o test.download.json "http://sandbox.learningregistry.org/harvest/getrecord?request_ID=761e70f774634030914fa45617fc8815&by_doc_ID=true"
 
-Verifying Signatures
---------------------
 
-13. Once you obtain a document back from the Learning Registry, you can
-    verify that the signature provided in that document is valid, and
-    that the content that is in the envelope hasn\'t been changed since
-    the document was signed.
+## Verifying Signatures
 
-> ::: {.note}
-> ::: {.admonition-title}
-> Note
-> :::
->
-> The commands below have been separated into multiple lines of text for
-> readability purposes.
-> :::
->
-> ::: {.admonition}
-> Mac/Linux
->
->     cat test.download.json \| python -m LRSignature.cmd verify
-> :::
->
-> ::: {.admonition}
-> Windows
->
-> Note that the word `type` below is a Windows command that you must
-> include:
->
->     type test.download.json \| python -m LRSignature.cmd verify ↲
->
->     --gnupghome "path\_to\_GPG\_keyring\_from\_above"
-> :::
->
-> In both instances you should see results like this:
->
->     {"results": [{"resource\_locator": "http://resource\_locator\_url\_will\_appear\_here", "verified": true}]}
+13. Once you obtain a document back from the Learning Registry, you can verify that the signature provided in that document is valid, and that the content that is in the envelope hasn't been changed since the document was signed.
 
-OK! That\'s a full round-trip. You created and uploaded a valid Learning
-Registry document, and then downloaded a copy back to your local
-machine.
+| Note |
+|:-----|
+| The commands below have been separated into multiple lines of text for readability purposes. |
 
-Replacing Data
---------------
+| Mac/Linux |
+|:----------|
+|     cat test.download.json \| python -m LRSignature.cmd verify |
 
-At some point in you publishing endeavors, you may need to update or
-delete previously published document. You might need to do this because:
+| Windows |
+|:--------|
+| Note that the word `type` below is a Windows command that you must include: <br><br>  type test.download.json \| python -m LRSignature.cmd verify ↲ <br><br>  --gnupghome "path_to_GPG_keyring_from_above" |
 
-> -   A resource moved so you need to update the resource locator.
-> -   Metadata/paradata for a resource is out-of-date and needs
->     updating.
-> -   A resource no longer exists so the resource data should be
->     deleted.
-> -   Something got erroneously published and needs replacement or
->     removal.
+In both instances you should see results like this:
 
-Learning Registry V 0.50.1 introduces the concept of document
-replacement, where you may publish a new document to replace a
-previously published version. There are some caveats to this process:
+```javascript
+    {"results": [{"resource_locator": "http://resource_locator_url_will_appear_here", "verified": true}]}
+```
 
-> 1.  Replacement documents must be signed with the same private key as
->     the original document.
->
-> > -   If replacment and original documents were signed by a node using
-> >     proxy signing services, the `submitter` fields must also match.
->
-> 2.  Replacement documents must indicate exactly which document they
->     are replacing, using the `doc_ID` in the `replaces` field of the
->     [Resource Data Description
->     Document](Resource%20Data%20Description%20Data%20Model). You may
->     specify more than one `doc_ID` to replace.
+OK! That's a full round-trip. You created and uploaded a valid Learning Registry document, and then downloaded a copy back to your local machine.
 
-Note: A node may specify a \"super key\" as a trusted signer which can
-serve as a mechanism to sign replacement documents where the original
-signing key is missing.
+## Replacing Data
+
+At some point in you publishing endeavors, you may need to update or delete previously published document. You might need to do this because:
+
+-   A resource moved so you need to update the resource locator.
+-   Metadata/paradata for a resource is out-of-date and needs updating.
+-   A resource no longer exists so the resource data should be deleted.
+-   Something got erroneously published and needs replacement or removal.
+
+Learning Registry V 0.50.1 introduces the concept of document replacement, where you may publish a new document to replace a previously published version. There are some caveats to this process:
+
+1.  Replacement documents must be signed with the same private key as the original document.
+
+    -   If replacment and original documents were signed by a node using proxy signing services, the `submitter` fields must also match.
+
+2.  Replacement documents must indicate exactly which document they are replacing, using the `doc_ID` in the `replaces` field of the [Resource Data Description Document](Resource%20Data%20Description%20Data%20Model). You may specify more than one `doc_ID` to replace.
+
+Note: A node may specify a "super key" as a trusted signer which can serve as a mechanism to sign replacement documents where the original signing key is missing.
 
 ### Updating a Learning Registry Document
 
-This process is identical to steps followed in [Create the JSON
-File](#create-the-json-file) however you will be adding an additional
-field, `replaces` as an array of `doc_ID`, to the JSON document that
-contains your update.
+This process is identical to steps followed in [Create the JSON File](#create-the-json-file) however you will be adding an additional field, `replaces` as an array of `doc_ID`, to the JSON document that contains your update.
 
-> ::: {.sourcecode}
-> javascript
->
-> {
->
-> > \"replaces\": \[ \"doc\_ID of original document\" \],
-> >
-> > \"TOS\": {
-> >
-> > > \"submission\_TOS\":
-> > > \"<http://www.learningregistry.org/tos/cc0/v0-5/>\"
-> >
-> > },
-> >
-> > \"active\": true,
-> >
-> > \"doc\_type\": \"resource\_data\",
-> >
-> > \"doc\_version\": \"0.49.0\",
-> >
-> > \"identity\": {
-> >
-> > > \"curator\": \"\",
-> > >
-> > > \"owner\": \"\",
-> > >
-> > > \"submitter\": \"your name or organization here\",
-> > >
-> > > \"signer\": \"your name or org, if you\'re signing the document\",
-> > >
-> > > \"submitter\_type\": \"agent\"
-> >
-> > },
-> >
-> > \"keys\": \[
-> >
-> > > \"science\",
-> > >
-> > > \"Newton\",
-> > >
-> > > \"apple\",
-> > >
-> > > \"what\_ever\_you\_want\"
-> >
-> > \],
-> >
-> > \"payload\_placement\": \"inline\",
-> >
-> > \"payload\_schema\": \[
-> >
-> > > \"hashtags\",
-> > >
-> > > \"describing\",
-> > >
-> > > \"resource\_locator\",
-> > >
-> > > \"format\"
-> >
-> > \],
-> >
-> > \"resource\_data\": \"Your modified or updated data\",
-> >
-> > \"resource\_data\_type\": \"metadata\",
-> >
-> > \"resource\_locator\": \"updated\_URI\_of\_resource\"
->
-> }
-> :::
+```javascript
+    {
 
-You can now continue with the signing and publishing process detailed in
-[Signing the Document](#signing-the-document)
+        "replaces": [ "doc_ID of original document" ],
+
+        "TOS": {
+
+            "submission_TOS": "<http://www.learningregistry.org/tos/cc0/v0-5/>"
+
+        },
+
+        "active": true,
+
+        "doc_type": "resource_data",
+
+        "doc_version": "0.49.0",
+
+        "identity": {
+
+            "curator": "",
+
+            "owner": "",
+
+            "submitter": "your name or organization here",
+
+            "signer": "your name or org, if you're signing the document",
+
+            "submitter_type": "agent"
+
+        },
+
+        "keys": [
+
+            "science",
+
+            "Newton",
+
+            "apple",
+
+            "what_ever_you_want"
+
+        ],
+
+        "payload_placement": "inline",
+
+        "payload_schema": [
+
+            "hashtags",
+
+            "describing",
+
+            "resource_locator",
+
+            "format"
+
+        ],
+
+        "resource_data": "Your modified or updated data",
+
+        "resource_data_type": "metadata",
+
+        "resource_locator": "updated_URI_of_resource"
+
+    }
+```
+
+You can now continue with the signing and publishing process detailed in [Signing the Document](#signing-the-document)
 
 ### Deleting a Learning Registry Document
 
-Removal of documents from Learning Registry follows a similar process as
-described in [Updating a Learning Registry
-Document](#updating-a-learning-registry-document) with the only
-difference being the contents of the published document.
+Removal of documents from Learning Registry follows a similar process as described in [Updating a Learning Registry Document](#updating-a-learning-registry-document) with the only difference being the contents of the published document.
 
 The key differences are:
 
-:   -   Set the `"payload_placement": "none"`
-    -   The `"resource_locator"`. `"payload_schema"`, `"resource_data"`,
-        and `"recource_data_types"` properties of the Learning Registry
-        Document may be omitted.
+-   Set the `"payload_placement": "none"`
+-   The `"resource_locator"`. `"payload_schema"`, `"resource_data"`, and `"recource_data_types"` properties of the Learning Registry Document may be omitted.
 
 An example of Learning Registry Delete Document is:
 
-> ::: {.sourcecode}
-> javascript
->
-> {
->
-> > \"replaces\": \[ \"doc\_ID of original document being deleted\" \],
-> >
-> > \"TOS\": {
-> >
-> > > \"submission\_TOS\":
-> > > \"<http://www.learningregistry.org/tos/cc0/v0-5/>\"
-> >
-> > },
-> >
-> > \"active\": true,
-> >
-> > \"doc\_type\": \"resource\_data\",
-> >
-> > \"doc\_version\": \"0.49.0\",
-> >
-> > \"identity\": {
-> >
-> > > \"curator\": \"\",
-> > >
-> > > \"owner\": \"\",
-> > >
-> > > \"submitter\": \"your name or organization here\",
-> > >
-> > > \"signer\": \"your name or org, if you\'re signing the document\",
-> > >
-> > > \"submitter\_type\": \"agent\"
-> >
-> > },
-> >
-> > \"payload\_placement\": \"none\"
->
-> }
-> :::
+```javascript
+    {
 
-Again, to publish repeat the steps in [Signing the
-Document](#signing-the-document) to sign and publish to the Learning
-Registry node.
+        "replaces": [ "doc_ID of original document being deleted" ],
 
-Slicing Data (Bonus Section)
-----------------------------
+        "TOS": {
+        
+            "submission_TOS": "<http://www.learningregistry.org/tos/cc0/v0-5/>"
 
-Let\'s take a quick look at slicing data. For a more detailed look at
-slicing, see the
-[Learning Registry - Slicing \<../slicing/index\>]{role="doc"}
-documentation. The \"slice\" function is an optional service in the
-Learning Registry that lets you easily pull down a set of documents from
-a node, based on certain criteria. At the time of this writing you can
-slice data using the following parameters:
+        },
 
--   `identity`: matches documents with value found in any identity
-    sub-field (submitter, curator, owner, signer)
+        "active": true,
+
+        "doc_type": "resource_data",
+
+        "doc_version": "0.49.0",
+
+        "identity": {
+
+            "curator": "",
+
+            "owner": "",
+
+            "submitter": "your name or organization here",
+
+            "signer": "your name or org, if you're signing the document",
+
+            "submitter_type": "agent"
+
+        },
+
+        "payload_placement": "none"
+
+    }
+```
+
+Again, to publish repeat the steps in [Signing the Document](#signing-the-document) to sign and publish to the Learning Registry node.
+
+## Slicing Data (Bonus Section)
+
+Let's take a quick look at slicing data. For a more detailed look at slicing, see the [Learning Registry - Slicing](examples-API/Slicing.md) documentation. The "slice" function is an optional service in the Learning Registry that lets you easily pull down a set of documents from a node, based on certain criteria. At the time of this writing you can slice data using the following parameters:
+
+-   `identity`: matches documents with value found in any identity sub-field (submitter, curator, owner, signer)
 -   `any_tags`: matches documents with value found in the keys field
--   `from`: matches documents submitted on date from (format:
-    *YYYY-MM-DD*, 1-day granularity)
--   `from`, `until`: matches documents submitted between from value
-    (inclusive) and until value (non-inclusive).
+-   `from`: matches documents submitted on date from (format: *YYYY-MM-DD*, 1-day granularity)
+-   `from`, `until`: matches documents submitted between from value (inclusive) and until value (non-inclusive).
 
-14. To invoke slice, you basically construct an HTTP GET in the format
-    below. In the [Sign and Upload Document](#sign-and-upload-document)
-    section the \"test.signed.json\" document with the word \"science\"
-    in the \"key\*\"\* array was published. Running the following
-    command you should find at least that one document:
+14\. To invoke slice, you basically construct an HTTP GET in the format below. In the [Sign and Upload Document](#sign-and-upload-document) section the "test.signed.json" document with the word "science" in the "key*"* array was published. Running the following command you should find at least that one document:
 
-> **Web Browser**
->
-> `http://sandbox.learningregistry.org/slice?any_tags=science`
->
-> **cURL**
->
->     curl -o test.science.json
->     "http://sandbox.learningregistry.org/slice?any_tags=science&ids_only=true"
->
-> You should get results resembling those below. These results have been
-> separated into multiple lines of text for readability purposes.
->
-> ::: {.sourcecode}
-> javascript
->
-> {
->
-> > \"replyStart\":\"2011-09-15 21:10:37.522239\",
-> >
-> > \"keyCount\":1,
-> >
-> > \"documents\":\[{\"doc\_ID\":
-> > \"761e70f774634030914fa45617fc8815\"}\],
-> >
-> > \"resultCount\":1,
-> >
-> > \"replyEnd\":\"2011-09-15 21:10:37.908154\"
->
-> }
-> :::
->
-> In the case of multiple documents being found the results will
-> resemble:
->
-> ::: {.sourcecode}
-> javascript
->
-> {
->
-> > \"replyStart\":\"2011-09-15 20:24:14.207687\",
-> >
-> > \"keyCount\":1,
-> >
-> > \"documents\":\[
-> >
-> > > {\"doc\_ID\": \"761e70f774634030914fa45617fc8815\", \...etc.},
-> > >
-> > > {\"doc\_ID\": \"85924442d9ab431b93732440940a3636\", \...etc.},
-> > >
-> > > {\"doc\_ID\": \"62c2ee17dbcd4899b373cd4cf63ae669\", \...etc.}
-> >
-> > \],
-> >
-> > \"resultCount\":3,
-> >
-> > \"replyEnd\":\"2011-09-15 20:24:15.170966\"
->
-> }
-> :::
->
-> When `ids_only` is set to true, Slice returns a JSON document which
-> includes an array of document ID\'s matching your parameters. The
-> default value of `ids_only` is false and if not explicitly set to true
-> will return the full documents.
->
-> In addition to the `any_tags` option you can submit specific
-> parameters to narrow your search. For example, if you were only
-> interested in documents posted after a specific date you could query
-> based on the date of publication to Learning Registry by using the
-> `from` field. The optional `from` field has a format of YYYY-MM-DD.
-> For example, `from=2011-09-15`.
->
-> Another optional field is `identity`. This is the name of the person
-> or organization that is the submitter, author, owner, or curator. An
-> example is `identity=US Dept of Education`.
->
-> If I wished to locate items submitted by `US Dept of Education` on or
-> after September 15, 2011 it would include `from=2011-09-15` as well as
-> `identity=US Dept of Education`. If you combine these options they are
-> ANDed together.
->
-> Specifying a value for `from` and `any_tags` returns documents
-> published on or after `start_date` and matching the tags you specify
-> in the `any_tags` field.
->
-> Some Learning Registry nodes will have Flow Control enabled for Slice.
-> This means that the node administrator has specified a limit on the
-> number of results returned for a given query. In such cases, when
-> results are returned, they will include a `resumption_token` field.
-> The value of this field is a token that can be used as an argument to
-> reSlice the node, after which the next page of results is returned.
+**Web Browser**
 
-Change Log
-----------
+`http://sandbox.learningregistry.org/slice?any_tags=science`
 
-  Version   Date         Description                                                                                                                                                                             
-  --------- ------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- --
-  1.00      2011-06-16   Initial version                                                                                                                                                                         
-  1.01      2011-06-23   Minor cleanup, wording improvements                                                                                                                                                     
-  1.02      2011-06-23   Fixed bug (with temp workaround) in Unix/Mac command lines                                                                                                                              
-  1.03      2011-09-16   Added cURL examples. Updated sample code to latest implementation. Added Flow Control information to Slicing. General edits and formatting.                                             
-  1.04      2011-09-23   Seperated Signing section into local and publish. Correct publish sample code error.                                                                                                    
-  1.05      2011-09-30   Corrected Heading settings.                                                                                                                                                             
-  1.06      2011-10-20   Corrected request\_ID case.                                                                                                                                                             
-  1.07      2012-02-01   Replaced references to lrtest02 with references to sandbox.                                                                                                                             
-  1.08      2012-12-11   Updated publish information to include authorization procedures.                                                                                                                        
-  1.09      2013-03-21   Converted into RestructuredText from the original version. Minor edits. [Archive Copy (V 1.08)](https://docs.google.com/document/d/12nvvm5ClvLxSWptlo52rTwIDvobiFylYhWLVPbVcesU/edit)   
-  1.10      2013-03-26   Added section on publishing replacement documents.                                                                                                                                      
+**cURL**
 
-::: {.centered}
-*Learning Registry in 20 Minutes or Less*, V1.3. © 2011, US Dept of
-Education: CC-BY-3.0
-:::
+    curl -o test.science.json
+    "http://sandbox.learningregistry.org/slice?any_tags=science&ids_only=true"
+
+You should get results resembling those below. These results have been separated into multiple lines of text for readability purposes.
+
+```javascript
+    {
+
+        "replyStart":"2011-09-15 21:10:37.522239",
+
+        "keyCount":1,
+
+        "documents":[{"doc_ID": "761e70f774634030914fa45617fc8815"}],
+
+        "resultCount":1,
+
+        "replyEnd":"2011-09-15 21:10:37.908154"
+
+    }
+```
+
+In the case of multiple documents being found the results will resemble:
+
+```javascript
+    {
+
+        "replyStart":"2011-09-15 20:24:14.207687",
+
+        "keyCount":1,
+
+        "documents":[
+
+            {"doc_ID": "761e70f774634030914fa45617fc8815", ...etc.},
+
+            {"doc_ID": "85924442d9ab431b93732440940a3636", ...etc.},
+
+            {"doc_ID": "62c2ee17dbcd4899b373cd4cf63ae669", ...etc.}
+
+        ],
+
+        "resultCount":3,
+
+        "replyEnd":"2011-09-15 20:24:15.170966"
+
+    }
+```
+
+When `ids_only` is set to true, Slice returns a JSON document which includes an array of document ID's matching your parameters. The default value of `ids_only` is false and if not explicitly set to true will return the full documents.
+
+In addition to the `any_tags` option you can submit specific parameters to narrow your search. For example, if you were only interested in documents posted after a specific date you could query based on the date of publication to Learning Registry by using the `from` field. The optional `from` field has a format of YYYY-MM-DD. For example, `from=2011-09-15`.
+
+Another optional field is `identity`. This is the name of the person or organization that is the submitter, author, owner, or curator. An example is `identity=US Dept of Education`.
+
+If I wished to locate items submitted by `US Dept of Education` on or after September 15, 2011 it would include `from=2011-09-15` as well as `identity=US Dept of Education`. If you combine these options they are ANDed together.
+
+Specifying a value for `from` and `any_tags` returns documents published on or after `start_date` and matching the tags you specify in the `any_tags` field.
+
+Some Learning Registry nodes will have Flow Control enabled for Slice. This means that the node administrator has specified a limit on the number of results returned for a given query. In such cases, when results are returned, they will include a `resumption_token` field. The value of this field is a token that can be used as an argument to reSlice the node, after which the next page of results is returned.
+
+## Change Log
+
+| Version | Date       | Description |
+|:--------|:-----------|:------------|
+| 1.00    | 2011-06-16 | Initial version |
+| 1.01    | 2011-06-23 | Minor cleanup, wording improvements |
+| 1.02    | 2011-06-23 | Fixed bug (with temp workaround) in Unix/Mac command lines |
+| 1.03    | 2011-09-16 | Added cURL examples. Updated sample code to latest implementation. Added Flow Control information to Slicing. General edits and formatting. |
+| 1.04    | 2011-09-23 | Seperated Signing section into local and publish. Correct publish sample code error. |
+| 1.05    | 2011-09-30 | Corrected Heading settings. |
+| 1.06    | 2011-10-20 | Corrected request_ID case. |
+| 1.07    | 2012-02-01 | Replaced references to lrtest02 with references to sandbox. |
+| 1.08    | 2012-12-11 | Updated publish information to include authorization procedures. |
+| 1.09    | 2013-03-21 | Converted into RestructuredText from the original version. Minor edits. [Archive Copy (V 1.08)](https://docs.google.com/document/d/12nvvm5ClvLxSWptlo52rTwIDvobiFylYhWLVPbVcesU/edit) |
+| 1.10    | 2013-03-26 | Added section on publishing replacement documents. |
+
+
+**Learning Registry in 20 Minutes or Less**, V1.3. © 2011, US Dept of Education: CC-BY-3.0

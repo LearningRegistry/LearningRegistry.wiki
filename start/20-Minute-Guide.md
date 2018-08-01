@@ -1,262 +1,175 @@
-Learning Registry in 20 Minutes or Less
-=======================================
+# Learning Registry in 20 Minutes or Less
 
-Welcome to the Learning Registry project! This document will get you
-rolling with creating, uploading, downloading, and verifying envelopes
-in and out of Learning Registry server. This tutorial should work on
-Windows, Linux, and Mac OS X machines.
+Welcome to the Learning Registry project! This document will get you rolling with creating, uploading, downloading, and verifying envelopes in and out of Learning Registry server. This tutorial should work on Windows, Linux, and Mac OS X machines.
 
-Additional technical information about the Learning Registry may be
-found in the [Quick Reference
-Guide](https://docs.google.com/document/d/1Bq_69wnnQJ56O6jyLK2C_fcp-Ovb7MYxXUXD0Rl1Mag/edit?hl=en_US&authkey=CK7k5r8F)
+Additional technical information about the Learning Registry may be found in the [Quick Reference Guide](https://docs.google.com/document/d/1Bq_69wnnQJ56O6jyLK2C_fcp-Ovb7MYxXUXD0Rl1Mag/edit?hl=en_US&authkey=CK7k5r8F)
 
-Setup
------
+## Setup
 
-Before you start your 20-minute clock, you'll need to make sure you're
-set up properly. You need to know just enough Unix to be dangerous
-because you'll be entering commands into the shell. That means in order
-to get up and running, you\'ll need to have [Python
-2.7+](http://www.python.org/) and [GPG 2.0.17+](http://www.gnupg.org/)
-installed and accessible in your path. Depending upon your development
-platform, you may have to separately download and install some of the
-additional modules mentioned below.
+Before you start your 20-minute clock, you'll need to make sure you're set up properly. You need to know just enough Unix to be dangerous because you'll be entering commands into the shell. That means in order to get up and running, you'll need to have [Python 2.7+](http://www.python.org/) and [GPG 2.0.17+](http://www.gnupg.org/) installed and accessible in your path. Depending upon your development platform, you may have to separately download and install some of the additional modules mentioned below.
 
-::: {.important}
-::: {.admonition-title}
-Important
-:::
 
-You must have GPG and Python in your path.
-:::
+| Important |
+|:---------|
+|You must have GPG and Python in your path.|
 
-Installation
-------------
+## Installation
 
-### Distribute and Pip {#'Distribute and Pip`}
+### Distribute and Pip
 
-1.  [Install both distribute and
-    pip](http://www.pip-installer.org/en/latest/installing.html) with
-    the commands below. This assumes you have curl installed. If not,
-    download get-pip.py by other means.
+1\. [Install both distribute and pip](http://www.pip-installer.org/en/latest/installing.html) with the commands below. This assumes you have curl installed. If not, download get-pip.py by other means.
 
-> There are many ways to install pip and Python, including using
-> [virtualenv](http://www.virtualenv.org/en/latest/index.html). If
-> you\'re going to program in Python you may want to consider doing so.
-> However, the following [cURL](http://curl.haxx.se/) method is simple
-> and should work anywhere:
->
->     curl -O http://python-distribute.org/distribute_setup.py
->
->     python distribute_setup.py
->
->     curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
->
->     python get-pip.py
+    There are many ways to install pip and Python, including using [virtualenv](http://www.virtualenv.org/en/latest/index.html). If you're going to program in Python you may want to consider doing so. However, the following [cURL](http://curl.haxx.se/) method is simple and should work anywhere:
+
+    ```
+        curl -O http://python-distribute.org/distribute_setup.py
+    
+        python distribute_setup.py
+    
+        curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+    
+        python get-pip.py
+    ```
 
 ### LRSignature
 
-2.  Once you have Python, distribute and pip installed, you need to
-    install LRSignature module for python. LRSignature is a Learning
-    Registry resource document signing, validation, and key management
-    module. Install with this command:
+2\. Once you have Python, distribute and pip installed, you need to install LRSignature module for python. LRSignature is a Learning Registry resource document signing, validation, and key management module. Install with this command:
 
->     pip install LRSignature
+    ```
+        pip install LRSignature
+    ```
 
-Create Key Pair {#Create Key Pair}
----------------
+## Create Key Pair
 
-3.  Next you need to create a public and private key pair in GPG:
+3\. Next you need to create a public and private key pair in GPG:
 
->     GPG --gen-key
->
-> -   Choose the kind of key you want. Default is \"RSA and RSA.\"
-> -   Choose any key size. Default is 2048.
-> -   Choose an expiration. For testing and many applications, \"does
->     not expire\" is fine.
-> -   Provide your name, email, and a comment as you wish to be
->     identified with the key.
-> -   Provide a passphrase. **This step is very important**. It should
->     be hard to guess and you need to remember it without writing it
->     down somewhere anyone can get a copy. The passphrase is what
->     protects your GPG private key which is used to sign your documents
->     on Learning Registry.
->
-> > ::: {.admonition}
-> > Windows
-> >
-> > If you\'re on Windows, you need to find out where your GPG keyring
-> > is stored so you can pass that path info to the LRSignature utility.
-> > An easy way to find out where the keyring is stored is with this
-> > command.
-> >
-> >     GPG --list-keys
-> >
-> > You\'ll see the path on the first line of the results. The path is
-> > everything but the file name. If you have a file path of:
-> >
-> >     "c:/Users/username/AppData/Roaming/GPG/pubring.GPG"
-> >
-> > You should have a GPG keyring path similar to:
-> >
-> >     "c:/Users/username/AppData/Roaming/GPG"
-> > :::
+    ```
+        GPG --gen-key
+    ```
+    
+    -   Choose the kind of key you want. Default is "RSA and RSA."
+    -   Choose any key size. Default is 2048.
+    -   Choose an expiration. For testing and many applications, "does not expire" is fine.
+    -   Provide your name, email, and a comment as you wish to be identified with the key.
+    -   Provide a passphrase. **This step is very important**. It should be hard to guess and you need to remember it without writing it down somewhere anyone can get a copy. The passphrase is what protects your GPG private key which is used to sign your documents on Learning Registry.
+    
+    | Windows |
+    |:--------|
+    | If you're on Windows, you need to find out where your GPG keyring is stored so you can pass that path info to the LRSignature utility. An easy way to find out where the keyring is stored is with this command.<br> ``` GPG --list-keys ```  <br><br>You'll see the path on the first line of the results. The path is everything but the file name. If you have a file path of: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG/pubring.GPG" ``` <br><br> You should have a GPG keyring path similar to: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG" ``` |
 
-4.  You need to get the fingerprint for your GPG keyset. To find the
-    fingerprint, run
+4\. You need to get the fingerprint for your GPG keyset. To find the fingerprint, run
 
->     GPG --fingerprint
+    GPG --fingerprint
 
-5.  This part is a little annoying. The finger print is listed as \"Key
-    fingerprint =\". You need to take the string of chars after the
-    fingerprint and remove all the spaces from it to create a
-    fingerprint that you can actually use. In the end it will look
-    something like:
+5\. This part is a little annoying. The finger print is listed as "Key fingerprint =". You need to take the string of chars after the fingerprint and remove all the spaces from it to create a fingerprint that you can actually use. In the end it will look something like:
 
->     E7E350E792BC9A16D7704408FF7F6E95B2A133FA
+    E7E350E792BC9A16D7704408FF7F6E95B2A133FA
 
-6.  Next create a file of your public key (substitute YOUR signature
-    below):
+6\. Next create a file of your public key (substitute YOUR signature below):
 
->     GPG --export --armor "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" > public-key.txt
+    
+    GPG --export --armor "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" > public-key.txt
+    
 
-7.  You need to upload your public key to a public server somewhere. You
-    can upload it to an SKS server or you can just host it on your own
-    website somewhere. It\'s simplest for this example just to host the
-    file on a web server somewhere.
+7\. You need to upload your public key to a public server somewhere. You can upload it to an SKS server or you can just host it on your own website somewhere. It's simplest for this example just to host the file on a web server somewhere.
 
-> Let\'s say you\'re going to host it at
-> `http://myserver.com/GPG/public-key.txt`. Upload that file to your web
-> server in that location. Now your GPG system is all set up.
->
-> Don\'t forget your passphrase or lose your GPG keyring file. Back them
-> up securely as appropriate. If you lose either one, you can\'t sign
-> documents with that identity any longer. If someone steals both, they
-> can sign documents that appear to belong to you.
+    Let's say you're going to host it at `http://myserver.com/GPG/public-key.txt`. Upload that file to your web server in that location. Now your GPG system is all set up.
 
-Create the JSON File
---------------------
+    Don't forget your passphrase or lose your GPG keyring file. Back them up securely as appropriate. If you lose either one, you can't sign documents with that identity any longer. If someone steals both, they can sign documents that appear to belong to you.
 
-The next step is to obtain a test JSON envelope that you can use as a
-test to upload into the Learning Registry.
+## Create the JSON File
 
-8.  Save the JSON text below into a text file and save it as
-    \"test.json\". If you wish, edit the file to add custom data
-    elements. For starters, you could add and edit elements in \"keys\"
-    and \"payload\_schema\".
+The next step is to obtain a test JSON envelope that you can use as a test to upload into the Learning Registry.
 
-You can read the full description of the envelope in the [Learning
-Registry Technical Specification](http://goo.gl/2Cf3L) document.
+8\. Save the JSON text below into a text file and save it as "test.json". If you wish, edit the file to add custom data elements. For starters, you could add and edit elements in "keys" and "payload_schema".
 
-> ::: {.sourcecode}
-> javascript
->
-> {
->
-> > \"TOS\": {
-> >
-> > > \"submission\_TOS\":
-> > > \"<http://www.learningregistry.org/tos/cc0/v0-5/>\"
-> >
-> > },
-> >
-> > \"active\": true,
-> >
-> > \"doc\_type\": \"resource\_data\",
-> >
-> > \"doc\_version\": \"0.49.0\",
-> >
-> > \"identity\": {
-> >
-> > > \"curator\": \"\",
-> > >
-> > > \"owner\": \"\",
-> > >
-> > > \"submitter\": \"your name or organization here\",
-> > >
-> > > \"signer\": \"your name or org, if you\'re signing the document\",
-> > >
-> > > \"submitter\_type\": \"agent\"
-> >
-> > },
-> >
-> > \"keys\": \[
-> >
-> > > \"science\",
-> > >
-> > > \"Newton\",
-> > >
-> > > \"apple\",
-> > >
-> > > \"what\_ever\_you\_want\"
-> >
-> > \],
-> >
-> > \"payload\_placement\": \"inline\",
-> >
-> > \"payload\_schema\": \[
-> >
-> > > \"hashtags\",
-> > >
-> > > \"describing\",
-> > >
-> > > \"resource\_locator\",
-> > >
-> > > \"format\"
-> >
-> > \],
-> >
-> > \"resource\_data\": \"Put anything like metadata, xml or whatever
-> > here\",
-> >
-> > \"resource\_data\_type\": \"metadata\",
-> >
-> > \"resource\_locator\": \"URI\_of\_resource\"
-> >
-> > }
-> :::
+You can read the full description of the envelope in the [Learning Registry Technical Specification](http://goo.gl/2Cf3L) document.
 
-You\'re now ready to sign this document with LRSignature.
+```javascript
+    {
 
-Signing the Document
---------------------
+        "TOS": {
 
-LRSignature offers two methods to sign your JSON document. The first
-method creates the signed document and saves to you a local file which
-you specify. The second method signs the document and then, rather than
-saving locally, published the signed document directly to the location
-you specify.
+            "submission_TOS": "<http://www.learningregistry.org/tos/cc0/v0-5/>"
+
+        },
+
+        "active": true,
+
+        "doc_type": "resource_data",
+
+        "doc_version": "0.49.0",
+
+        "identity": {
+
+            "curator": "",
+
+            "owner": "",
+
+            "submitter": "your name or organization here",
+
+            "signer": "your name or org, if you\'re signing the document",
+
+            "submitter_type": "agent"
+
+        },
+
+        "keys": [
+
+            "science",
+
+            "Newton",
+
+            "apple",
+
+            "what_ever_you_want"
+
+        ],
+
+        "payload_placement": "inline",
+
+        "payload_schema": [
+
+            "hashtags",
+
+            "describing",
+
+            "resource_locator",
+
+            "format"
+
+        ],
+
+        "resource_data": "Put anything like metadata, xml or whatever here",
+
+        "resource_data_type": "metadata",
+
+        "resource_locator": "URI_of_resource"
+
+        }
+```
+
+You're now ready to sign this document with LRSignature.
+
+## Signing the Document
+
+LRSignature offers two methods to sign your JSON document. The first method creates the signed document and saves to you a local file which you specify. The second method signs the document and then, rather than saving locally, published the signed document directly to the location you specify.
 
 ### Sign and Save as Local File
 
-9.  To sign a document and save the file locally, run the following
-    command, depending on your platform, from within the folder where
-    your test.json document is saved. In this example, the signed
-    document will be named test.signed.json.
+9\. To sign a document and save the file locally, run the following command, depending on your platform, from within the folder where your test.json document is saved. In this example, the signed document will be named test.signed.json.
 
-> Note: The commands below have been separated into multiple lines of
-> text for readability purposes.
->
-> ::: {.admonition}
-> Mac/Linux
->
->     cat test.json \| python -m LRSignature.cmd sign ↲
->
->     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲
->
->     --key-location "http://myserver.com/GPG/public-key.txt" ↲
->
->     --passphrase "your secret passphrase" ↲
->
->     > test.signed.json
-> :::
->
-> ::: {.admonition}
-> Windows
->
-> Note that the word `type` below is a windows command that you must
-> include.
->
+Note: The commands below have been separated into multiple lines of text for readability purposes.
+
+
+| Mac/Linux |
+|:----------|
+|   cat test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br> --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br> --passphrase "your secret passphrase" ↲ <br><br> test.signed.json |
+
+
+| Windows |
+|:--------|
+| Note that the word `type` below is a windows command that you must include. <br>
 >     type test.json \| python -m LRSignature.cmd sign ↲
 >
 >     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲

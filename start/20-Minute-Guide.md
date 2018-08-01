@@ -19,43 +19,38 @@ Before you start your 20-minute clock, you'll need to make sure you're set up pr
 
 1\. [Install both distribute and pip](http://www.pip-installer.org/en/latest/installing.html) with the commands below. This assumes you have curl installed. If not, download get-pip.py by other means.
 
-    There are many ways to install pip and Python, including using [virtualenv](http://www.virtualenv.org/en/latest/index.html). If you're going to program in Python you may want to consider doing so. However, the following [cURL](http://curl.haxx.se/) method is simple and should work anywhere:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are many ways to install pip and Python, including using [virtualenv](http://www.virtualenv.org/en/latest/index.html). If you're going to program in Python you may want to consider doing so. However, the following [cURL](http://curl.haxx.se/) method is simple and should work anywhere:
 
-    ```
-        curl -O http://python-distribute.org/distribute_setup.py
+    curl -O http://python-distribute.org/distribute_setup.py
+
+    python distribute_setup.py
+
+    curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+
+    python get-pip.py
     
-        python distribute_setup.py
-    
-        curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
-    
-        python get-pip.py
-    ```
 
 ### LRSignature
 
 2\. Once you have Python, distribute and pip installed, you need to install LRSignature module for python. LRSignature is a Learning Registry resource document signing, validation, and key management module. Install with this command:
 
-    ```
-        pip install LRSignature
-    ```
+    pip install LRSignature
 
 ## Create Key Pair
 
 3\. Next you need to create a public and private key pair in GPG:
 
-    ```
-        GPG --gen-key
-    ```
+    GPG --gen-key
     
-    -   Choose the kind of key you want. Default is "RSA and RSA."
-    -   Choose any key size. Default is 2048.
-    -   Choose an expiration. For testing and many applications, "does not expire" is fine.
-    -   Provide your name, email, and a comment as you wish to be identified with the key.
-    -   Provide a passphrase. **This step is very important**. It should be hard to guess and you need to remember it without writing it down somewhere anyone can get a copy. The passphrase is what protects your GPG private key which is used to sign your documents on Learning Registry.
+-   Choose the kind of key you want. Default is "RSA and RSA."
+-   Choose any key size. Default is 2048.
+-   Choose an expiration. For testing and many applications, "does not expire" is fine.
+-   Provide your name, email, and a comment as you wish to be identified with the key.
+-   Provide a passphrase. **This step is very important**. It should be hard to guess and you need to remember it without writing it down somewhere anyone can get a copy. The passphrase is what protects your GPG private key which is used to sign your documents on Learning Registry.
     
-    | Windows |
-    |:--------|
-    | If you're on Windows, you need to find out where your GPG keyring is stored so you can pass that path info to the LRSignature utility. An easy way to find out where the keyring is stored is with this command.<br> ``` GPG --list-keys ```  <br><br>You'll see the path on the first line of the results. The path is everything but the file name. If you have a file path of: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG/pubring.GPG" ``` <br><br> You should have a GPG keyring path similar to: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG" ``` |
+| Windows |
+|:--------|
+| If you're on Windows, you need to find out where your GPG keyring is stored so you can pass that path info to the LRSignature utility. An easy way to find out where the keyring is stored is with this command.<br> ``` GPG --list-keys ```  <br><br>You'll see the path on the first line of the results. The path is everything but the file name. If you have a file path of: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG/pubring.GPG" ``` <br><br> You should have a GPG keyring path similar to: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG" ``` |
 
 4\. You need to get the fingerprint for your GPG keyset. To find the fingerprint, run
 
@@ -169,20 +164,7 @@ Note: The commands below have been separated into multiple lines of text for rea
 
 | Windows |
 |:--------|
-| Note that the word `type` below is a windows command that you must include. <br>
->     type test.json \| python -m LRSignature.cmd sign ↲
->
->     --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲
->
->     --key-location "http://myserver.com/GPG/public-key.txt" ↲
->
->     --passphrase "your secret passphrase" ↲
->
->     --gnupghome "path\_to\_GPG\_keyring\_from\_above" ↲
->
->     > test.signed.json
-> :::
->
+| Note that the word `type` below is a windows command that you must include. <br> ``` type test.json \| python -m LRSignature.cmd sign ↲ <br><br> --key "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" ↲ <br><br>      --key-location "http://myserver.com/GPG/public-key.txt" ↲ <br><br>  --passphrase "your secret passphrase" ↲ <br><br>    --gnupghome "path\_to\_GPG\_keyring\_from\_above" ↲ <br><br> > test.signed.json |
 > You should now have a new text file \"test.signed.json\" which will be
 > just like the \"test.json\" file except that it will have your
 > signature block in it.

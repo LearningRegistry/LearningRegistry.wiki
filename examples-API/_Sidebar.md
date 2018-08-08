@@ -1,5 +1,10 @@
+### [Home](Home)
 ### API Examples
  * [Examples](Examples-API)
  * [Consuming Learning Registry Records](Consuming-Learning-Registry-Records)
  * [Obtain](obtain_view)
  * [Slicing](Slicing)
+### [Data Examples](Examples-Data)
+### [Install Guides](Install)
+### [Releases](Releases)
+### [Technical Spec](Technical-Spec)

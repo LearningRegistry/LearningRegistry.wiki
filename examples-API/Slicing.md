@@ -128,12 +128,12 @@ OR, if *ids_only* is true:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - full docs of paradata submitted by CTE Online on June 10th, 2011
 
-`http://<nodeUrl>/slice?any_tags=french,spanish,german`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~~Returns - IDs of docs containing either 'french', 'spanish', or 'german' keywords.~~
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** _this functionality was removed in later versions of slice due to performance and storage tuning_
-
-
 `http://<nodeUrl>/slice?from=2011-05-27&until=2011-06-14&any_tags=arithmetic&ids_only=true`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns - IDs of docs containing the keyword 'arithmetic' and were received by the Learning Registry between May 27th and June 14th 2011.
+
+`http://<nodeUrl>/slice?any_tags=french,spanish,german`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~~Returns - IDs of docs containing either 'french', 'spanish', or 'german' keywords.~~
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**NOTE:** _this functionality was removed in later versions of slice due to performance and storage tuning_

@@ -14,6 +14,6 @@
 * [Paradata Endorsement Examples](Paradata-Endorsement-Examples)
 
 ## Metadata Examples
-* [LR Envelope Example](LR Envelope Example)
+* [LR Envelope Example](LR-Envelope-Example)
 * [NSDL_DC Example](NSDL-DC-Example)
 

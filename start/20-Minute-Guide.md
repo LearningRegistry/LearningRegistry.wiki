@@ -28,7 +28,7 @@ Before you start your 20-minute clock, you'll need to make sure you're set up pr
     curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 
     python get-pip.py
-    
+
 
 ### LRSignature
 
@@ -41,13 +41,13 @@ Before you start your 20-minute clock, you'll need to make sure you're set up pr
 3\. Next you need to create a public and private key pair in GPG:
 
     GPG --gen-key
-    
+
 -   Choose the kind of key you want. Default is "RSA and RSA."
 -   Choose any key size. Default is 2048.
 -   Choose an expiration. For testing and many applications, "does not expire" is fine.
 -   Provide your name, email, and a comment as you wish to be identified with the key.
 -   Provide a passphrase. **This step is very important**. It should be hard to guess and you need to remember it without writing it down somewhere anyone can get a copy. The passphrase is what protects your GPG private key which is used to sign your documents on Learning Registry.
-    
+
 | Windows |
 |:--------|
 | If you're on Windows, you need to find out where your GPG keyring is stored so you can pass that path info to the LRSignature utility. An easy way to find out where the keyring is stored is with this command.<br> ``` GPG --list-keys ```  <br><br>You'll see the path on the first line of the results. The path is everything but the file name. If you have a file path of: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG/pubring.GPG" ``` <br><br> You should have a GPG keyring path similar to: <br><br> ``` "c:/Users/username/AppData/Roaming/GPG" ``` |
@@ -62,9 +62,9 @@ Before you start your 20-minute clock, you'll need to make sure you're set up pr
 
 6\. Next create a file of your public key (substitute YOUR signature below):
 
-    
+
     GPG --export --armor "E7E350E792BC9A16D7704408FF7F6E95B2A133FA" > public-key.txt
-    
+
 
 7\. You need to upload your public key to a public server somewhere. You can upload it to an SKS server or you can just host it on your own website somewhere. It's simplest for this example just to host the file on a web server somewhere.
 
@@ -358,7 +358,7 @@ An example of Learning Registry Delete Document is:
         "replaces": [ "doc_ID of original document being deleted" ],
 
         "TOS": {
-        
+
             "submission_TOS": "<http://www.learningregistry.org/tos/cc0/v0-5/>"
 
         },
@@ -392,7 +392,7 @@ Again, to publish repeat the steps in [Signing the Document](#signing-the-docume
 
 ## Slicing Data (Bonus Section)
 
-Let's take a quick look at slicing data. For a more detailed look at slicing, see the [Learning Registry - Slicing](examples-API/Slicing.md) documentation. The "slice" function is an optional service in the Learning Registry that lets you easily pull down a set of documents from a node, based on certain criteria. At the time of this writing you can slice data using the following parameters:
+Let's take a quick look at slicing data. For a more detailed look at slicing, see the [Learning Registry - Slicing](Slicing.md) documentation. The "slice" function is an optional service in the Learning Registry that lets you easily pull down a set of documents from a node, based on certain criteria. At the time of this writing you can slice data using the following parameters:
 
 -   `identity`: matches documents with value found in any identity sub-field (submitter, curator, owner, signer)
 -   `any_tags`: matches documents with value found in the keys field

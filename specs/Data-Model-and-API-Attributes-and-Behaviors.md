@@ -8,18 +8,18 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It describes common requirements for all APIs and data models.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It describes common requirements for all APIs and data models.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General](General-Matter.md) [Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References,
--   [Resource](Resource-Distribution-Network-Model.md) [Distribution](Resource-Distribution-Network-Model.md) [Network](Resource-Distribution-Network-Model.md) [Model](Resource-Distribution-Network-Model.md)
--   [Resource](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Data](Resource-Data-Data-Model.md) [Models](Resource-Data-Data-Model.md)
--   [Identity](Identity-Trust-Auth-and-Security.md), [Trust](Identity-Trust-Auth-and-Security.md), [Authentication](Identity-Trust-Auth-and-Security.md), [Security](Identity-Trust-Auth-and-Security.md)
--   [Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Access](Access-Services.md), [Broker](Broker-Services.md), [Management](Mgmt-Admin-and-Discovery-Services.md)/[Administration](Mgmt-Admin-and-Discovery-Services.md)/[Discovery](Mgmt-Admin-and-Discovery-Services.md)
--   [Learning](Operations.md) [Registry](Operations.md) [Operations](Operations.md)
+-   [General](General-Matter) [Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References,
+-   [Resource](Resource-Distribution-Network-Model) [Distribution](Resource-Distribution-Network-Model) [Network](Resource-Distribution-Network-Model) [Model](Resource-Distribution-Network-Model)
+-   [Resource](Resource-Data-Data-Model) [Data](Resource-Data-Data-Model) [Data](Resource-Data-Data-Model) [Models](Resource-Data-Data-Model)
+-   [Identity](Identity-Trust-Auth-and-Security), [Trust](Identity-Trust-Auth-and-Security), [Authentication](Identity-Trust-Auth-and-Security), [Security](Identity-Trust-Auth-and-Security)
+-   [Services](Services-and-APIs) including [Distribution](Distribution-Services), [Publish](Publish-Services), [Access](Access-Services), [Broker](Broker-Services), [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
+-   [Learning](Operations) [Registry](Operations) [Operations](Operations)
 
 In particular, the reader needs to be aware that information from this part of the Technical Specification applies to all services and data models.
 
@@ -122,9 +122,9 @@ All resource data publishing and distribution services SHALL validate all docume
     // changes in mutable fields are only allowed in an update
 
     IF submission is an update
-    
+
         IF any immutable field in the new document does not match old field
-        
+
             THEN
 
                 REJECT the document
@@ -234,7 +234,7 @@ All resource data publishing services and resource data distribution services MA
             REJECT the document
 
             EXIT
-            
+
     IF the service does not accept anonymous submissions
 
         AND the *resource* *data* *description* document has submitter_type=="anonymous"
@@ -258,7 +258,7 @@ All resource data publishing services and resource data distribution services MA
     IF the service requires a signature
 
         AND the *resource* *data* *description* document signature not present
-        
+
         THEN // indicate signature was rejected
 
             REJECT the document
@@ -372,7 +372,7 @@ The filter SHALL be applied against all top-level elements in the resource data 
                     SKIP ALL
 
             FOR EACH value of the key/name in the *resource* *data* *description* document
-            
+
                 IF the filter_value REGEX matches the value
 
                     THEN match := T
@@ -406,7 +406,7 @@ The filter SHALL be applied against all top-level elements in the resource data 
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning Registry Technical Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning Registry Technical Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

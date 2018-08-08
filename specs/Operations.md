@@ -8,20 +8,20 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It describes how to setup and operate a distribution network and community.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It describes how to setup and operate a distribution network and community.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
--   [Resource Distribution Network Model](Resource-Distribution-Network-Model.md)
--   [Resource Data Data Models](Resource-Data-Data-Model.md)
--   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md)
--   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
--   [Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Access](Access-Services.md), [Broker](Broker-Services.md), [Management / Administration / Discovery](Mgmt-Admin-and-Discovery-Services.md)
+-   [General Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource Distribution Network Model](Resource-Distribution-Network-Model)
+-   [Resource Data Data Models](Resource-Data-Data-Model)
+-   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security)
+-   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors)
+-   [Services](Services-and-APIs) including [Distribution](Distribution-Services), [Publish](Publish-Services), [Access](Access-Services), [Broker](Broker-Services), [Management / Administration / Discovery](Mgmt-Admin-and-Discovery-Services)
 
-In particular, the reader needs to be aware of the details of the [Resource Distribution Network Model](Resource-Distribution-Network-Model.md).
+In particular, the reader needs to be aware of the details of the [Resource Distribution Network Model](Resource-Distribution-Network-Model).
 
 ## 12.1. Operations
 
@@ -794,7 +794,7 @@ Provisioning of administrative services SHALL be determined by the governance an
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning Registry Technical Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning Registry Technical Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

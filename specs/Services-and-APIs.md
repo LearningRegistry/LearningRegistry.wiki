@@ -8,26 +8,26 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It is an introduction to the Learning Registry services.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It is an introduction to the Learning Registry services.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
--   [Resource Distribution Network Model](Resource-Distribution-Network-Model.md)
--   [Resource Data Data Models](Resource-Data-Data-Model.md)
--   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md)
--   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
--   [Learning](Operations.md) [Registry](Operations.md) [Operations](Operations.md)
+-   [General Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource Distribution Network Model](Resource-Distribution-Network-Model)
+-   [Resource Data Data Models](Resource-Data-Data-Model)
+-   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security)
+-   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors)
+-   [Learning](Operations) [Registry](Operations) [Operations](Operations)
 
 Different types of services are detailed independently.
 
--   [Distribution](Distribution-Services.md)
--   [Publish](Publish-Services.md)
--   [Access](Access-Services.md)
--   [Broker](Broker-Services.md)
--   [Management](Mgmt-Admin-and-Discovery-Services.md)/[Administration](Mgmt-Admin-and-Discovery-Services.md)/[Discovery](Mgmt-Admin-and-Discovery-Services.md)
+-   [Distribution](Distribution-Services)
+-   [Publish](Publish-Services)
+-   [Access](Access-Services)
+-   [Broker](Broker-Services)
+-   [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
 
 ## 6.1. Services and APIs
 
@@ -35,17 +35,17 @@ The services and their APIs provide the functionality that edge node producer an
 
 The specification defined types of services follows. Any non gateway node MAY provide any of these services. A node MAY provide additional services not specified herein.
 
--   [Distribution](Distribution-Services.md)
+-   [Distribution](Distribution-Services)
     -   [Resource Data Distribution Service](Distribution-Services.md#71-resource-data-distribution-service)
--   [Publish](Publish-Services.md)
+-   [Publish](Publish-Services)
     -   [Basic Publish Service](Publish-Services.md#811-basic-publish-service)
     -   [Basic Delete Service](Publish-Services.md#813-basic-delete-service)
--   [Access](Access-Services.md)
+-   [Access](Access-Services)
     -   [Basic Obtain Service](Access-Services.md#911-basic-obtain-service)
     -   [Basic Harvest Service](Access-Services.md#912-basic-harvest-service)
     -   [OAI-PMH Harvest Service](Access-Services.md#913-oai-pmh-harvest-service)
--   [Broker](Broker-Services.md) -- none currently defined
--   [Management](Mgmt-Admin-and-Discovery-Services.md)/[Administration](Mgmt-Admin-and-Discovery-Services.md)/[Discovery](Mgmt-Admin-and-Discovery-Services.md)
+-   [Broker](Broker-Services) -- none currently defined
+-   [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
     -   [Network Node Status Service](Mgmt-Admin-and-Discovery-Services.md#1111-network-node-status-service)
     -   [Network Node Description Service](Mgmt-Admin-and-Discovery-Services.md#1112-network-node-description-service)
     -   [Network Node Services Service](Mgmt-Admin-and-Discovery-Services.md#1113-network-node-services-service)
@@ -57,7 +57,7 @@ Services and APIs are RESTful and bound to a particular node in the resource dis
 
 The [Network Node Service Description Data Model](Resource-Distribution-Network-Model.md#2132-network-node-service-description-data-model) provides a machine and human readable description of the service; an instance of the description document is stored at the node that provides the service.
 
-Additional constraints on API attributes, HTTP bindings (headers, HTTP errors), error processing and behaviors are described in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part of the specification.
+Additional constraints on API attributes, HTTP bindings (headers, HTTP errors), error processing and behaviors are described in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors) part of the specification.
 
 Except as noted, services SHALL NOT be required to be provisioned at a node. An implementation SHALL NOT assume the provision of any service at any node, i.e., the implementation of one service cannot rely upon another service.
 
@@ -69,7 +69,7 @@ Except as noted, services SHALL NOT be required to be provisioned at a node. An 
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning Registry Technical Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning Registry Technical Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

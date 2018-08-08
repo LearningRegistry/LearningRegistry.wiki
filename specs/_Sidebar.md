@@ -1,4 +1,4 @@
-### [Technical Specs](Technical-Spec.md)
+### [Technical Specs](Technical-Spec)
  1 [General Matter](General-Matter)
  2 [Resource Distribution Network Model](Resource-Distribution-Network-Model)
  3 [Resource Data Data Model](Resource-Data-Data-Model)

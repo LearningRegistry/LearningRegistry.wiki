@@ -392,7 +392,7 @@ Again, to publish repeat the steps in [Signing the Document](#signing-the-docume
 
 ## Slicing Data (Bonus Section)
 
-Let's take a quick look at slicing data. For a more detailed look at slicing, see the [Learning Registry - Slicing](Slicing.md) documentation. The "slice" function is an optional service in the Learning Registry that lets you easily pull down a set of documents from a node, based on certain criteria. At the time of this writing you can slice data using the following parameters:
+Let's take a quick look at slicing data. For a more detailed look at slicing, see the [Learning Registry - Slicing](Slicing) documentation. The "slice" function is an optional service in the Learning Registry that lets you easily pull down a set of documents from a node, based on certain criteria. At the time of this writing you can slice data using the following parameters:
 
 -   `identity`: matches documents with value found in any identity sub-field (submitter, curator, owner, signer)
 -   `any_tags`: matches documents with value found in the keys field

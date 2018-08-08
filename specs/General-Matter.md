@@ -8,9 +8,9 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md). This part provides general information, including: an introduction to the Learning Registry, Licenses, Notation, Glossary, References, etc. Readers of the other parts of the Learning Registry Technical Specification should be aware of the contents of this part.
+This document is part of the [Learning](Technical-Spec) [Registry](Technical-Spec) [Technical](Technical-Spec) [Specification](Technical-Spec). This part provides general information, including: an introduction to the Learning Registry, Licenses, Notation, Glossary, References, etc. Readers of the other parts of the Learning Registry Technical Specification should be aware of the contents of this part.
 
 ## 1.1. Learning Registry Overview
 
@@ -210,7 +210,7 @@ Additional references may be provided in a future draft or version of the specif
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning](Technical-Spec) [Registry](Technical-Spec) [Technical](Technical-Spec) [Specification](Technical-Spec) for prior change history not listed below.
 
 
 | **Version** | **Date** | **Author** | **Change** |
@@ -219,6 +219,6 @@ Additional references may be provided in a future draft or version of the specif
 | 0.50.0 | 20110926 | DR | Editorial updates to create stand alone version. Changed license from OWA CLA 0.9 to OWA CLA 1.0. Added section on versioning. Archived copy location TBD. (V GM:0.50.0) |
 | Future | TBD |   | XXXArchived copy location TBD. (V GM:x.xx.x) |
 | 0.50.1 | 20130312 | JK | Converted spec source format to RestructuredText. [Archive copy (V GM:0.50.0)](https://docs.google.com/document/d/1B5DqiN2YhjPZ5qApWGvWVyeuOjFpIOHiRlF9kjgPjzU/edit) |
-| 0.51.0 | 20140219 | jH | Updated version number and shading of changes only. Updates to the spec are in the [Resource Data Data Model](Resource-Data-Data-Model.md). |
+| 0.51.0 | 20140219 | jH | Updated version number and shading of changes only. Updates to the spec are in the [Resource Data Data Model](Resource-Data-Data-Model). |
 
 ## 1.10. Working Notes and Placeholder Text

@@ -1,5 +1,5 @@
-* **Assertion** - A statement being declared (see Assertion [Examples](Assertion-same-as-example-using-LR-Paradata-Specification-1.0.md))
-* **Envelope** - The resource data description document (see [Envelope Example](LR-Envelope-Example.md))
+* **Assertion** - A statement being declared (see Assertion [Examples](Assertion-same-as-example-using-LR-Paradata-Specification-1.0))
+* **Envelope** - The resource data description document (see [Envelope Example](LR-Envelope-Example))
 * **Identity** - Information about the source of the resource data (e.g., submitter, curator, owner, or signer).
 * **Learning Resource** - Any (digital) resource that is designed for, or has been used, in an educational context.
 * **Metadata** - Formally authored and curated information describing a learning resource.  Also denoted first party metadata.

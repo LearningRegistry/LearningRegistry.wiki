@@ -8,20 +8,20 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It describes the model of resource data that is transported through the network.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It describes the model of resource data that is transported through the network.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
--   [Resource Distribution Network Model](Resource-Distribution-Network-Model.md)
--   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md)
--   [Data](Data-Model-and-API-Attributes-and-Behaviors.md) [Model](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [API](Data-Model-and-API-Attributes-and-Behaviors.md) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
--   [Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Access](Access-Services.md), [Broker](Broker-Services.md), [Management](Mgmt-Admin-and-Discovery-Services.md)/[Administration](Mgmt-Admin-and-Discovery-Services.md)/[Discovery](Mgmt-Admin-and-Discovery-Services.md)
--   [Learning](Operations.md) [Registry](Operations.md) [Operations](Operations.md)
+-   [General Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource Distribution Network Model](Resource-Distribution-Network-Model)
+-   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security)
+-   [Data](Data-Model-and-API-Attributes-and-Behaviors) [Model](Data-Model-and-API-Attributes-and-Behaviors) [and](Data-Model-and-API-Attributes-and-Behaviors) [API](Data-Model-and-API-Attributes-and-Behaviors) [Attributes](Data-Model-and-API-Attributes-and-Behaviors) [and](Data-Model-and-API-Attributes-and-Behaviors) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors)
+-   [Services](Services-and-APIs) including [Distribution](Distribution-Services), [Publish](Publish-Services), [Access](Access-Services), [Broker](Broker-Services), [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
+-   [Learning](Operations) [Registry](Operations) [Operations](Operations)
 
-In particular, the reader needs to be aware that specific criteria for the Network Model are presented in the [Data](Data-Model-and-API-Attributes-and-Behaviors.md) [Model](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [API](Data-Model-and-API-Attributes-and-Behaviors.md) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md) [and](Data-Model-and-API-Attributes-and-Behaviors.md) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part.
+In particular, the reader needs to be aware that specific criteria for the Network Model are presented in the [Data](Data-Model-and-API-Attributes-and-Behaviors) [Model](Data-Model-and-API-Attributes-and-Behaviors) [and](Data-Model-and-API-Attributes-and-Behaviors) [API](Data-Model-and-API-Attributes-and-Behaviors) [Attributes](Data-Model-and-API-Attributes-and-Behaviors) [and](Data-Model-and-API-Attributes-and-Behaviors) [Behaviors](Data-Model-and-API-Attributes-and-Behaviors) part.
 
 ## 3.1. Resource Data Data Models
 
@@ -885,7 +885,7 @@ The data model for a tombstone SHALL adhere to the following [JSON Schema](http:
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning Registry Technical Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning Registry Technical Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

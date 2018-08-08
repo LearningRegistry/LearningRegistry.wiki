@@ -8,20 +8,20 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It describes the model of resource data that is transported through the network.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It describes the model of resource data that is transported through the network.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
--   [Resource Distribution Network Model](Resource-Distribution-Network-Model.md)
--   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md)
--   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
--   [Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Access](Access-Services.md), [Broker](Broker-Services.md), [Management](Mgmt-Admin-and-Discovery-Services.md)/[Administration](Mgmt-Admin-and-Discovery-Services.md)/[Discovery](Mgmt-Admin-and-Discovery-Services.md)
--   [Learning](Operations.md) [Registry](Operations.md) [Operations](Operations.md)
+-   [General Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource Distribution Network Model](Resource-Distribution-Network-Model)
+-   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security)
+-   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors)
+-   [Services](Services-and-APIs) including [Distribution](Distribution-Services), [Publish](Publish-Services), [Access](Access-Services), [Broker](Broker-Services), [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
+-   [Learning](Operations) [Registry](Operations) [Operations](Operations)
 
-In particular, the reader needs to be aware that specific criteria for the Network Model are presented in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part.
+In particular, the reader needs to be aware that specific criteria for the Network Model are presented in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors) part.
 
 ## 2.1. Resource Distribution Network Model
 
@@ -35,7 +35,7 @@ A **node** is a server process with network connectivity to either other nodes o
 
 A node SHALL be described using the [network](#2131-network-node-description-data-model) [node](#2131-network-node-description-data-model) [data](#2131-network-node-description-data-model) [model](#2131-network-node-description-data-model). Only the owner of a node description MAY change the description. Certain attributes of the node description are immutable. *NB*: These are security constraints.
 
-A node MAY provide five (5) different classes of services ([Services and APIs and Resource Data Data Models](Resource-Data-Data-Model.md)) are described in their respective parts of the specification:
+A node MAY provide five (5) different classes of services ([Services and APIs and Resource Data Data Models](Resource-Data-Data-Model)) are described in their respective parts of the specification:
 
 -   **Publish** **Services**: [Resource Data Publish Services](Publish-Services.md#81-resource-data-publish-services) are used by external agents to push (publish) resource data from the external agent into the distribution network. The data model for publication data is specified below. A node that provides publish services MAY support different publishing APIs, but all SHALL use the publication data model.
 -   **Access** **Services**: [Resource Data Access Services](Access-Services.md#91-resource-data-access-services) are used by external agents to discover, access and obtain (pull) resource data from the distribution network. A node that provides access services MAY support different access APIs.
@@ -49,7 +49,7 @@ A node MAY provide five (5) different classes of services ([Services and APIs an
 
 A **resource** **distribution** **network** is a group of one or more connected nodes, with each node providing node services. All nodes in a resource distribution network operate under the same policies. Multiple resource distribution networks MAY be established.
 
-A resource distribution network SHALL be described using the [Resource Distribution Network Model](Resource-Distribution-Network-Model.md). Only the owner of a network description MAY change the description. Certain attributes of the resource distribution network description are immutable. *NB*: These are security constraints.
+A resource distribution network SHALL be described using the [Resource Distribution Network Model](Resource-Distribution-Network-Model). Only the owner of a network description MAY change the description. Certain attributes of the resource distribution network description are immutable. *NB*: These are security constraints.
 
 Two types of network nodes and connectivity within a network are defined:
 
@@ -629,7 +629,7 @@ The illustration shows the mapping of documents to nodes and the distribution an
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning](Technical-Spec.md) [Registry](Technical-Spec.md) [Technical](Technical-Spec.md) [Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning](Technical-Spec) [Registry](Technical-Spec) [Technical](Technical-Spec) [Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

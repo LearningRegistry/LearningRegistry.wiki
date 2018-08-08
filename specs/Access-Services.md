@@ -8,21 +8,21 @@ Significant deletions use ~~strikethrough text~~.
 
 Features to be deprecated in a future version are indicated with ▼.
 
-This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec.md). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
+This document is part of one or more versions of the [Learning Registry Technical Specification](Technical-Spec). It may contain links to other parts of the Specification. These links may link to the most recent version of a part, not to the version of the part that corresponds to this version of this part. Go to the appropriate version of the Specification that links to this version of this part, and follow the links there to the referenced part to find the version of the part that corresponds to this version of this part.
 
-This document is part of the [Learning Registry Technical Specification](Technical-Spec.md). It describes the basic Learning Registry services used to access (pull) resource documents from a distribution network.
+This document is part of the [Learning Registry Technical Specification](Technical-Spec). It describes the basic Learning Registry services used to access (pull) resource documents from a distribution network.
 
 This document is not standalone. The reader should be familiar with other parts of the specification, including, but not limited to:
 
--   [General Matter](General-Matter.md), including Licenses, Notation, Versioning, Glossary, References
--   [Resource Distribution Network Model](Resource-Distribution-Network-Model.md)
--   [Resource Data Data Models](Resource-Data-Data-Model.md)
--   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md)
--   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md)
--   [Other Services](Services-and-APIs.md) including [Distribution](Distribution-Services.md), [Publish](Publish-Services.md), [Broker](Broker-Services.md), [Management/Administration/Discovery](Mgmt-Admin-and-Discovery-Services.md)
--   [Learning Registry Operations](Operations.md)
+-   [General Matter](General-Matter), including Licenses, Notation, Versioning, Glossary, References
+-   [Resource Distribution Network Model](Resource-Distribution-Network-Model)
+-   [Resource Data Data Models](Resource-Data-Data-Model)
+-   [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security)
+-   [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors)
+-   [Other Services](Services-and-APIs) including [Distribution](Distribution-Services), [Publish](Publish-Services), [Broker](Broker-Services), [Management/Administration/Discovery](Mgmt-Admin-and-Discovery-Services)
+-   [Learning Registry Operations](Operations)
 
-In particular, the reader needs to be aware that specific criteria for services and APIs are presented in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors.md) part, the [Resource Distribution Network Model](Resource-Distribution-Network-Model.md) part describes the network model, the [Resource Data Data Models](Resource-Data-Data-Model.md) part describes the model of published data and the [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security.md) part describes security requirements.
+In particular, the reader needs to be aware that specific criteria for services and APIs are presented in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors) part, the [Resource Distribution Network Model](Resource-Distribution-Network-Model) part describes the network model, the [Resource Data Data Models](Resource-Data-Data-Model) part describes the model of published data and the [Identity, Trust, Authentication, Security](Identity-Trust-Auth-and-Security) part describes security requirements.
 
 ## 9.1. Resource Data Access Services
 
@@ -85,11 +85,11 @@ The internal storage of a resource data description document MAY include additio
 
 #### 9.1.1.1. API
 
-**GET /obtain?request_id=\<ID\>**  
-        &by_doc_ID=\<T|F\>  
-        &by_resource_ID=\<T|F\>  
-        &ids_only=\<T|F\>  
-        &resumption_token=\<token\>  
+**GET /obtain?request_id=\<ID\>**
+        &by_doc_ID=\<T|F\>
+        &by_resource_ID=\<T|F\>
+        &ids_only=\<T|F\>
+        &resumption_token=\<token\>
 
 **POST /obtain**
 
@@ -478,9 +478,9 @@ The Get Record verb returns the resource data description documents for the spec
 
 ##### 9.1.2.1.1. API
 
-**GET /harvest/getrecord?request_id=\<id\>**  
-        &by_doc_ID=\<T|F\>  
-        &by_resource_ID=\<T|F\>  
+**GET /harvest/getrecord?request_id=\<id\>**
+        &by_doc_ID=\<T|F\>
+        &by_resource_ID=\<T|F\>
 
 **POST /harvest/getrecord**
 
@@ -1294,21 +1294,21 @@ If the requested metadata dissemination is not available for the requested ID, t
 
 ##### 9.1.3.1.1. API
 
-**GET /OAI-PMH?verb=GetRecord**  
-        &identifier=\<ID\>  
-        &metadataPrefix=\<resourcedataformat\>  
-        &by_doc_ID=\<T|F\>  
-        &by_resource_ID=\<T|F\>  
+**GET /OAI-PMH?verb=GetRecord**
+        &identifier=\<ID\>
+        &metadataPrefix=\<resourcedataformat\>
+        &by_doc_ID=\<T|F\>
+        &by_resource_ID=\<T|F\>
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=GetRecord  
-&identifier=\<ID\>  
-&metadataPrefix=\<resourcedataformat\>  
-&by_doc_ID=\<T|F\>  
-&by_resource_ID=\<T|F\>  
+verb=GetRecord
+&identifier=\<ID\>
+&metadataPrefix=\<resourcedataformat\>
+&by_doc_ID=\<T|F\>
+&by_resource_ID=\<T|F\>
 
 **Request Key-Value Pairs (as per OAI-PMH Specification, with Learning Registry extensions)**
 
@@ -1544,19 +1544,19 @@ The List Records verb SHALL support the return of resource_data independent of w
 
 ##### 9.1.3.2.1. API
 
-**GET /OAI-PMH?verb=ListRecords**  
-        &from=\<date\>  
-        &until=\<date\>  
-        &metadataPrefix=\<resourcedataformat\>  
+**GET /OAI-PMH?verb=ListRecords**
+        &from=\<date\>
+        &until=\<date\>
+        &metadataPrefix=\<resourcedataformat\>
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListRecords  
-&from=\<date\>  
-&until=\<date\>  
-&metadataPrefix=\<resourcedataformat\>  
+verb=ListRecords
+&from=\<date\>
+&until=\<date\>
+&metadataPrefix=\<resourcedataformat\>
 
 **Request Key-Value Pairs (as per OAI-PMH Specification, with Learning Registry extensions)**
 
@@ -1755,19 +1755,19 @@ The API is functionally equivalent to the List Records API, only header informat
 
 ##### 9.1.3.3.1. API
 
-**GET /OAI-PMH?verb=ListIdentifiers**  
-        &from=\<date\>  
-        &until=\<date\>  
-        &metadataPrefix=\<resourcedataformat\>  
+**GET /OAI-PMH?verb=ListIdentifiers**
+        &from=\<date\>
+        &until=\<date\>
+        &metadataPrefix=\<resourcedataformat\>
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListIdentifiers  
-&from=\<date\>  
-&until=\<date\>  
-&metadataPrefix=\<resourcedataformat\>  
+verb=ListIdentifiers
+&from=\<date\>
+&until=\<date\>
+&metadataPrefix=\<resourcedataformat\>
 
 **Request Key-Value Pairs (as per OAI-PMH Specification)**
 
@@ -2030,19 +2030,19 @@ The service SHALL include the Learning Registry JSON resource data description d
 
 ##### 9.1.3.5.1. API
 
-**GET /OAI-PMH?verb=ListMetadataFormats**  
-        &identifier=\<id\>  
-        &by_doc_ID=\<T|F\>  
-        &by_resource_ID=\<T|F\>  
+**GET /OAI-PMH?verb=ListMetadataFormats**
+        &identifier=\<id\>
+        &by_doc_ID=\<T|F\>
+        &by_resource_ID=\<T|F\>
 
 **POST /OAI-PMH**
 
 **Post Payload:**
 
-verb=ListMetadataFormats  
-&identifier=\<id\>  
-&by_doc_ID=\<T|F\>  
-&by_resource_ID=\<T|F\>  
+verb=ListMetadataFormats
+&identifier=\<id\>
+&by_doc_ID=\<T|F\>
+&by_resource_ID=\<T|F\>
 
 **Request Key-Value Pairs (as per OAI-PMH Specification,with Learning Registry extensions)**
 
@@ -2319,7 +2319,7 @@ When the service is deployed at a node, appropriate values for the placeholders 
 
 *NB*: Updates and edits may not results in a version update.
 
-*NB*: See the [Learning Registry Technical Specification](Technical-Spec.md) for prior change history not listed below.
+*NB*: See the [Learning Registry Technical Specification](Technical-Spec) for prior change history not listed below.
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|

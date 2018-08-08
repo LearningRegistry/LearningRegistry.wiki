@@ -4,7 +4,7 @@ The Learning Registry provides [RESTful services](../specs/Services-and-APIs.md#
 
 ## 1.  Harvesting Records
 
-The [harvest service](../specs/Access-Services.md#basic-harvest-service) is the recommended service to use when getting started (other services that can be used are [obtain](../specs/Access-Services.md#basic-obtain-service) and [slice](Slicing.md)).  The harvest [listrecords](../specs/Access-Services.md#list-records) verb returns (in batches of 100 documents) records within an optional specific time/date range.  Both GET and POST methods are supported.  The GET method is shown below.
+The [harvest service](../specs/Access-Services.md#basic-harvest-service) is the recommended service to use when getting started (other services that can be used are [obtain](../specs/Access-Services.md#basic-obtain-service) and [slice](Slicing)).  The harvest [listrecords](../specs/Access-Services.md#list-records) verb returns (in batches of 100 documents) records within an optional specific time/date range.  Both GET and POST methods are supported.  The GET method is shown below.
 
 ```
 GET <node url>/harvest/listrecords[?from=<date>&until=<date>&resumption_token=<token>]
@@ -64,7 +64,7 @@ def harvest(start_url):
 
 ## 2. Parsing Records
 
-Each record in the Learning Registry is based on the [resource data description data model](Resource-Data-Data-Model.md).  The primary elements in the data model are:
+Each record in the Learning Registry is based on the [resource data description data model](Resource-Data-Data-Model).  The primary elements in the data model are:
 * “resource_data”: “string” or JSON object // describes the resource itself (metadata or paradata).
 * “resource_locator”: “string”             // URL of the resource
 

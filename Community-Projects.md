@@ -84,7 +84,7 @@ The current implementation relies on the powerful [Extract Data Services](https:
 
 > Tech Info: Javascript
 
-> * [Documentation including representative screen shots](https://github.com/renatomario/ERD/blob/master/README.md)
+> * [Documentation including representative screen shots](https://github.com/renatomario/ERD/blob/master/README)
 
 > * [Source Code](https://github.com/renatomario/ERD)
 

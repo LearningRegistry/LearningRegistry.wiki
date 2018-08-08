@@ -33,7 +33,7 @@ All data models have a named attribute that is a "type" element (doc_type). The 
 
 All data models have a named attribute that is a "version" element (doc_version). The data model description specifies the literal value for this element for all document instances.
 
-Additional constraints on attributes values are detailed in [Data](Data-Model-and-API-Attributes-and-Behaviors.md#511-data-model-attributes) [Model](Data-Model-and-API-Attributes-and-Behaviors.md#511-data-model-attributes) [Attributes](Data-Model-and-API-Attributes-and-Behaviors.md#511-data-model-attributes).
+Additional constraints on attributes values are detailed in [Data](Data-Model-and-API-Attributes-and-Behaviors#511-data-model-attributes) [Model](Data-Model-and-API-Attributes-and-Behaviors#511-data-model-attributes) [Attributes](Data-Model-and-API-Attributes-and-Behaviors#511-data-model-attributes).
 
 ### 3.1.1. Resource Data Description Data Model
 
@@ -703,7 +703,7 @@ Timestamp values for update_timestamp, node_timestamp, and create_timestamp SHAL
 
 *NB*: Separating the key owner from the submitter enables 3rd party signing of submissions.
 
-*NB*: The signing mechanism is described under [Identity](Identity-Trust-Auth-and-Security.md#41-identity-and-digital-signatures) [and](Identity-Trust-Auth-and-Security.md#41-identity-and-digital-signatures) [Digital](Identity-Trust-Auth-and-Security.md#41-identity-and-digital-signatures) [Signatures](Identity-Trust-Auth-and-Security.md#41-identity-and-digital-signatures).
+*NB*: The signing mechanism is described under [Identity](Identity-Trust-Auth-and-Security#41-identity-and-digital-signatures) [and](Identity-Trust-Auth-and-Security#41-identity-and-digital-signatures) [Digital](Identity-Trust-Auth-and-Security#41-identity-and-digital-signatures) [Signatures](Identity-Trust-Auth-and-Security#41-identity-and-digital-signatures).
 
 *NB*: Providing the signing method enables different signing algorithms.
 
@@ -777,7 +777,7 @@ JSON encodings of paradata schemata (primarily for inline resource data) will be
 
 The resource data SHALL be maintained in a set of documents stored at each node in the network.
 
--   Each node MAY store one or more instances of the [resource data description documents](Resource-Data-Data-Model.md#resource-data-description-documents). All document instances stored at a node SHALL be unique. A document MAY be replicated at many nodes.
+-   Each node MAY store one or more instances of the [resource data description documents](Resource-Data-Data-Model#resource-data-description-documents). All document instances stored at a node SHALL be unique. A document MAY be replicated at many nodes.
 
 Any resource description document with a "do_not_distribute" key is consdered to be a local document stored only at the node (independent of the value of the key). A document with this key-value pair SHALL be unconditionally rejected during publishing or distribution.
 

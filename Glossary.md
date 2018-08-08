@@ -10,4 +10,4 @@
 * **Resource Data Type** - A label describing the type of resource the resource data describes.  It is defined as an open (best practices) vocabulary ["metadata", "paradata", "resource", "assertion", ...]
 * **Sign** - Adding an OpenPGP (RFC 4880) digital signature to a submitted document (metadata, paradata, etc.) to validate the authenticity of the submitter’s identity and the integrity of the document.
 
-This glossary is based in part on a [glossary](General-Matter.md#17-glossary) found in the General Matter of the Learning Registry Specification.
+This glossary is based in part on a [glossary](General-Matter#17-glossary) found in the General Matter of the Learning Registry Specification.

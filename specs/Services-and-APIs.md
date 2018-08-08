@@ -36,26 +36,26 @@ The services and their APIs provide the functionality that edge node producer an
 The specification defined types of services follows. Any non gateway node MAY provide any of these services. A node MAY provide additional services not specified herein.
 
 -   [Distribution](Distribution-Services)
-    -   [Resource Data Distribution Service](Distribution-Services.md#71-resource-data-distribution-service)
+    -   [Resource Data Distribution Service](Distribution-Services#71-resource-data-distribution-service)
 -   [Publish](Publish-Services)
-    -   [Basic Publish Service](Publish-Services.md#811-basic-publish-service)
-    -   [Basic Delete Service](Publish-Services.md#813-basic-delete-service)
+    -   [Basic Publish Service](Publish-Services#811-basic-publish-service)
+    -   [Basic Delete Service](Publish-Services#813-basic-delete-service)
 -   [Access](Access-Services)
-    -   [Basic Obtain Service](Access-Services.md#911-basic-obtain-service)
-    -   [Basic Harvest Service](Access-Services.md#912-basic-harvest-service)
-    -   [OAI-PMH Harvest Service](Access-Services.md#913-oai-pmh-harvest-service)
+    -   [Basic Obtain Service](Access-Services#911-basic-obtain-service)
+    -   [Basic Harvest Service](Access-Services#912-basic-harvest-service)
+    -   [OAI-PMH Harvest Service](Access-Services#913-oai-pmh-harvest-service)
 -   [Broker](Broker-Services) -- none currently defined
 -   [Management](Mgmt-Admin-and-Discovery-Services)/[Administration](Mgmt-Admin-and-Discovery-Services)/[Discovery](Mgmt-Admin-and-Discovery-Services)
-    -   [Network Node Status Service](Mgmt-Admin-and-Discovery-Services.md#1111-network-node-status-service)
-    -   [Network Node Description Service](Mgmt-Admin-and-Discovery-Services.md#1112-network-node-description-service)
-    -   [Network Node Services Service](Mgmt-Admin-and-Discovery-Services.md#1113-network-node-services-service)
-    -   [Resource Distribution Network Policy Service](Mgmt-Admin-and-Discovery-Services.md#1114-resource-distribution-network-policy-service)
+    -   [Network Node Status Service](Mgmt-Admin-and-Discovery-Services#1111-network-node-status-service)
+    -   [Network Node Description Service](Mgmt-Admin-and-Discovery-Services#1112-network-node-description-service)
+    -   [Network Node Services Service](Mgmt-Admin-and-Discovery-Services#1113-network-node-services-service)
+    -   [Resource Distribution Network Policy Service](Mgmt-Admin-and-Discovery-Services#1114-resource-distribution-network-policy-service)
 
 *NB*: There is no mechanism to reserve names for APIs, tag them as authoritative (i.e., they are defined in this specification), etc. A future version of the specification MAY extend the service definition to include tags (e.g., authoritative, experimental, third-party) and other validation or conformance information.
 
 Services and APIs are RESTful and bound to a particular node in the resource distribution network. Service descriptions include the API call (HTTP binding), the API arguments, the message payload (using the JSON-like notation), the service results (using JSON-like notation), error codes, an informative pseudo code description of a *possible* implementation, and the network node service description data.
 
-The [Network Node Service Description Data Model](Resource-Distribution-Network-Model.md#2132-network-node-service-description-data-model) provides a machine and human readable description of the service; an instance of the description document is stored at the node that provides the service.
+The [Network Node Service Description Data Model](Resource-Distribution-Network-Model#2132-network-node-service-description-data-model) provides a machine and human readable description of the service; an instance of the description document is stored at the node that provides the service.
 
 Additional constraints on API attributes, HTTP bindings (headers, HTTP errors), error processing and behaviors are described in the [Data Model and API Attributes and Behaviors](Data-Model-and-API-Attributes-and-Behaviors) part of the specification.
 

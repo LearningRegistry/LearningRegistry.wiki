@@ -308,7 +308,7 @@ All resource data publishing services and resource data distribution services MA
 
 #### 5.1.2.6. Resource Data Filtering
 
-All resource data publishing services and resource data distribution services apply filters to resource data. If a [Network Node Filter Document](Resource-Distribution-Network-Model.md#2131-network-node-description-data-model) is stored at a node, the filter SHALL be applied to a resource data description document before the document is stored at the node.
+All resource data publishing services and resource data distribution services apply filters to resource data. If a [Network Node Filter Document](Resource-Distribution-Network-Model#2131-network-node-description-data-model) is stored at a node, the filter SHALL be applied to a resource data description document before the document is stored at the node.
 
 Either a custom filter or expression-based filters MAY be defined. If there is a custom filter (expressed in custom code at the node), expression-based filters SHALL be ignored. A custom filter SHOULD NOT be used when the filters can be expressed using expression-based filters.
 

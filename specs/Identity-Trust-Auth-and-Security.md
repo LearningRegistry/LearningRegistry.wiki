@@ -84,7 +84,7 @@ Additional information on identity may be provided in a future version or draft 
 
 ## 4.2. Authorization and Authentication
 
-Each service deployment at a node MAY specify authorization and authentication access controls and secure communications. These three types of controls are defined independently. Values for the controls are specified in the instance of the [Network Node Service Description Data Model](Resource-Distribution-Network-Model.md#2132-network-node-service-description-data-model) for the service. Full details of how services implement these controls is not specified.
+Each service deployment at a node MAY specify authorization and authentication access controls and secure communications. These three types of controls are defined independently. Values for the controls are specified in the instance of the [Network Node Service Description Data Model](Resource-Distribution-Network-Model#2132-network-node-service-description-data-model) for the service. Full details of how services implement these controls is not specified.
 
 ### 4.2.1. Authentication
 

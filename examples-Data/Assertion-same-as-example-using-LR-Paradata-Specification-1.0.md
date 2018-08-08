@@ -1,8 +1,4 @@
-The following resource data description document accurately models a "same as" relationship using the new LR Paradata Specification 1.0:
-
-> http://sandbox.learningregistry.org/harvest/getrecord?request_ID=87949045ae2c4cbfb40cb408ac65b558&by_doc_ID=true
-
-For convenience, the inline `resource_data` is replicated here:
+The following resource data snippet accurately models a "same as" relationship using the new LR Paradata Specification 1.0:
 
 ```javascript
 {
@@ -25,5 +21,3 @@ For convenience, the inline `resource_data` is replicated here:
     }
 }
 ```
-
-A small python app illustrating how to construct an assertion document will be provided soon.

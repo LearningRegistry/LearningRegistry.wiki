@@ -10,7 +10,7 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * [Guide for Consuming Learning Registry Records](Consuming-Learning-Registry-Records) - How to harvest and parse Learning Registry records with code examples.
 
-* [Slice API](Slicing.md#api) - The Slice API enables users to retrieve a subset of records.
+* [Slice API](Slicing#api) - The Slice API enables users to retrieve a subset of records.
 
 * [Examples](Examples) - A page for sharing examples (metadata, paradata, queries).
 

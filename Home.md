@@ -1,4 +1,4 @@
-Welcome to the Learning Registry wiki! Here you can find links to documentation intended to help developers working with the Learning Registry.  You can find more information on the Learning Registry project at the [Learning Registry Web Site](http://learningregistry.org).
+Welcome to the Learning Registry wiki! Here you can find links to documentation intended to help developers working with the Learning Registry.
 
 * [Glossary](Glossary)
 
@@ -16,7 +16,7 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * [Learning Registry in 20 Minutes or Less](20-Minute-Guide) - A full walk through of creating, uploading, downloading, verifying, updating, and replacing envelopes.
 
-* [Known Public Keys](https://docs.google.com/spreadsheet/ccc?key=0AvuZnuv2HuPWdEhmNTREcGhRc0NaRUpybnlaN2M5cWc#gid=0) - A list of known Public Keys of publishers in the LR.
+* [Known Public Keys](Known-Public-Keys) - A list of known Public Keys of publishers in the LR.
 
 ## Publishing Resources
 
@@ -70,8 +70,6 @@ Are you interested in making the Learning Registry a faster, better platform?
 
 * Report a bug: https://github.com/LearningRegistry/LearningRegistry/issues
 
-* General questions: info@learningregistry.org
-
-* Learning Registry Developers List: http://groups.google.com/group/learningreg-dev?pli=1
+* Learning Registry Developers List: http://groups.google.com/group/learningreg-dev
 
 * [Troubleshooting](Troubleshooting) guidance

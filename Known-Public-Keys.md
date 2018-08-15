@@ -1,5 +1,3 @@
-### Known Public Keys
-
 A list of known Public Keys of frequent publishers in the LR.
 
 * [Smithsonian Education](http://pgp.mit.edu:11371/pks/lookup?op=get&search=0xE006035FD5EFEA67)

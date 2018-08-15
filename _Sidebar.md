@@ -4,9 +4,9 @@
  * [Glossary](Glossary)
  * [GoOpen](GoOpen)
  * [Known Nodes](Known-Nodes)
+ * [Open Information Assurances](Open-Information-Assurances)
 ### [API Examples](Examples-API)
 ### [Data Examples](Examples-Data)
 ### [Install Guides](Install)
 ### [Releases](Releases)
 ### [Technical Spec](Technical-Spec)
-

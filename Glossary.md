@@ -3,7 +3,7 @@
 * **Identity** - Information about the source of the resource data (e.g., submitter, curator, owner, or signer).
 * **Learning Resource** - Any (digital) resource that is designed for, or has been used, in an educational context.
 * **Metadata** - Formally authored and curated information describing a learning resource.  Also denoted first party metadata.
-* **Paradata** - Information describing the contextual use of a learning resource.  It includes informally authored information and data obtained directly through monitoring the use of a learning resource, its metadata or its paradata.  Also denoted second party metadata.  See [Paradata in 20 Minutes or Less](https://docs.google.com/a/adlnet.gov/document/d/1QG0lAmJ0ztHJq5DbiTGQj9DnQ8hP0Co0x0fB1QmoBco/edit?hl=en_US) for more information.
+* **Paradata** - Information describing the contextual use of a learning resource.  It includes informally authored information and data obtained directly through monitoring the use of a learning resource, its metadata or its paradata.  Also denoted second party metadata.  See [Paradata in 20 Minutes or Less](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/Paradata%20in%2020%20Minutes%20or%20Less.pdf) for more information.
 * **Payload** - The resource data relative to the envelope describing it.  It can be placed in the envelope "inline" or it can be "linked" to the envelope by a locator.
 * **Resource** - See learning resource.
 * **Resource Data** - Any data that describes a learning resource, including, but not limited to metadata and paradata.

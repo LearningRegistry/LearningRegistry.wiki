@@ -2,7 +2,7 @@
 
 Welcome to the Learning Registry project! This document will get you rolling with creating, uploading, downloading, and verifying envelopes in and out of Learning Registry server. This tutorial should work on Windows, Linux, and Mac OS X machines.
 
-Additional technical information about the Learning Registry may be found in the [Quick Reference Guide](https://docs.google.com/document/d/1Bq_69wnnQJ56O6jyLK2C_fcp-Ovb7MYxXUXD0Rl1Mag/edit?hl=en_US&authkey=CK7k5r8F)
+Additional technical information about the Learning Registry may be found in the [Quick Reference Guide](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/Learning%20Registry%20Quick%20Reference%20Guide.pdf)
 
 ## Setup
 

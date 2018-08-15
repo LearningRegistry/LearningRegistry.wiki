@@ -7,7 +7,7 @@ EasyPublish is a streamlined publishing tool that permits publication of new and
 
 > License: Apache 2
 
-> Author: [SRI International](https://github.com/easypublish/)
+> Author: [SRI International](https://www.sri.com)
 
 > Tech Info: Javascript, Node.js, Data Services
 
@@ -17,11 +17,11 @@ EasyPublish is a streamlined publishing tool that permits publication of new and
 
 
 ### LRMI Publish
-LRMI Publish is a modification to the Learning Registry node software that enhances the publish service to optionally validate HTML Microdata JSON encoded content against Schema.org and LRMI vocabularies to permit discovery by InBloom's Learning Registry Index.
+LRMI Publish is a modification to the Learning Registry node software that enhances the publish service to optionally validate HTML Microdata JSON encoded content against Schema.org and LRMI vocabularies.
 
 > License: Apache 2
 
-> Author: [SRI International](https://github.com/easypublish/)
+> Author: [SRI International](https://www.sri.com)
 
 > Tech Info: Python
 

@@ -1235,7 +1235,7 @@ The OAI-PMH harvest services can be used by an external agent to connect to a no
 
 *NB*: The service could be built using basic harvest service. The core functionality is present in basic harvest service. A transformation would be applied to the results to convert them from JSON to XML.
 
-To support extensions, the OAI-PMH XSD has been extended. A copy of the schema is currently available at: <https://www.learningregistry.org/documents/downloads/OAI-PMH-LR.xsd> This schema:
+To support extensions, the OAI-PMH XSD has been extended. A copy of the schema is currently available at: <https://github.com/LearningRegistry/LearningRegistry/blob/master/LR/lr/public/schemas/OAI/2.0/OAI-PMH-LR.xsd> This schema:
 
 -   adds the ID arguments for GetRecord
 -   supports the return of a multiple records from GetRecord

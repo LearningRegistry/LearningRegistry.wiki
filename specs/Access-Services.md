@@ -2323,7 +2323,7 @@ When the service is deployed at a node, appropriate values for the placeholders 
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|
-|             | 20110921 | DR         | This document extracted from the monolithic V 0.24.0 document. [Archived copy (V 0.24.0)](https://docs.google.com/document/d/1Yi9QEBztGRzLrFNmFiphfIa5EF9pbV5B6i9Tk4XQEXs/edit) |
+|             | 20110921 | DR         | This document extracted from the monolithic V 0.24.0 document. [Archived copy (V 0.24.0)](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/spec/Learning%20Registry%20Technical%20Specification%200.24.0.pdf) |
 | 0.49.0      | 20110927 | DR         | Editorial updates to create stand alone version.Archived copy location TBD. (V AS:0.49.0) |
 | 0.50.0      | TBD      | DR         | Renumber all document models and service documents. Added node policy to control storage of attachments (default is stored). Add page size as service doc setting with flow control.Archived copy location TBD. (V AS:0.50.0) |
 | Future      | TBD      |            | ToS attribution output to OAI. Harvest flow control. Flow control to OAI. Logging/tracking emit as paradata to services. Deprecate node_timestamp. Details of attachments on publish, obtain, harvest.Archived copy location TBD .(V AS:x.xx.x) |

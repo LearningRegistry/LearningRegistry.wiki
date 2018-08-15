@@ -10,7 +10,7 @@ The [harvest service](Access-Services#basic-harvest-service) is the recommended 
 GET <node url>/harvest/listrecords[?from=<date>&until=<date>&resumption_token=<token>]
 ```
 
-Example: https://node01.public.learningregistry.net/harvest/listrecords
+Example: https://<node url>/harvest/listrecords
 
 > NOTE: If clicking the example in a browser, an extension like jsonview is recommended.
 

@@ -1,8 +1,6 @@
 NSDL_DC is a widely used metadata format.  Many of the resources found in the Learning Registry use this format.  Here is a link to learn more about the NSDL_DC format: http://nsdl.org/contribute/metadata-guide
 
-Here is an example record in the Learning Registry that uses NSDL_DC: https://node01.public.learningregistry.net/harvest/getrecord?by_doc_ID=t&request_ID=00031c9545e5430aaf407889c98de376
-
-Captured below is the actual NSDL_DC XML record contained in the example linked to above:
+Captured below is an NSDL_DC XML example record
 
 ```
 <nsdl_dc:nsdl_dc xmlns:nsdl_dc="http://ns.nsdl.org/nsdl_dc_v1.02/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.openarchives.org/OAI/2.0/" schemaVersion="1.02.000" xsi:schemaLocation="http://ns.nsdl.org/nsdl_dc_v1.02/ http://ns.nsdl.org/schemas/nsdl_dc/nsdl_dc_v1.02.xsd">

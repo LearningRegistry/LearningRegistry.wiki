@@ -73,7 +73,7 @@ Except as noted, services SHALL NOT be required to be provisioned at a node. An 
 
 | **Version** | **Date** | **Author** | **Change** |
 |:-----------:|:--------:|:----------:|:----------:|
-|             | 20110921 | DR         | This document extracted from the monolithic V 0.24.0 document. [Archived copy (V 0.24.0)](https://docs.google.com/document/d/1Yi9QEBztGRzLrFNmFiphfIa5EF9pbV5B6i9Tk4XQEXs/edit?hl=en_US) |
+|             | 20110921 | DR         | This document extracted from the monolithic V 0.24.0 document. [Archived copy (V 0.24.0)](https://github.com/LearningRegistry/LearningRegistry/blob/master/docs/spec/Learning%20Registry%20Technical%20Specification%200.24.0.pdf?hl=en_US) |
 | 0.50.0      | 20110927 | DR         | Editorial updates to create stand alone version. Clarify non dependence of service deployment.Archived copy location TBD. (V SA 0.50.0) |
 | Future      | TBD      |            | Archived copy location TBD. (V SA:x.xx.x) |
 | 0.50.1      | 20130312 | JK         | This document extracted from Google Doc and converted to RestructuredText. [Archive copy (V SA:0.50.0)](https://docs.google.com/document/d/1RGRnuaQ9YFsWLExPnrQRGEgZT5fx000nGGo-PKeFLrY/edit) |

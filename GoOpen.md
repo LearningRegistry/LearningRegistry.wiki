@@ -6,7 +6,7 @@ To support the GoOpen program, a separate branch ([goopen branch](https://github
 
 The GoOpen Node was launched in March 2016, with [details provided to the developer community](https://groups.google.com/d/msg/learningreg-dev/EsICEFQPju8/9sifZI1yBgAJ).
 
-The main features distinguishing the GoOpen node from the public LR nodes (node01 and node02):
+The main features that distinguished the GoOpen node from the public LR nodes (node01 and node02):
 
  * moderated registration process for publisher accounts
  * resource metadata only, using payload schema of LRMI/schema.org/JSON-LD format.

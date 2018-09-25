@@ -10,7 +10,7 @@ Co-led by the Association of Educational Publishers–the 501(c)(3) division of 
 
 > More information on LRMI: http://www.lrmi.net/the-specification
 
-> Example: https://node02.public.learningregistry.net/obtain?request_id=http://www.einstein.caltech.edu/
+> Example: `https://<nodeUrl>/obtain?request_id=http://www.einstein.caltech.edu/`
 
 ## Dublin Core (NSDL Variant)
 

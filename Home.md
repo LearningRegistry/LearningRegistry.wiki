@@ -12,7 +12,9 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * [Slice API](Slicing#api) - The Slice API enables users to retrieve a subset of records.
 
-* [Examples](Examples) - A page for sharing examples (metadata, paradata, queries).
+* [API Examples](Examples-API) - A page for sharing examples of using the LR APIs.
+
+* [Data Examples](Examples-Data) - A page for sharing examples of various data formats found within the LR
 
 * [Learning Registry in 20 Minutes or Less](20-Minute-Guide) - A full walk through of creating, uploading, downloading, verifying, updating, and replacing envelopes.
 

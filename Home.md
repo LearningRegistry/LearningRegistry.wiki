@@ -24,9 +24,8 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * **Publishing using OAuth and Node Signing** - Code samples showing how to publish to a node with Node Signing capabilities enabled.
   * [in Python](https://gist.github.com/3874176)
-  * [in Ruby](https://gist.github.com/4708906)
-
-* [Sandbox](http://sandbox.learningregistry.org) - Test applications developed with the Learning Registry API in a simulated environment.
+  * [in PHP](https://github.com/navnorth/LRphpLib/blob/master/examples/example_publish_basic.php)
+  * [in Java](https://github.com/navnorth/LRJavaLib/blob/master/examples/publish.jsp)
 
 * [Publishing guidance using OAI-PMH](http://goo.gl/yOihy) - A short Google Doc with code examples and links to working code projects to pull data from OAI-PMH repositories and push the data into the Learning Registry.
 

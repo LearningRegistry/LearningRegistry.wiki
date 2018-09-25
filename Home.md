@@ -1,10 +1,22 @@
 Welcome to the Learning Registry wiki! Here you can find links to documentation intended to help developers working with the Learning Registry.
 
+## Project Status
+
+The US Department of Education ended support for the Learning Registry project on **September 24, 2018**, and made the project’s code base, documentation and archived metadata available to the public via GitHub and the Internet Archive. All relevant Learning Registry documentation has been consolidated to this GitHub wiki. Before decommissioning the public nodes, the resource metadata from each was published to Archive.org :
+
+ * [LR Node 01](https://archive.org/details/LearningRegistry.Node01)
+ * [LR Node 02](https://archive.org/details/LearningRegistry.Node02)
+ * [GoOpen Node](https://archive.org/details/LearningRegistry.GoOpenNode)
+
+Developers and interested collaborators can connect on the [LR Google Group](https://groups.google.com/forum/#!forum/learningregistry) and [LR Developers Google Group](https://groups.google.com/forum/#!forum/learningreg-dev).
+
+Read more about this announcement on the [OET blog post](https://medium.com/@OfficeofEdTech/department-makes-learning-registry-code-base-available-and-invites-public-to-innovate-federal-5e3555b2e98f)
+
+## Developer Resources
+
 * [Glossary](Glossary)
 
 * [Common Data Schema Formats in Learning Registry](Common-Data-Schema-Formats-in-Learning-Registry) - Examples of common data schema formats used in Learning Registry. Note: LR is data schema agnostic.
-
-## Developer Resources
 
 * [Guide for Consuming Learning Registry Records](Consuming-Learning-Registry-Records) - How to harvest and parse Learning Registry records with code examples.
 

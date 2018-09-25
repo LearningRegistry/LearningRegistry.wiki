@@ -3,7 +3,6 @@
  * [Contributing to the Learning Registry](Contributing-to-the-Learning-Registry)
  * [Glossary](Glossary)
  * [GoOpen](GoOpen)
- * [Known Nodes](Known-Nodes)
  * [Open Information Assurances](Open-Information-Assurances)
 ### [API Examples](Examples-API)
 ### [Data Examples](Examples-Data)

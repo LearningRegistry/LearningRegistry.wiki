@@ -4,8 +4,6 @@ Welcome to the Learning Registry wiki! Here you can find links to documentation 
 
 * [Common Data Schema Formats in Learning Registry](Common-Data-Schema-Formats-in-Learning-Registry) - Examples of common data schema formats used in Learning Registry. Note: LR is data schema agnostic.
 
-* [Known Nodes](Known-Nodes) - A list of known LR nodes.
-
 ## Developer Resources
 
 * [Guide for Consuming Learning Registry Records](Consuming-Learning-Registry-Records) - How to harvest and parse Learning Registry records with code examples.
@@ -38,8 +36,6 @@ The code hosted here on GitHub is used to run a Learning Registry node implement
 * [Linux Installation](install/Linux-Installation-Guide) - Instructions for setting up a node on Ubuntu 12.04 LTS.
 
 * [AMI Installation](https://docs.google.com/a/adlnet.gov/document/d/1XxEyv1y6Nv2ELTPAoS7l3UHwjuwg7Q981xGbQ-5v6yQ/edit?hl=en_US) - Instructions for setting up a node using an existing Amazon Machine Instance.
-
-* [List of AMIs](install/Current-AMI-Instances) - List of currently available LR Amazon Machine Instances (AMIs).
 
 * [Windows Installation](install/Windows-Installation-Guide) - Instructions for setting up a node on a Windows 7 64-bit environment.
 

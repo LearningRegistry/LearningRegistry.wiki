@@ -78,7 +78,7 @@ The next step is to obtain a test JSON envelope that you can use as a test to up
 
 8\. Save the JSON text below into a text file and save it as "test.json". If you wish, edit the file to add custom data elements. For starters, you could add and edit elements in "keys" and "payload_schema".
 
-You can read the full description of the envelope in the [Learning Registry Technical Specification](http://goo.gl/2Cf3L) document.
+You can read the full description of the envelope in the [Learning Registry Technical Specification](Technical-Spec) document.
 
 ```javascript
     {
@@ -170,7 +170,7 @@ You should now have a new text file "test.signed.json" which will be just like t
 
 ### Obtain Publishing Credentials
 
-10\. Publishing to any node, including sandbox, requires obtaining an authorized account on the node that is the target of the publish. To obtain an authorized account on a node, go to /auth on the node (e.g., for sandbox, go to [<http://sandbox.learningregistry.org/auth>](http://sandbox.learningregistry.org/auth)).
+10\. Publishing to any node, including sandbox, requires obtaining an authorized account on the node that is the target of the publish. To obtain an authorized account on a node, go to /auth on the node
 
 The web application for managing publish authorizations uses Mozilla Persona for email validation, so you will need to create a Persona account if you don't have one. You will receive an email with a link to confirm your email address and then you should be able to login and set a Basic Auth publishing password.
 
@@ -265,7 +265,7 @@ Learning Registry V 0.50.1 introduces the concept of document replacement, where
 
     -   If replacment and original documents were signed by a node using proxy signing services, the `submitter` fields must also match.
 
-2.  Replacement documents must indicate exactly which document they are replacing, using the `doc_ID` in the `replaces` field of the [Resource Data Description Document](Resource%20Data%20Description%20Data%20Model). You may specify more than one `doc_ID` to replace.
+2.  Replacement documents must indicate exactly which document they are replacing, using the `doc_ID` in the `replaces` field of the [Resource Data Description Document](Resource-Data-Data-Model). You may specify more than one `doc_ID` to replace.
 
 Note: A node may specify a "super key" as a trusted signer which can serve as a mechanism to sign replacement documents where the original signing key is missing.
 
